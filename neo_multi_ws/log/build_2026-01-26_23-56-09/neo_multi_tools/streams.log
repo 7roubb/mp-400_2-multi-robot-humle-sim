@@ -1,0 +1,17 @@
+[1.276s] Invoking command in '/home/super/neo_multi_ws/build/neo_multi_tools': PYTHONPATH=/home/super/neo_multi_ws/build/neo_multi_tools/prefix_override:/usr/lib/python3/dist-packages/colcon_core/task/python/colcon_distutils_commands:/home/super/neo_multi_ws/install/neo_multi_tools/lib/python3.10/site-packages:${PYTHONPATH} /usr/bin/python3 -W ignore:setup.py install is deprecated -W ignore:easy_install command is deprecated setup.py develop --editable --build-directory /home/super/neo_multi_ws/build/neo_multi_tools/build --no-deps symlink_data
+[1.617s] running develop
+[1.870s] running egg_info
+[1.870s] writing neo_multi_tools.egg-info/PKG-INFO
+[1.870s] writing dependency_links to neo_multi_tools.egg-info/dependency_links.txt
+[1.871s] writing entry points to neo_multi_tools.egg-info/entry_points.txt
+[1.871s] writing requirements to neo_multi_tools.egg-info/requires.txt
+[1.871s] writing top-level names to neo_multi_tools.egg-info/top_level.txt
+[1.874s] reading manifest file 'neo_multi_tools.egg-info/SOURCES.txt'
+[1.875s] writing manifest file 'neo_multi_tools.egg-info/SOURCES.txt'
+[1.877s] running build_ext
+[1.878s] Creating /home/super/neo_multi_ws/install/neo_multi_tools/lib/python3.10/site-packages/neo-multi-tools.egg-link (link to .)
+[1.879s] Installing other_robot_cloud script to /home/super/neo_multi_ws/install/neo_multi_tools/lib/neo_multi_tools
+[1.880s] 
+[1.880s] Installed /home/super/neo_multi_ws/build/neo_multi_tools
+[1.880s] running symlink_data
+[1.918s] Invoked command in '/home/super/neo_multi_ws/build/neo_multi_tools' returned '0': PYTHONPATH=/home/super/neo_multi_ws/build/neo_multi_tools/prefix_override:/usr/lib/python3/dist-packages/colcon_core/task/python/colcon_distutils_commands:/home/super/neo_multi_ws/install/neo_multi_tools/lib/python3.10/site-packages:${PYTHONPATH} /usr/bin/python3 -W ignore:setup.py install is deprecated -W ignore:easy_install command is deprecated setup.py develop --editable --build-directory /home/super/neo_multi_ws/build/neo_multi_tools/build --no-deps symlink_data

@@ -1,0 +1,16 @@
+{
+  "package_name": "neo_msgs2",
+  "non_idl_tuples": [
+    "/home/super/neobotix_workspace/src/neo_msgs2:msg/EmergencyStopState.msg",
+    "/home/super/neobotix_workspace/src/neo_msgs2:msg/Keypad.msg",
+    "/home/super/neobotix_workspace/src/neo_msgs2:msg/LCDOutput.msg",
+    "/home/super/neobotix_workspace/src/neo_msgs2:msg/RelayBoardV2.msg",
+    "/home/super/neobotix_workspace/src/neo_msgs2:msg/USBoard.msg",
+    "/home/super/neobotix_workspace/src/neo_msgs2:msg/USBoardV2.msg",
+    "/home/super/neobotix_workspace/src/neo_msgs2:msg/IOBoard.msg",
+    "/home/super/neobotix_workspace/src/neo_msgs2:msg/SafetyMode.msg",
+    "/home/super/neobotix_workspace/src/neo_msgs2:msg/SafetyState.msg",
+    "/home/super/neobotix_workspace/src/neo_msgs2:msg/RelayBoardV3.msg",
+    "/home/super/neobotix_workspace/src/neo_msgs2:msg/KinematicsState.msg"
+  ]
+}

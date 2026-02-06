@@ -1,0 +1,571 @@
+[0.264s] DEBUG:colcon:Command line arguments: ['/usr/bin/colcon', 'build', '--symlink-install']
+[0.264s] DEBUG:colcon:Parsed command line arguments: Namespace(log_base=None, log_level=None, verb_name='build', build_base='build', install_base='install', merge_install=False, symlink_install=True, test_result_base=None, continue_on_error=False, executor='parallel', parallel_workers=8, event_handlers=None, ignore_user_meta=False, metas=['./colcon.meta'], base_paths=['.'], packages_ignore=None, packages_ignore_regex=None, paths=None, packages_up_to=None, packages_up_to_regex=None, packages_above=None, packages_above_and_dependencies=None, packages_above_depth=None, packages_select_by_dep=None, packages_skip_by_dep=None, packages_skip_up_to=None, packages_select_build_failed=False, packages_skip_build_finished=False, packages_select_test_failures=False, packages_skip_test_passed=False, packages_select=None, packages_skip=None, packages_select_regex=None, packages_skip_regex=None, packages_start=None, packages_end=None, allow_overriding=[], cmake_args=None, cmake_target=None, cmake_target_skip_unavailable=False, cmake_clean_cache=False, cmake_clean_first=False, cmake_force_configure=False, ament_cmake_args=None, catkin_cmake_args=None, catkin_skip_building_tests=False, mixin_files=None, mixin=None, verb_parser=<colcon_mixin.mixin.mixin_argument.MixinArgumentDecorator object at 0x7a03de76e9b0>, verb_extension=<colcon_core.verb.build.BuildVerb object at 0x7a03de730130>, main=<bound method BuildVerb.main of <colcon_core.verb.build.BuildVerb object at 0x7a03de730130>>, mixin_verb=('build',))
+[0.598s] Level 1:colcon.colcon_core.package_discovery:discover_packages(colcon_meta) check parameters
+[0.598s] Level 1:colcon.colcon_core.package_discovery:discover_packages(recursive) check parameters
+[0.598s] Level 1:colcon.colcon_core.package_discovery:discover_packages(ignore) check parameters
+[0.598s] Level 1:colcon.colcon_core.package_discovery:discover_packages(path) check parameters
+[0.598s] Level 1:colcon.colcon_core.package_discovery:discover_packages(colcon_meta) discover
+[0.598s] Level 1:colcon.colcon_core.package_discovery:discover_packages(recursive) discover
+[0.598s] INFO:colcon.colcon_core.package_discovery:Crawling recursively for packages in '/home/super/neobotix_workspace'
+[0.599s] Level 1:colcon.colcon_core.package_identification:_identify(.) by extensions ['ignore', 'ignore_ament_install']
+[0.599s] Level 1:colcon.colcon_core.package_identification:_identify(.) by extension 'ignore'
+[0.599s] Level 1:colcon.colcon_core.package_identification:_identify(.) by extension 'ignore_ament_install'
+[0.599s] Level 1:colcon.colcon_core.package_identification:_identify(.) by extensions ['colcon_pkg']
+[0.599s] Level 1:colcon.colcon_core.package_identification:_identify(.) by extension 'colcon_pkg'
+[0.599s] Level 1:colcon.colcon_core.package_identification:_identify(.) by extensions ['colcon_meta']
+[0.599s] Level 1:colcon.colcon_core.package_identification:_identify(.) by extension 'colcon_meta'
+[0.599s] Level 1:colcon.colcon_core.package_identification:_identify(.) by extensions ['ros']
+[0.599s] Level 1:colcon.colcon_core.package_identification:_identify(.) by extension 'ros'
+[0.620s] Level 1:colcon.colcon_core.package_identification:_identify(.) by extensions ['cmake', 'python']
+[0.621s] Level 1:colcon.colcon_core.package_identification:_identify(.) by extension 'cmake'
+[0.621s] Level 1:colcon.colcon_core.package_identification:_identify(.) by extension 'python'
+[0.621s] Level 1:colcon.colcon_core.package_identification:_identify(.) by extensions ['python_setup_py']
+[0.621s] Level 1:colcon.colcon_core.package_identification:_identify(.) by extension 'python_setup_py'
+[0.621s] Level 1:colcon.colcon_core.package_identification:_identify(build) by extensions ['ignore', 'ignore_ament_install']
+[0.621s] Level 1:colcon.colcon_core.package_identification:_identify(build) by extension 'ignore'
+[0.621s] Level 1:colcon.colcon_core.package_identification:_identify(build) ignored
+[0.621s] Level 1:colcon.colcon_core.package_identification:_identify(install) by extensions ['ignore', 'ignore_ament_install']
+[0.621s] Level 1:colcon.colcon_core.package_identification:_identify(install) by extension 'ignore'
+[0.622s] Level 1:colcon.colcon_core.package_identification:_identify(install) ignored
+[0.622s] Level 1:colcon.colcon_core.package_identification:_identify(log) by extensions ['ignore', 'ignore_ament_install']
+[0.622s] Level 1:colcon.colcon_core.package_identification:_identify(log) by extension 'ignore'
+[0.622s] Level 1:colcon.colcon_core.package_identification:_identify(log) ignored
+[0.622s] Level 1:colcon.colcon_core.package_identification:_identify(src) by extensions ['ignore', 'ignore_ament_install']
+[0.622s] Level 1:colcon.colcon_core.package_identification:_identify(src) by extension 'ignore'
+[0.622s] Level 1:colcon.colcon_core.package_identification:_identify(src) by extension 'ignore_ament_install'
+[0.622s] Level 1:colcon.colcon_core.package_identification:_identify(src) by extensions ['colcon_pkg']
+[0.622s] Level 1:colcon.colcon_core.package_identification:_identify(src) by extension 'colcon_pkg'
+[0.622s] Level 1:colcon.colcon_core.package_identification:_identify(src) by extensions ['colcon_meta']
+[0.622s] Level 1:colcon.colcon_core.package_identification:_identify(src) by extension 'colcon_meta'
+[0.622s] Level 1:colcon.colcon_core.package_identification:_identify(src) by extensions ['ros']
+[0.622s] Level 1:colcon.colcon_core.package_identification:_identify(src) by extension 'ros'
+[0.623s] Level 1:colcon.colcon_core.package_identification:_identify(src) by extensions ['cmake', 'python']
+[0.623s] Level 1:colcon.colcon_core.package_identification:_identify(src) by extension 'cmake'
+[0.623s] Level 1:colcon.colcon_core.package_identification:_identify(src) by extension 'python'
+[0.623s] Level 1:colcon.colcon_core.package_identification:_identify(src) by extensions ['python_setup_py']
+[0.623s] Level 1:colcon.colcon_core.package_identification:_identify(src) by extension 'python_setup_py'
+[0.623s] Level 1:colcon.colcon_core.package_identification:_identify(src/neo_common2) by extensions ['ignore', 'ignore_ament_install']
+[0.623s] Level 1:colcon.colcon_core.package_identification:_identify(src/neo_common2) by extension 'ignore'
+[0.623s] Level 1:colcon.colcon_core.package_identification:_identify(src/neo_common2) by extension 'ignore_ament_install'
+[0.623s] Level 1:colcon.colcon_core.package_identification:_identify(src/neo_common2) by extensions ['colcon_pkg']
+[0.623s] Level 1:colcon.colcon_core.package_identification:_identify(src/neo_common2) by extension 'colcon_pkg'
+[0.623s] Level 1:colcon.colcon_core.package_identification:_identify(src/neo_common2) by extensions ['colcon_meta']
+[0.623s] Level 1:colcon.colcon_core.package_identification:_identify(src/neo_common2) by extension 'colcon_meta'
+[0.624s] Level 1:colcon.colcon_core.package_identification:_identify(src/neo_common2) by extensions ['ros']
+[0.624s] Level 1:colcon.colcon_core.package_identification:_identify(src/neo_common2) by extension 'ros'
+[0.628s] DEBUG:colcon.colcon_core.package_identification:Package 'src/neo_common2' with type 'ros.ament_cmake' and name 'neo_common2'
+[0.629s] Level 1:colcon.colcon_core.package_identification:_identify(src/neo_local_planner2) by extensions ['ignore', 'ignore_ament_install']
+[0.629s] Level 1:colcon.colcon_core.package_identification:_identify(src/neo_local_planner2) by extension 'ignore'
+[0.629s] Level 1:colcon.colcon_core.package_identification:_identify(src/neo_local_planner2) by extension 'ignore_ament_install'
+[0.629s] Level 1:colcon.colcon_core.package_identification:_identify(src/neo_local_planner2) by extensions ['colcon_pkg']
+[0.629s] Level 1:colcon.colcon_core.package_identification:_identify(src/neo_local_planner2) by extension 'colcon_pkg'
+[0.629s] Level 1:colcon.colcon_core.package_identification:_identify(src/neo_local_planner2) by extensions ['colcon_meta']
+[0.629s] Level 1:colcon.colcon_core.package_identification:_identify(src/neo_local_planner2) by extension 'colcon_meta'
+[0.630s] Level 1:colcon.colcon_core.package_identification:_identify(src/neo_local_planner2) by extensions ['ros']
+[0.630s] Level 1:colcon.colcon_core.package_identification:_identify(src/neo_local_planner2) by extension 'ros'
+[0.636s] DEBUG:colcon.colcon_core.package_identification:Package 'src/neo_local_planner2' with type 'ros.ament_cmake' and name 'neo_local_planner2'
+[0.636s] Level 1:colcon.colcon_core.package_identification:_identify(src/neo_localization2) by extensions ['ignore', 'ignore_ament_install']
+[0.636s] Level 1:colcon.colcon_core.package_identification:_identify(src/neo_localization2) by extension 'ignore'
+[0.637s] Level 1:colcon.colcon_core.package_identification:_identify(src/neo_localization2) by extension 'ignore_ament_install'
+[0.637s] Level 1:colcon.colcon_core.package_identification:_identify(src/neo_localization2) by extensions ['colcon_pkg']
+[0.637s] Level 1:colcon.colcon_core.package_identification:_identify(src/neo_localization2) by extension 'colcon_pkg'
+[0.637s] Level 1:colcon.colcon_core.package_identification:_identify(src/neo_localization2) by extensions ['colcon_meta']
+[0.637s] Level 1:colcon.colcon_core.package_identification:_identify(src/neo_localization2) by extension 'colcon_meta'
+[0.637s] Level 1:colcon.colcon_core.package_identification:_identify(src/neo_localization2) by extensions ['ros']
+[0.637s] Level 1:colcon.colcon_core.package_identification:_identify(src/neo_localization2) by extension 'ros'
+[0.638s] DEBUG:colcon.colcon_core.package_identification:Package 'src/neo_localization2' with type 'ros.ament_cmake' and name 'neo_localization2'
+[0.638s] Level 1:colcon.colcon_core.package_identification:_identify(src/neo_msgs2) by extensions ['ignore', 'ignore_ament_install']
+[0.638s] Level 1:colcon.colcon_core.package_identification:_identify(src/neo_msgs2) by extension 'ignore'
+[0.638s] Level 1:colcon.colcon_core.package_identification:_identify(src/neo_msgs2) by extension 'ignore_ament_install'
+[0.638s] Level 1:colcon.colcon_core.package_identification:_identify(src/neo_msgs2) by extensions ['colcon_pkg']
+[0.639s] Level 1:colcon.colcon_core.package_identification:_identify(src/neo_msgs2) by extension 'colcon_pkg'
+[0.639s] Level 1:colcon.colcon_core.package_identification:_identify(src/neo_msgs2) by extensions ['colcon_meta']
+[0.639s] Level 1:colcon.colcon_core.package_identification:_identify(src/neo_msgs2) by extension 'colcon_meta'
+[0.639s] Level 1:colcon.colcon_core.package_identification:_identify(src/neo_msgs2) by extensions ['ros']
+[0.639s] Level 1:colcon.colcon_core.package_identification:_identify(src/neo_msgs2) by extension 'ros'
+[0.640s] DEBUG:colcon.colcon_core.package_identification:Package 'src/neo_msgs2' with type 'ros.ament_cmake' and name 'neo_msgs2'
+[0.640s] Level 1:colcon.colcon_core.package_identification:_identify(src/neo_nav2_bringup) by extensions ['ignore', 'ignore_ament_install']
+[0.640s] Level 1:colcon.colcon_core.package_identification:_identify(src/neo_nav2_bringup) by extension 'ignore'
+[0.640s] Level 1:colcon.colcon_core.package_identification:_identify(src/neo_nav2_bringup) by extension 'ignore_ament_install'
+[0.640s] Level 1:colcon.colcon_core.package_identification:_identify(src/neo_nav2_bringup) by extensions ['colcon_pkg']
+[0.640s] Level 1:colcon.colcon_core.package_identification:_identify(src/neo_nav2_bringup) by extension 'colcon_pkg'
+[0.640s] Level 1:colcon.colcon_core.package_identification:_identify(src/neo_nav2_bringup) by extensions ['colcon_meta']
+[0.640s] Level 1:colcon.colcon_core.package_identification:_identify(src/neo_nav2_bringup) by extension 'colcon_meta'
+[0.640s] Level 1:colcon.colcon_core.package_identification:_identify(src/neo_nav2_bringup) by extensions ['ros']
+[0.640s] Level 1:colcon.colcon_core.package_identification:_identify(src/neo_nav2_bringup) by extension 'ros'
+[0.641s] DEBUG:colcon.colcon_core.package_identification:Package 'src/neo_nav2_bringup' with type 'ros.ament_cmake' and name 'neo_nav2_bringup'
+[0.642s] Level 1:colcon.colcon_core.package_identification:_identify(src/neo_simulation2) by extensions ['ignore', 'ignore_ament_install']
+[0.642s] Level 1:colcon.colcon_core.package_identification:_identify(src/neo_simulation2) by extension 'ignore'
+[0.642s] Level 1:colcon.colcon_core.package_identification:_identify(src/neo_simulation2) by extension 'ignore_ament_install'
+[0.642s] Level 1:colcon.colcon_core.package_identification:_identify(src/neo_simulation2) by extensions ['colcon_pkg']
+[0.642s] Level 1:colcon.colcon_core.package_identification:_identify(src/neo_simulation2) by extension 'colcon_pkg'
+[0.642s] Level 1:colcon.colcon_core.package_identification:_identify(src/neo_simulation2) by extensions ['colcon_meta']
+[0.642s] Level 1:colcon.colcon_core.package_identification:_identify(src/neo_simulation2) by extension 'colcon_meta'
+[0.642s] Level 1:colcon.colcon_core.package_identification:_identify(src/neo_simulation2) by extensions ['ros']
+[0.642s] Level 1:colcon.colcon_core.package_identification:_identify(src/neo_simulation2) by extension 'ros'
+[0.643s] DEBUG:colcon.colcon_core.package_identification:Package 'src/neo_simulation2' with type 'ros.ament_cmake' and name 'neo_simulation2'
+[0.643s] Level 1:colcon.colcon_core.package_identification:_identify(src/neo_srvs2) by extensions ['ignore', 'ignore_ament_install']
+[0.643s] Level 1:colcon.colcon_core.package_identification:_identify(src/neo_srvs2) by extension 'ignore'
+[0.644s] Level 1:colcon.colcon_core.package_identification:_identify(src/neo_srvs2) by extension 'ignore_ament_install'
+[0.644s] Level 1:colcon.colcon_core.package_identification:_identify(src/neo_srvs2) by extensions ['colcon_pkg']
+[0.644s] Level 1:colcon.colcon_core.package_identification:_identify(src/neo_srvs2) by extension 'colcon_pkg'
+[0.644s] Level 1:colcon.colcon_core.package_identification:_identify(src/neo_srvs2) by extensions ['colcon_meta']
+[0.644s] Level 1:colcon.colcon_core.package_identification:_identify(src/neo_srvs2) by extension 'colcon_meta'
+[0.644s] Level 1:colcon.colcon_core.package_identification:_identify(src/neo_srvs2) by extensions ['ros']
+[0.644s] Level 1:colcon.colcon_core.package_identification:_identify(src/neo_srvs2) by extension 'ros'
+[0.645s] DEBUG:colcon.colcon_core.package_identification:Package 'src/neo_srvs2' with type 'ros.ament_cmake' and name 'neo_srvs2'
+[0.645s] Level 1:colcon.colcon_core.package_discovery:discover_packages(recursive) using defaults
+[0.659s] Level 1:colcon.colcon_core.package_discovery:discover_packages(ignore) discover
+[0.660s] Level 1:colcon.colcon_core.package_discovery:discover_packages(ignore) using defaults
+[0.660s] Level 1:colcon.colcon_core.package_discovery:discover_packages(path) discover
+[0.660s] Level 1:colcon.colcon_core.package_discovery:discover_packages(path) using defaults
+[0.691s] Level 1:colcon.colcon_core.package_discovery:discover_packages(prefix_path) check parameters
+[0.691s] Level 1:colcon.colcon_core.package_discovery:discover_packages(prefix_path) discover
+[0.693s] WARNING:colcon.colcon_ros.prefix_path.ament:The path '/home/super/neobotix_workspace/install/neo_srvs2' in the environment variable AMENT_PREFIX_PATH doesn't exist
+[0.693s] WARNING:colcon.colcon_ros.prefix_path.ament:The path '/home/super/neobotix_workspace/install/neo_simulation2' in the environment variable AMENT_PREFIX_PATH doesn't exist
+[0.693s] WARNING:colcon.colcon_ros.prefix_path.ament:The path '/home/super/neobotix_workspace/install/neo_nav2_bringup' in the environment variable AMENT_PREFIX_PATH doesn't exist
+[0.693s] WARNING:colcon.colcon_ros.prefix_path.ament:The path '/home/super/neobotix_workspace/install/neo_msgs2' in the environment variable AMENT_PREFIX_PATH doesn't exist
+[0.693s] WARNING:colcon.colcon_ros.prefix_path.ament:The path '/home/super/neobotix_workspace/install/neo_localization2' in the environment variable AMENT_PREFIX_PATH doesn't exist
+[0.693s] WARNING:colcon.colcon_ros.prefix_path.ament:The path '/home/super/neobotix_workspace/install/neo_local_planner2' in the environment variable AMENT_PREFIX_PATH doesn't exist
+[0.694s] WARNING:colcon.colcon_ros.prefix_path.ament:The path '/home/super/neobotix_workspace/install/neo_common2' in the environment variable AMENT_PREFIX_PATH doesn't exist
+[0.694s] WARNING:colcon.colcon_ros.prefix_path.catkin:The path '/home/super/neobotix_workspace/install/neo_srvs2' in the environment variable CMAKE_PREFIX_PATH doesn't exist
+[0.694s] WARNING:colcon.colcon_ros.prefix_path.catkin:The path '/home/super/neobotix_workspace/install/neo_simulation2' in the environment variable CMAKE_PREFIX_PATH doesn't exist
+[0.694s] WARNING:colcon.colcon_ros.prefix_path.catkin:The path '/home/super/neobotix_workspace/install/neo_nav2_bringup' in the environment variable CMAKE_PREFIX_PATH doesn't exist
+[0.694s] WARNING:colcon.colcon_ros.prefix_path.catkin:The path '/home/super/neobotix_workspace/install/neo_msgs2' in the environment variable CMAKE_PREFIX_PATH doesn't exist
+[0.694s] WARNING:colcon.colcon_ros.prefix_path.catkin:The path '/home/super/neobotix_workspace/install/neo_localization2' in the environment variable CMAKE_PREFIX_PATH doesn't exist
+[0.694s] WARNING:colcon.colcon_ros.prefix_path.catkin:The path '/home/super/neobotix_workspace/install/neo_local_planner2' in the environment variable CMAKE_PREFIX_PATH doesn't exist
+[0.694s] WARNING:colcon.colcon_ros.prefix_path.catkin:The path '/home/super/neobotix_workspace/install/neo_common2' in the environment variable CMAKE_PREFIX_PATH doesn't exist
+[0.695s] DEBUG:colcon.colcon_installed_package_information.package_discovery:Found 0 installed packages in /home/super/neobotix_workspace/install
+[0.700s] DEBUG:colcon.colcon_installed_package_information.package_discovery:Found 387 installed packages in /opt/ros/humble
+[0.702s] Level 1:colcon.colcon_core.package_discovery:discover_packages(prefix_path) using defaults
+[0.794s] Level 5:colcon.colcon_core.verb:set package 'neo_common2' build argument 'cmake_args' from command line to 'None'
+[0.794s] Level 5:colcon.colcon_core.verb:set package 'neo_common2' build argument 'cmake_target' from command line to 'None'
+[0.794s] Level 5:colcon.colcon_core.verb:set package 'neo_common2' build argument 'cmake_target_skip_unavailable' from command line to 'False'
+[0.794s] Level 5:colcon.colcon_core.verb:set package 'neo_common2' build argument 'cmake_clean_cache' from command line to 'False'
+[0.794s] Level 5:colcon.colcon_core.verb:set package 'neo_common2' build argument 'cmake_clean_first' from command line to 'False'
+[0.794s] Level 5:colcon.colcon_core.verb:set package 'neo_common2' build argument 'cmake_force_configure' from command line to 'False'
+[0.794s] Level 5:colcon.colcon_core.verb:set package 'neo_common2' build argument 'ament_cmake_args' from command line to 'None'
+[0.794s] Level 5:colcon.colcon_core.verb:set package 'neo_common2' build argument 'catkin_cmake_args' from command line to 'None'
+[0.794s] Level 5:colcon.colcon_core.verb:set package 'neo_common2' build argument 'catkin_skip_building_tests' from command line to 'False'
+[0.795s] DEBUG:colcon.colcon_core.verb:Building package 'neo_common2' with the following arguments: {'ament_cmake_args': None, 'build_base': '/home/super/neobotix_workspace/build/neo_common2', 'catkin_cmake_args': None, 'catkin_skip_building_tests': False, 'cmake_args': None, 'cmake_clean_cache': False, 'cmake_clean_first': False, 'cmake_force_configure': False, 'cmake_target': None, 'cmake_target_skip_unavailable': False, 'install_base': '/home/super/neobotix_workspace/install/neo_common2', 'merge_install': False, 'path': '/home/super/neobotix_workspace/src/neo_common2', 'symlink_install': True, 'test_result_base': None}
+[0.795s] Level 5:colcon.colcon_core.verb:set package 'neo_local_planner2' build argument 'cmake_args' from command line to 'None'
+[0.795s] Level 5:colcon.colcon_core.verb:set package 'neo_local_planner2' build argument 'cmake_target' from command line to 'None'
+[0.795s] Level 5:colcon.colcon_core.verb:set package 'neo_local_planner2' build argument 'cmake_target_skip_unavailable' from command line to 'False'
+[0.795s] Level 5:colcon.colcon_core.verb:set package 'neo_local_planner2' build argument 'cmake_clean_cache' from command line to 'False'
+[0.795s] Level 5:colcon.colcon_core.verb:set package 'neo_local_planner2' build argument 'cmake_clean_first' from command line to 'False'
+[0.796s] Level 5:colcon.colcon_core.verb:set package 'neo_local_planner2' build argument 'cmake_force_configure' from command line to 'False'
+[0.796s] Level 5:colcon.colcon_core.verb:set package 'neo_local_planner2' build argument 'ament_cmake_args' from command line to 'None'
+[0.796s] Level 5:colcon.colcon_core.verb:set package 'neo_local_planner2' build argument 'catkin_cmake_args' from command line to 'None'
+[0.796s] Level 5:colcon.colcon_core.verb:set package 'neo_local_planner2' build argument 'catkin_skip_building_tests' from command line to 'False'
+[0.796s] DEBUG:colcon.colcon_core.verb:Building package 'neo_local_planner2' with the following arguments: {'ament_cmake_args': None, 'build_base': '/home/super/neobotix_workspace/build/neo_local_planner2', 'catkin_cmake_args': None, 'catkin_skip_building_tests': False, 'cmake_args': None, 'cmake_clean_cache': False, 'cmake_clean_first': False, 'cmake_force_configure': False, 'cmake_target': None, 'cmake_target_skip_unavailable': False, 'install_base': '/home/super/neobotix_workspace/install/neo_local_planner2', 'merge_install': False, 'path': '/home/super/neobotix_workspace/src/neo_local_planner2', 'symlink_install': True, 'test_result_base': None}
+[0.797s] Level 5:colcon.colcon_core.verb:set package 'neo_localization2' build argument 'cmake_args' from command line to 'None'
+[0.797s] Level 5:colcon.colcon_core.verb:set package 'neo_localization2' build argument 'cmake_target' from command line to 'None'
+[0.797s] Level 5:colcon.colcon_core.verb:set package 'neo_localization2' build argument 'cmake_target_skip_unavailable' from command line to 'False'
+[0.797s] Level 5:colcon.colcon_core.verb:set package 'neo_localization2' build argument 'cmake_clean_cache' from command line to 'False'
+[0.797s] Level 5:colcon.colcon_core.verb:set package 'neo_localization2' build argument 'cmake_clean_first' from command line to 'False'
+[0.797s] Level 5:colcon.colcon_core.verb:set package 'neo_localization2' build argument 'cmake_force_configure' from command line to 'False'
+[0.797s] Level 5:colcon.colcon_core.verb:set package 'neo_localization2' build argument 'ament_cmake_args' from command line to 'None'
+[0.797s] Level 5:colcon.colcon_core.verb:set package 'neo_localization2' build argument 'catkin_cmake_args' from command line to 'None'
+[0.797s] Level 5:colcon.colcon_core.verb:set package 'neo_localization2' build argument 'catkin_skip_building_tests' from command line to 'False'
+[0.797s] DEBUG:colcon.colcon_core.verb:Building package 'neo_localization2' with the following arguments: {'ament_cmake_args': None, 'build_base': '/home/super/neobotix_workspace/build/neo_localization2', 'catkin_cmake_args': None, 'catkin_skip_building_tests': False, 'cmake_args': None, 'cmake_clean_cache': False, 'cmake_clean_first': False, 'cmake_force_configure': False, 'cmake_target': None, 'cmake_target_skip_unavailable': False, 'install_base': '/home/super/neobotix_workspace/install/neo_localization2', 'merge_install': False, 'path': '/home/super/neobotix_workspace/src/neo_localization2', 'symlink_install': True, 'test_result_base': None}
+[0.798s] Level 5:colcon.colcon_core.verb:set package 'neo_msgs2' build argument 'cmake_args' from command line to 'None'
+[0.798s] Level 5:colcon.colcon_core.verb:set package 'neo_msgs2' build argument 'cmake_target' from command line to 'None'
+[0.798s] Level 5:colcon.colcon_core.verb:set package 'neo_msgs2' build argument 'cmake_target_skip_unavailable' from command line to 'False'
+[0.798s] Level 5:colcon.colcon_core.verb:set package 'neo_msgs2' build argument 'cmake_clean_cache' from command line to 'False'
+[0.798s] Level 5:colcon.colcon_core.verb:set package 'neo_msgs2' build argument 'cmake_clean_first' from command line to 'False'
+[0.798s] Level 5:colcon.colcon_core.verb:set package 'neo_msgs2' build argument 'cmake_force_configure' from command line to 'False'
+[0.798s] Level 5:colcon.colcon_core.verb:set package 'neo_msgs2' build argument 'ament_cmake_args' from command line to 'None'
+[0.798s] Level 5:colcon.colcon_core.verb:set package 'neo_msgs2' build argument 'catkin_cmake_args' from command line to 'None'
+[0.798s] Level 5:colcon.colcon_core.verb:set package 'neo_msgs2' build argument 'catkin_skip_building_tests' from command line to 'False'
+[0.798s] DEBUG:colcon.colcon_core.verb:Building package 'neo_msgs2' with the following arguments: {'ament_cmake_args': None, 'build_base': '/home/super/neobotix_workspace/build/neo_msgs2', 'catkin_cmake_args': None, 'catkin_skip_building_tests': False, 'cmake_args': None, 'cmake_clean_cache': False, 'cmake_clean_first': False, 'cmake_force_configure': False, 'cmake_target': None, 'cmake_target_skip_unavailable': False, 'install_base': '/home/super/neobotix_workspace/install/neo_msgs2', 'merge_install': False, 'path': '/home/super/neobotix_workspace/src/neo_msgs2', 'symlink_install': True, 'test_result_base': None}
+[0.799s] Level 5:colcon.colcon_core.verb:set package 'neo_nav2_bringup' build argument 'cmake_args' from command line to 'None'
+[0.799s] Level 5:colcon.colcon_core.verb:set package 'neo_nav2_bringup' build argument 'cmake_target' from command line to 'None'
+[0.799s] Level 5:colcon.colcon_core.verb:set package 'neo_nav2_bringup' build argument 'cmake_target_skip_unavailable' from command line to 'False'
+[0.799s] Level 5:colcon.colcon_core.verb:set package 'neo_nav2_bringup' build argument 'cmake_clean_cache' from command line to 'False'
+[0.799s] Level 5:colcon.colcon_core.verb:set package 'neo_nav2_bringup' build argument 'cmake_clean_first' from command line to 'False'
+[0.799s] Level 5:colcon.colcon_core.verb:set package 'neo_nav2_bringup' build argument 'cmake_force_configure' from command line to 'False'
+[0.799s] Level 5:colcon.colcon_core.verb:set package 'neo_nav2_bringup' build argument 'ament_cmake_args' from command line to 'None'
+[0.800s] Level 5:colcon.colcon_core.verb:set package 'neo_nav2_bringup' build argument 'catkin_cmake_args' from command line to 'None'
+[0.800s] Level 5:colcon.colcon_core.verb:set package 'neo_nav2_bringup' build argument 'catkin_skip_building_tests' from command line to 'False'
+[0.800s] DEBUG:colcon.colcon_core.verb:Building package 'neo_nav2_bringup' with the following arguments: {'ament_cmake_args': None, 'build_base': '/home/super/neobotix_workspace/build/neo_nav2_bringup', 'catkin_cmake_args': None, 'catkin_skip_building_tests': False, 'cmake_args': None, 'cmake_clean_cache': False, 'cmake_clean_first': False, 'cmake_force_configure': False, 'cmake_target': None, 'cmake_target_skip_unavailable': False, 'install_base': '/home/super/neobotix_workspace/install/neo_nav2_bringup', 'merge_install': False, 'path': '/home/super/neobotix_workspace/src/neo_nav2_bringup', 'symlink_install': True, 'test_result_base': None}
+[0.800s] Level 5:colcon.colcon_core.verb:set package 'neo_simulation2' build argument 'cmake_args' from command line to 'None'
+[0.800s] Level 5:colcon.colcon_core.verb:set package 'neo_simulation2' build argument 'cmake_target' from command line to 'None'
+[0.801s] Level 5:colcon.colcon_core.verb:set package 'neo_simulation2' build argument 'cmake_target_skip_unavailable' from command line to 'False'
+[0.801s] Level 5:colcon.colcon_core.verb:set package 'neo_simulation2' build argument 'cmake_clean_cache' from command line to 'False'
+[0.801s] Level 5:colcon.colcon_core.verb:set package 'neo_simulation2' build argument 'cmake_clean_first' from command line to 'False'
+[0.801s] Level 5:colcon.colcon_core.verb:set package 'neo_simulation2' build argument 'cmake_force_configure' from command line to 'False'
+[0.801s] Level 5:colcon.colcon_core.verb:set package 'neo_simulation2' build argument 'ament_cmake_args' from command line to 'None'
+[0.801s] Level 5:colcon.colcon_core.verb:set package 'neo_simulation2' build argument 'catkin_cmake_args' from command line to 'None'
+[0.801s] Level 5:colcon.colcon_core.verb:set package 'neo_simulation2' build argument 'catkin_skip_building_tests' from command line to 'False'
+[0.801s] DEBUG:colcon.colcon_core.verb:Building package 'neo_simulation2' with the following arguments: {'ament_cmake_args': None, 'build_base': '/home/super/neobotix_workspace/build/neo_simulation2', 'catkin_cmake_args': None, 'catkin_skip_building_tests': False, 'cmake_args': None, 'cmake_clean_cache': False, 'cmake_clean_first': False, 'cmake_force_configure': False, 'cmake_target': None, 'cmake_target_skip_unavailable': False, 'install_base': '/home/super/neobotix_workspace/install/neo_simulation2', 'merge_install': False, 'path': '/home/super/neobotix_workspace/src/neo_simulation2', 'symlink_install': True, 'test_result_base': None}
+[0.802s] Level 5:colcon.colcon_core.verb:set package 'neo_srvs2' build argument 'cmake_args' from command line to 'None'
+[0.802s] Level 5:colcon.colcon_core.verb:set package 'neo_srvs2' build argument 'cmake_target' from command line to 'None'
+[0.802s] Level 5:colcon.colcon_core.verb:set package 'neo_srvs2' build argument 'cmake_target_skip_unavailable' from command line to 'False'
+[0.802s] Level 5:colcon.colcon_core.verb:set package 'neo_srvs2' build argument 'cmake_clean_cache' from command line to 'False'
+[0.802s] Level 5:colcon.colcon_core.verb:set package 'neo_srvs2' build argument 'cmake_clean_first' from command line to 'False'
+[0.802s] Level 5:colcon.colcon_core.verb:set package 'neo_srvs2' build argument 'cmake_force_configure' from command line to 'False'
+[0.802s] Level 5:colcon.colcon_core.verb:set package 'neo_srvs2' build argument 'ament_cmake_args' from command line to 'None'
+[0.802s] Level 5:colcon.colcon_core.verb:set package 'neo_srvs2' build argument 'catkin_cmake_args' from command line to 'None'
+[0.802s] Level 5:colcon.colcon_core.verb:set package 'neo_srvs2' build argument 'catkin_skip_building_tests' from command line to 'False'
+[0.802s] DEBUG:colcon.colcon_core.verb:Building package 'neo_srvs2' with the following arguments: {'ament_cmake_args': None, 'build_base': '/home/super/neobotix_workspace/build/neo_srvs2', 'catkin_cmake_args': None, 'catkin_skip_building_tests': False, 'cmake_args': None, 'cmake_clean_cache': False, 'cmake_clean_first': False, 'cmake_force_configure': False, 'cmake_target': None, 'cmake_target_skip_unavailable': False, 'install_base': '/home/super/neobotix_workspace/install/neo_srvs2', 'merge_install': False, 'path': '/home/super/neobotix_workspace/src/neo_srvs2', 'symlink_install': True, 'test_result_base': None}
+[0.803s] INFO:colcon.colcon_core.executor:Executing jobs using 'parallel' executor
+[0.804s] DEBUG:colcon.colcon_parallel_executor.executor.parallel:run_until_complete
+[0.805s] INFO:colcon.colcon_ros.task.ament_cmake.build:Building ROS package in '/home/super/neobotix_workspace/src/neo_msgs2' with build type 'ament_cmake'
+[0.805s] INFO:colcon.colcon_cmake.task.cmake.build:Building CMake package in '/home/super/neobotix_workspace/src/neo_msgs2'
+[0.809s] INFO:colcon.colcon_core.plugin_system:Skipping extension 'colcon_core.shell.bat': Not used on non-Windows systems
+[0.809s] INFO:colcon.colcon_core.shell:Skip shell extension 'powershell' for command environment: Not usable outside of PowerShell
+[0.809s] DEBUG:colcon.colcon_core.shell:Skip shell extension 'dsv' for command environment
+[0.816s] INFO:colcon.colcon_ros.task.ament_cmake.build:Building ROS package in '/home/super/neobotix_workspace/src/neo_nav2_bringup' with build type 'ament_cmake'
+[0.816s] INFO:colcon.colcon_cmake.task.cmake.build:Building CMake package in '/home/super/neobotix_workspace/src/neo_nav2_bringup'
+[0.816s] INFO:colcon.colcon_core.shell:Skip shell extension 'powershell' for command environment: Not usable outside of PowerShell
+[0.816s] DEBUG:colcon.colcon_core.shell:Skip shell extension 'dsv' for command environment
+[0.822s] INFO:colcon.colcon_ros.task.ament_cmake.build:Building ROS package in '/home/super/neobotix_workspace/src/neo_common2' with build type 'ament_cmake'
+[0.822s] INFO:colcon.colcon_cmake.task.cmake.build:Building CMake package in '/home/super/neobotix_workspace/src/neo_common2'
+[0.822s] INFO:colcon.colcon_core.shell:Skip shell extension 'powershell' for command environment: Not usable outside of PowerShell
+[0.822s] DEBUG:colcon.colcon_core.shell:Skip shell extension 'dsv' for command environment
+[0.829s] INFO:colcon.colcon_ros.task.ament_cmake.build:Building ROS package in '/home/super/neobotix_workspace/src/neo_local_planner2' with build type 'ament_cmake'
+[0.829s] INFO:colcon.colcon_cmake.task.cmake.build:Building CMake package in '/home/super/neobotix_workspace/src/neo_local_planner2'
+[0.830s] INFO:colcon.colcon_core.shell:Skip shell extension 'powershell' for command environment: Not usable outside of PowerShell
+[0.830s] DEBUG:colcon.colcon_core.shell:Skip shell extension 'dsv' for command environment
+[0.836s] INFO:colcon.colcon_ros.task.ament_cmake.build:Building ROS package in '/home/super/neobotix_workspace/src/neo_localization2' with build type 'ament_cmake'
+[0.836s] INFO:colcon.colcon_cmake.task.cmake.build:Building CMake package in '/home/super/neobotix_workspace/src/neo_localization2'
+[0.837s] INFO:colcon.colcon_core.shell:Skip shell extension 'powershell' for command environment: Not usable outside of PowerShell
+[0.837s] DEBUG:colcon.colcon_core.shell:Skip shell extension 'dsv' for command environment
+[0.854s] DEBUG:colcon.colcon_core.event_handler.log_command:Invoking command in '/home/super/neobotix_workspace/build/neo_msgs2': CMAKE_PREFIX_PATH=${CMAKE_PREFIX_PATH}:/opt/ros/humble /usr/bin/cmake /home/super/neobotix_workspace/src/neo_msgs2 -DAMENT_CMAKE_SYMLINK_INSTALL=1 -DCMAKE_INSTALL_PREFIX=/home/super/neobotix_workspace/install/neo_msgs2
+[0.859s] DEBUG:colcon.colcon_core.event_handler.log_command:Invoking command in '/home/super/neobotix_workspace/build/neo_nav2_bringup': CMAKE_PREFIX_PATH=${CMAKE_PREFIX_PATH}:/opt/ros/humble /usr/bin/cmake /home/super/neobotix_workspace/src/neo_nav2_bringup -DAMENT_CMAKE_SYMLINK_INSTALL=1 -DCMAKE_INSTALL_PREFIX=/home/super/neobotix_workspace/install/neo_nav2_bringup
+[0.862s] DEBUG:colcon.colcon_core.event_handler.log_command:Invoking command in '/home/super/neobotix_workspace/build/neo_common2': CMAKE_PREFIX_PATH=${CMAKE_PREFIX_PATH}:/opt/ros/humble /usr/bin/cmake /home/super/neobotix_workspace/src/neo_common2 -DAMENT_CMAKE_SYMLINK_INSTALL=1 -DCMAKE_INSTALL_PREFIX=/home/super/neobotix_workspace/install/neo_common2
+[0.869s] DEBUG:colcon.colcon_core.event_handler.log_command:Invoking command in '/home/super/neobotix_workspace/build/neo_local_planner2': CMAKE_PREFIX_PATH=${CMAKE_PREFIX_PATH}:/opt/ros/humble /usr/bin/cmake /home/super/neobotix_workspace/src/neo_local_planner2 -DAMENT_CMAKE_SYMLINK_INSTALL=1 -DCMAKE_INSTALL_PREFIX=/home/super/neobotix_workspace/install/neo_local_planner2
+[0.889s] DEBUG:colcon.colcon_core.event_handler.log_command:Invoking command in '/home/super/neobotix_workspace/build/neo_localization2': CMAKE_PREFIX_PATH=${CMAKE_PREFIX_PATH}:/opt/ros/humble /usr/bin/cmake /home/super/neobotix_workspace/src/neo_localization2 -DAMENT_CMAKE_SYMLINK_INSTALL=1 -DCMAKE_INSTALL_PREFIX=/home/super/neobotix_workspace/install/neo_localization2
+[2.339s] DEBUG:colcon.colcon_core.event_handler.log_command:Invoked command in '/home/super/neobotix_workspace/build/neo_common2' returned '0': CMAKE_PREFIX_PATH=${CMAKE_PREFIX_PATH}:/opt/ros/humble /usr/bin/cmake /home/super/neobotix_workspace/src/neo_common2 -DAMENT_CMAKE_SYMLINK_INSTALL=1 -DCMAKE_INSTALL_PREFIX=/home/super/neobotix_workspace/install/neo_common2
+[2.342s] DEBUG:colcon.colcon_core.event_handler.log_command:Invoking command in '/home/super/neobotix_workspace/build/neo_common2': CMAKE_PREFIX_PATH=${CMAKE_PREFIX_PATH}:/opt/ros/humble /usr/bin/cmake --build /home/super/neobotix_workspace/build/neo_common2 -- -j8 -l8
+[2.428s] DEBUG:colcon.colcon_core.event_handler.log_command:Invoked command in '/home/super/neobotix_workspace/build/neo_common2' returned '0': CMAKE_PREFIX_PATH=${CMAKE_PREFIX_PATH}:/opt/ros/humble /usr/bin/cmake --build /home/super/neobotix_workspace/build/neo_common2 -- -j8 -l8
+[2.448s] DEBUG:colcon.colcon_core.event_handler.log_command:Invoking command in '/home/super/neobotix_workspace/build/neo_common2': CMAKE_PREFIX_PATH=${CMAKE_PREFIX_PATH}:/opt/ros/humble /usr/bin/cmake --install /home/super/neobotix_workspace/build/neo_common2
+[2.817s] Level 1:colcon.colcon_core.environment:create_environment_scripts_only(neo_common2)
+[2.819s] DEBUG:colcon.colcon_core.event_handler.log_command:Invoked command in '/home/super/neobotix_workspace/build/neo_common2' returned '0': CMAKE_PREFIX_PATH=${CMAKE_PREFIX_PATH}:/opt/ros/humble /usr/bin/cmake --install /home/super/neobotix_workspace/build/neo_common2
+[2.824s] Level 1:colcon.colcon_core.environment:checking '/home/super/neobotix_workspace/install/neo_common2' for CMake module files
+[2.825s] Level 1:colcon.colcon_core.environment:checking '/home/super/neobotix_workspace/install/neo_common2' for CMake config files
+[2.826s] Level 1:colcon.colcon_core.shell:create_environment_hook('neo_common2', 'cmake_prefix_path')
+[2.826s] INFO:colcon.colcon_core.shell:Creating environment hook '/home/super/neobotix_workspace/install/neo_common2/share/neo_common2/hook/cmake_prefix_path.ps1'
+[2.828s] INFO:colcon.colcon_core.shell:Creating environment descriptor '/home/super/neobotix_workspace/install/neo_common2/share/neo_common2/hook/cmake_prefix_path.dsv'
+[2.829s] INFO:colcon.colcon_core.shell:Creating environment hook '/home/super/neobotix_workspace/install/neo_common2/share/neo_common2/hook/cmake_prefix_path.sh'
+[2.831s] Level 1:colcon.colcon_core.environment:checking '/home/super/neobotix_workspace/install/neo_common2/bin'
+[2.832s] Level 1:colcon.colcon_core.environment:checking '/home/super/neobotix_workspace/install/neo_common2/lib/pkgconfig/neo_common2.pc'
+[2.832s] Level 1:colcon.colcon_core.environment:checking '/home/super/neobotix_workspace/install/neo_common2/lib/python3.10/site-packages'
+[2.833s] Level 1:colcon.colcon_core.environment:checking '/home/super/neobotix_workspace/install/neo_common2/bin'
+[2.834s] INFO:colcon.colcon_core.shell:Creating package script '/home/super/neobotix_workspace/install/neo_common2/share/neo_common2/package.ps1'
+[2.836s] INFO:colcon.colcon_core.shell:Creating package descriptor '/home/super/neobotix_workspace/install/neo_common2/share/neo_common2/package.dsv'
+[2.838s] INFO:colcon.colcon_core.shell:Creating package script '/home/super/neobotix_workspace/install/neo_common2/share/neo_common2/package.sh'
+[2.840s] INFO:colcon.colcon_core.shell:Creating package script '/home/super/neobotix_workspace/install/neo_common2/share/neo_common2/package.bash'
+[2.842s] INFO:colcon.colcon_core.shell:Creating package script '/home/super/neobotix_workspace/install/neo_common2/share/neo_common2/package.zsh'
+[2.844s] Level 1:colcon.colcon_core.environment:create_file_with_runtime_dependencies(/home/super/neobotix_workspace/install/neo_common2/share/colcon-core/packages/neo_common2)
+[2.846s] Level 1:colcon.colcon_core.environment:create_environment_scripts_only(neo_common2)
+[2.847s] Level 1:colcon.colcon_core.environment:checking '/home/super/neobotix_workspace/install/neo_common2' for CMake module files
+[2.848s] Level 1:colcon.colcon_core.environment:checking '/home/super/neobotix_workspace/install/neo_common2' for CMake config files
+[2.849s] Level 1:colcon.colcon_core.shell:create_environment_hook('neo_common2', 'cmake_prefix_path')
+[2.850s] INFO:colcon.colcon_core.shell:Creating environment hook '/home/super/neobotix_workspace/install/neo_common2/share/neo_common2/hook/cmake_prefix_path.ps1'
+[2.851s] INFO:colcon.colcon_core.shell:Creating environment descriptor '/home/super/neobotix_workspace/install/neo_common2/share/neo_common2/hook/cmake_prefix_path.dsv'
+[2.852s] INFO:colcon.colcon_core.shell:Creating environment hook '/home/super/neobotix_workspace/install/neo_common2/share/neo_common2/hook/cmake_prefix_path.sh'
+[2.853s] Level 1:colcon.colcon_core.environment:checking '/home/super/neobotix_workspace/install/neo_common2/bin'
+[2.854s] Level 1:colcon.colcon_core.environment:checking '/home/super/neobotix_workspace/install/neo_common2/lib/pkgconfig/neo_common2.pc'
+[2.854s] Level 1:colcon.colcon_core.environment:checking '/home/super/neobotix_workspace/install/neo_common2/lib/python3.10/site-packages'
+[2.856s] Level 1:colcon.colcon_core.environment:checking '/home/super/neobotix_workspace/install/neo_common2/bin'
+[2.857s] INFO:colcon.colcon_core.shell:Creating package script '/home/super/neobotix_workspace/install/neo_common2/share/neo_common2/package.ps1'
+[2.858s] INFO:colcon.colcon_core.shell:Creating package descriptor '/home/super/neobotix_workspace/install/neo_common2/share/neo_common2/package.dsv'
+[2.859s] INFO:colcon.colcon_core.shell:Creating package script '/home/super/neobotix_workspace/install/neo_common2/share/neo_common2/package.sh'
+[2.860s] INFO:colcon.colcon_core.shell:Creating package script '/home/super/neobotix_workspace/install/neo_common2/share/neo_common2/package.bash'
+[2.863s] INFO:colcon.colcon_core.shell:Creating package script '/home/super/neobotix_workspace/install/neo_common2/share/neo_common2/package.zsh'
+[2.864s] Level 1:colcon.colcon_core.environment:create_file_with_runtime_dependencies(/home/super/neobotix_workspace/install/neo_common2/share/colcon-core/packages/neo_common2)
+[4.260s] DEBUG:colcon.colcon_core.event_handler.log_command:Invoked command in '/home/super/neobotix_workspace/build/neo_localization2' returned '0': CMAKE_PREFIX_PATH=${CMAKE_PREFIX_PATH}:/opt/ros/humble /usr/bin/cmake /home/super/neobotix_workspace/src/neo_localization2 -DAMENT_CMAKE_SYMLINK_INSTALL=1 -DCMAKE_INSTALL_PREFIX=/home/super/neobotix_workspace/install/neo_localization2
+[4.263s] DEBUG:colcon.colcon_core.event_handler.log_command:Invoking command in '/home/super/neobotix_workspace/build/neo_localization2': CMAKE_PREFIX_PATH=${CMAKE_PREFIX_PATH}:/opt/ros/humble /usr/bin/cmake --build /home/super/neobotix_workspace/build/neo_localization2 -- -j8 -l8
+[5.135s] DEBUG:colcon.colcon_core.event_handler.log_command:Invoked command in '/home/super/neobotix_workspace/build/neo_local_planner2' returned '0': CMAKE_PREFIX_PATH=${CMAKE_PREFIX_PATH}:/opt/ros/humble /usr/bin/cmake /home/super/neobotix_workspace/src/neo_local_planner2 -DAMENT_CMAKE_SYMLINK_INSTALL=1 -DCMAKE_INSTALL_PREFIX=/home/super/neobotix_workspace/install/neo_local_planner2
+[5.140s] DEBUG:colcon.colcon_core.event_handler.log_command:Invoking command in '/home/super/neobotix_workspace/build/neo_local_planner2': CMAKE_PREFIX_PATH=${CMAKE_PREFIX_PATH}:/opt/ros/humble /usr/bin/cmake --build /home/super/neobotix_workspace/build/neo_local_planner2 -- -j8 -l8
+[5.222s] DEBUG:colcon.colcon_core.event_handler.log_command:Invoked command in '/home/super/neobotix_workspace/build/neo_msgs2' returned '0': CMAKE_PREFIX_PATH=${CMAKE_PREFIX_PATH}:/opt/ros/humble /usr/bin/cmake /home/super/neobotix_workspace/src/neo_msgs2 -DAMENT_CMAKE_SYMLINK_INSTALL=1 -DCMAKE_INSTALL_PREFIX=/home/super/neobotix_workspace/install/neo_msgs2
+[5.223s] DEBUG:colcon.colcon_core.event_handler.log_command:Invoking command in '/home/super/neobotix_workspace/build/neo_msgs2': CMAKE_PREFIX_PATH=${CMAKE_PREFIX_PATH}:/opt/ros/humble /usr/bin/cmake --build /home/super/neobotix_workspace/build/neo_msgs2 -- -j8 -l8
+[5.471s] DEBUG:colcon.colcon_core.event_handler.log_command:Invoked command in '/home/super/neobotix_workspace/build/neo_nav2_bringup' returned '0': CMAKE_PREFIX_PATH=${CMAKE_PREFIX_PATH}:/opt/ros/humble /usr/bin/cmake /home/super/neobotix_workspace/src/neo_nav2_bringup -DAMENT_CMAKE_SYMLINK_INSTALL=1 -DCMAKE_INSTALL_PREFIX=/home/super/neobotix_workspace/install/neo_nav2_bringup
+[5.474s] DEBUG:colcon.colcon_core.event_handler.log_command:Invoking command in '/home/super/neobotix_workspace/build/neo_nav2_bringup': CMAKE_PREFIX_PATH=${CMAKE_PREFIX_PATH}:/opt/ros/humble /usr/bin/cmake --build /home/super/neobotix_workspace/build/neo_nav2_bringup -- -j8 -l8
+[5.595s] DEBUG:colcon.colcon_core.event_handler.log_command:Invoked command in '/home/super/neobotix_workspace/build/neo_nav2_bringup' returned '0': CMAKE_PREFIX_PATH=${CMAKE_PREFIX_PATH}:/opt/ros/humble /usr/bin/cmake --build /home/super/neobotix_workspace/build/neo_nav2_bringup -- -j8 -l8
+[5.595s] DEBUG:colcon.colcon_core.event_handler.log_command:Invoking command in '/home/super/neobotix_workspace/build/neo_nav2_bringup': CMAKE_PREFIX_PATH=${CMAKE_PREFIX_PATH}:/opt/ros/humble /usr/bin/cmake --install /home/super/neobotix_workspace/build/neo_nav2_bringup
+[6.200s] Level 1:colcon.colcon_core.environment:create_environment_scripts_only(neo_nav2_bringup)
+[6.200s] Level 1:colcon.colcon_core.environment:checking '/home/super/neobotix_workspace/install/neo_nav2_bringup' for CMake module files
+[6.201s] DEBUG:colcon.colcon_core.event_handler.log_command:Invoked command in '/home/super/neobotix_workspace/build/neo_nav2_bringup' returned '0': CMAKE_PREFIX_PATH=${CMAKE_PREFIX_PATH}:/opt/ros/humble /usr/bin/cmake --install /home/super/neobotix_workspace/build/neo_nav2_bringup
+[6.202s] Level 1:colcon.colcon_core.environment:checking '/home/super/neobotix_workspace/install/neo_nav2_bringup' for CMake config files
+[6.202s] Level 1:colcon.colcon_core.shell:create_environment_hook('neo_nav2_bringup', 'cmake_prefix_path')
+[6.203s] INFO:colcon.colcon_core.shell:Creating environment hook '/home/super/neobotix_workspace/install/neo_nav2_bringup/share/neo_nav2_bringup/hook/cmake_prefix_path.ps1'
+[6.204s] INFO:colcon.colcon_core.shell:Creating environment descriptor '/home/super/neobotix_workspace/install/neo_nav2_bringup/share/neo_nav2_bringup/hook/cmake_prefix_path.dsv'
+[6.204s] INFO:colcon.colcon_core.shell:Creating environment hook '/home/super/neobotix_workspace/install/neo_nav2_bringup/share/neo_nav2_bringup/hook/cmake_prefix_path.sh'
+[6.205s] Level 1:colcon.colcon_core.environment:checking '/home/super/neobotix_workspace/install/neo_nav2_bringup/bin'
+[6.206s] Level 1:colcon.colcon_core.environment:checking '/home/super/neobotix_workspace/install/neo_nav2_bringup/lib/pkgconfig/neo_nav2_bringup.pc'
+[6.206s] Level 1:colcon.colcon_core.environment:checking '/home/super/neobotix_workspace/install/neo_nav2_bringup/lib/python3.10/site-packages'
+[6.207s] Level 1:colcon.colcon_core.environment:checking '/home/super/neobotix_workspace/install/neo_nav2_bringup/bin'
+[6.208s] INFO:colcon.colcon_core.shell:Creating package script '/home/super/neobotix_workspace/install/neo_nav2_bringup/share/neo_nav2_bringup/package.ps1'
+[6.208s] INFO:colcon.colcon_core.shell:Creating package descriptor '/home/super/neobotix_workspace/install/neo_nav2_bringup/share/neo_nav2_bringup/package.dsv'
+[6.209s] INFO:colcon.colcon_core.shell:Creating package script '/home/super/neobotix_workspace/install/neo_nav2_bringup/share/neo_nav2_bringup/package.sh'
+[6.209s] INFO:colcon.colcon_core.shell:Creating package script '/home/super/neobotix_workspace/install/neo_nav2_bringup/share/neo_nav2_bringup/package.bash'
+[6.210s] INFO:colcon.colcon_core.shell:Creating package script '/home/super/neobotix_workspace/install/neo_nav2_bringup/share/neo_nav2_bringup/package.zsh'
+[6.210s] Level 1:colcon.colcon_core.environment:create_file_with_runtime_dependencies(/home/super/neobotix_workspace/install/neo_nav2_bringup/share/colcon-core/packages/neo_nav2_bringup)
+[6.211s] Level 1:colcon.colcon_core.environment:create_environment_scripts_only(neo_nav2_bringup)
+[6.212s] Level 1:colcon.colcon_core.environment:checking '/home/super/neobotix_workspace/install/neo_nav2_bringup' for CMake module files
+[6.213s] Level 1:colcon.colcon_core.environment:checking '/home/super/neobotix_workspace/install/neo_nav2_bringup' for CMake config files
+[6.214s] Level 1:colcon.colcon_core.shell:create_environment_hook('neo_nav2_bringup', 'cmake_prefix_path')
+[6.214s] INFO:colcon.colcon_core.shell:Creating environment hook '/home/super/neobotix_workspace/install/neo_nav2_bringup/share/neo_nav2_bringup/hook/cmake_prefix_path.ps1'
+[6.215s] INFO:colcon.colcon_core.shell:Creating environment descriptor '/home/super/neobotix_workspace/install/neo_nav2_bringup/share/neo_nav2_bringup/hook/cmake_prefix_path.dsv'
+[6.216s] INFO:colcon.colcon_core.shell:Creating environment hook '/home/super/neobotix_workspace/install/neo_nav2_bringup/share/neo_nav2_bringup/hook/cmake_prefix_path.sh'
+[6.217s] Level 1:colcon.colcon_core.environment:checking '/home/super/neobotix_workspace/install/neo_nav2_bringup/bin'
+[6.217s] Level 1:colcon.colcon_core.environment:checking '/home/super/neobotix_workspace/install/neo_nav2_bringup/lib/pkgconfig/neo_nav2_bringup.pc'
+[6.218s] Level 1:colcon.colcon_core.environment:checking '/home/super/neobotix_workspace/install/neo_nav2_bringup/lib/python3.10/site-packages'
+[6.219s] Level 1:colcon.colcon_core.environment:checking '/home/super/neobotix_workspace/install/neo_nav2_bringup/bin'
+[6.219s] INFO:colcon.colcon_core.shell:Creating package script '/home/super/neobotix_workspace/install/neo_nav2_bringup/share/neo_nav2_bringup/package.ps1'
+[6.221s] INFO:colcon.colcon_core.shell:Creating package descriptor '/home/super/neobotix_workspace/install/neo_nav2_bringup/share/neo_nav2_bringup/package.dsv'
+[6.222s] INFO:colcon.colcon_core.shell:Creating package script '/home/super/neobotix_workspace/install/neo_nav2_bringup/share/neo_nav2_bringup/package.sh'
+[6.224s] INFO:colcon.colcon_core.shell:Creating package script '/home/super/neobotix_workspace/install/neo_nav2_bringup/share/neo_nav2_bringup/package.bash'
+[6.225s] INFO:colcon.colcon_core.shell:Creating package script '/home/super/neobotix_workspace/install/neo_nav2_bringup/share/neo_nav2_bringup/package.zsh'
+[6.227s] Level 1:colcon.colcon_core.environment:create_file_with_runtime_dependencies(/home/super/neobotix_workspace/install/neo_nav2_bringup/share/colcon-core/packages/neo_nav2_bringup)
+[6.227s] INFO:colcon.colcon_ros.task.ament_cmake.build:Building ROS package in '/home/super/neobotix_workspace/src/neo_simulation2' with build type 'ament_cmake'
+[6.228s] INFO:colcon.colcon_cmake.task.cmake.build:Building CMake package in '/home/super/neobotix_workspace/src/neo_simulation2'
+[6.229s] INFO:colcon.colcon_core.shell:Skip shell extension 'powershell' for command environment: Not usable outside of PowerShell
+[6.229s] DEBUG:colcon.colcon_core.shell:Skip shell extension 'dsv' for command environment
+[6.259s] DEBUG:colcon.colcon_core.event_handler.log_command:Invoking command in '/home/super/neobotix_workspace/build/neo_simulation2': CMAKE_PREFIX_PATH=/home/super/neobotix_workspace/install/neo_nav2_bringup:/home/super/neobotix_workspace/install/neo_srvs2:/home/super/neobotix_workspace/install/neo_simulation2:/home/super/neobotix_workspace/install/neo_msgs2:/home/super/neobotix_workspace/install/neo_localization2:/home/super/neobotix_workspace/install/neo_local_planner2:/home/super/neobotix_workspace/install/neo_common2:/opt/ros/humble /usr/bin/cmake /home/super/neobotix_workspace/src/neo_simulation2 -DAMENT_CMAKE_SYMLINK_INSTALL=1 -DCMAKE_INSTALL_PREFIX=/home/super/neobotix_workspace/install/neo_simulation2
+[7.742s] DEBUG:colcon.colcon_core.event_handler.log_command:Invoked command in '/home/super/neobotix_workspace/build/neo_simulation2' returned '0': CMAKE_PREFIX_PATH=/home/super/neobotix_workspace/install/neo_nav2_bringup:/home/super/neobotix_workspace/install/neo_srvs2:/home/super/neobotix_workspace/install/neo_simulation2:/home/super/neobotix_workspace/install/neo_msgs2:/home/super/neobotix_workspace/install/neo_localization2:/home/super/neobotix_workspace/install/neo_local_planner2:/home/super/neobotix_workspace/install/neo_common2:/opt/ros/humble /usr/bin/cmake /home/super/neobotix_workspace/src/neo_simulation2 -DAMENT_CMAKE_SYMLINK_INSTALL=1 -DCMAKE_INSTALL_PREFIX=/home/super/neobotix_workspace/install/neo_simulation2
+[7.743s] DEBUG:colcon.colcon_core.event_handler.log_command:Invoking command in '/home/super/neobotix_workspace/build/neo_simulation2': CMAKE_PREFIX_PATH=/home/super/neobotix_workspace/install/neo_nav2_bringup:/home/super/neobotix_workspace/install/neo_srvs2:/home/super/neobotix_workspace/install/neo_simulation2:/home/super/neobotix_workspace/install/neo_msgs2:/home/super/neobotix_workspace/install/neo_localization2:/home/super/neobotix_workspace/install/neo_local_planner2:/home/super/neobotix_workspace/install/neo_common2:/opt/ros/humble /usr/bin/cmake --build /home/super/neobotix_workspace/build/neo_simulation2 -- -j8 -l8
+[7.837s] DEBUG:colcon.colcon_core.event_handler.log_command:Invoked command in '/home/super/neobotix_workspace/build/neo_simulation2' returned '0': CMAKE_PREFIX_PATH=/home/super/neobotix_workspace/install/neo_nav2_bringup:/home/super/neobotix_workspace/install/neo_srvs2:/home/super/neobotix_workspace/install/neo_simulation2:/home/super/neobotix_workspace/install/neo_msgs2:/home/super/neobotix_workspace/install/neo_localization2:/home/super/neobotix_workspace/install/neo_local_planner2:/home/super/neobotix_workspace/install/neo_common2:/opt/ros/humble /usr/bin/cmake --build /home/super/neobotix_workspace/build/neo_simulation2 -- -j8 -l8
+[7.842s] DEBUG:colcon.colcon_core.event_handler.log_command:Invoking command in '/home/super/neobotix_workspace/build/neo_simulation2': CMAKE_PREFIX_PATH=/home/super/neobotix_workspace/install/neo_nav2_bringup:/home/super/neobotix_workspace/install/neo_srvs2:/home/super/neobotix_workspace/install/neo_simulation2:/home/super/neobotix_workspace/install/neo_msgs2:/home/super/neobotix_workspace/install/neo_localization2:/home/super/neobotix_workspace/install/neo_local_planner2:/home/super/neobotix_workspace/install/neo_common2:/opt/ros/humble /usr/bin/cmake --install /home/super/neobotix_workspace/build/neo_simulation2
+[14.017s] Level 1:colcon.colcon_core.environment:create_environment_scripts_only(neo_simulation2)
+[14.019s] Level 1:colcon.colcon_core.environment:checking '/home/super/neobotix_workspace/install/neo_simulation2' for CMake module files
+[14.021s] Level 1:colcon.colcon_core.environment:checking '/home/super/neobotix_workspace/install/neo_simulation2' for CMake config files
+[14.021s] Level 1:colcon.colcon_core.shell:create_environment_hook('neo_simulation2', 'cmake_prefix_path')
+[14.022s] INFO:colcon.colcon_core.shell:Creating environment hook '/home/super/neobotix_workspace/install/neo_simulation2/share/neo_simulation2/hook/cmake_prefix_path.ps1'
+[14.023s] INFO:colcon.colcon_core.shell:Creating environment descriptor '/home/super/neobotix_workspace/install/neo_simulation2/share/neo_simulation2/hook/cmake_prefix_path.dsv'
+[14.020s] DEBUG:colcon.colcon_core.event_handler.log_command:Invoked command in '/home/super/neobotix_workspace/build/neo_simulation2' returned '0': CMAKE_PREFIX_PATH=/home/super/neobotix_workspace/install/neo_nav2_bringup:/home/super/neobotix_workspace/install/neo_srvs2:/home/super/neobotix_workspace/install/neo_simulation2:/home/super/neobotix_workspace/install/neo_msgs2:/home/super/neobotix_workspace/install/neo_localization2:/home/super/neobotix_workspace/install/neo_local_planner2:/home/super/neobotix_workspace/install/neo_common2:/opt/ros/humble /usr/bin/cmake --install /home/super/neobotix_workspace/build/neo_simulation2
+[14.024s] INFO:colcon.colcon_core.shell:Creating environment hook '/home/super/neobotix_workspace/install/neo_simulation2/share/neo_simulation2/hook/cmake_prefix_path.sh'
+[14.025s] Level 1:colcon.colcon_core.environment:checking '/home/super/neobotix_workspace/install/neo_simulation2/bin'
+[14.025s] Level 1:colcon.colcon_core.environment:checking '/home/super/neobotix_workspace/install/neo_simulation2/lib/pkgconfig/neo_simulation2.pc'
+[14.025s] Level 1:colcon.colcon_core.environment:checking '/home/super/neobotix_workspace/install/neo_simulation2/lib/python3.10/site-packages'
+[14.026s] Level 1:colcon.colcon_core.environment:checking '/home/super/neobotix_workspace/install/neo_simulation2/bin'
+[14.027s] INFO:colcon.colcon_core.shell:Creating package script '/home/super/neobotix_workspace/install/neo_simulation2/share/neo_simulation2/package.ps1'
+[14.028s] INFO:colcon.colcon_core.shell:Creating package descriptor '/home/super/neobotix_workspace/install/neo_simulation2/share/neo_simulation2/package.dsv'
+[14.029s] INFO:colcon.colcon_core.shell:Creating package script '/home/super/neobotix_workspace/install/neo_simulation2/share/neo_simulation2/package.sh'
+[14.029s] INFO:colcon.colcon_core.shell:Creating package script '/home/super/neobotix_workspace/install/neo_simulation2/share/neo_simulation2/package.bash'
+[14.030s] INFO:colcon.colcon_core.shell:Creating package script '/home/super/neobotix_workspace/install/neo_simulation2/share/neo_simulation2/package.zsh'
+[14.031s] Level 1:colcon.colcon_core.environment:create_file_with_runtime_dependencies(/home/super/neobotix_workspace/install/neo_simulation2/share/colcon-core/packages/neo_simulation2)
+[14.032s] Level 1:colcon.colcon_core.environment:create_environment_scripts_only(neo_simulation2)
+[14.033s] Level 1:colcon.colcon_core.environment:checking '/home/super/neobotix_workspace/install/neo_simulation2' for CMake module files
+[14.034s] Level 1:colcon.colcon_core.environment:checking '/home/super/neobotix_workspace/install/neo_simulation2' for CMake config files
+[14.034s] Level 1:colcon.colcon_core.shell:create_environment_hook('neo_simulation2', 'cmake_prefix_path')
+[14.035s] INFO:colcon.colcon_core.shell:Creating environment hook '/home/super/neobotix_workspace/install/neo_simulation2/share/neo_simulation2/hook/cmake_prefix_path.ps1'
+[14.036s] INFO:colcon.colcon_core.shell:Creating environment descriptor '/home/super/neobotix_workspace/install/neo_simulation2/share/neo_simulation2/hook/cmake_prefix_path.dsv'
+[14.037s] INFO:colcon.colcon_core.shell:Creating environment hook '/home/super/neobotix_workspace/install/neo_simulation2/share/neo_simulation2/hook/cmake_prefix_path.sh'
+[14.038s] Level 1:colcon.colcon_core.environment:checking '/home/super/neobotix_workspace/install/neo_simulation2/bin'
+[14.038s] Level 1:colcon.colcon_core.environment:checking '/home/super/neobotix_workspace/install/neo_simulation2/lib/pkgconfig/neo_simulation2.pc'
+[14.039s] Level 1:colcon.colcon_core.environment:checking '/home/super/neobotix_workspace/install/neo_simulation2/lib/python3.10/site-packages'
+[14.039s] Level 1:colcon.colcon_core.environment:checking '/home/super/neobotix_workspace/install/neo_simulation2/bin'
+[14.040s] INFO:colcon.colcon_core.shell:Creating package script '/home/super/neobotix_workspace/install/neo_simulation2/share/neo_simulation2/package.ps1'
+[14.041s] INFO:colcon.colcon_core.shell:Creating package descriptor '/home/super/neobotix_workspace/install/neo_simulation2/share/neo_simulation2/package.dsv'
+[14.042s] INFO:colcon.colcon_core.shell:Creating package script '/home/super/neobotix_workspace/install/neo_simulation2/share/neo_simulation2/package.sh'
+[14.043s] INFO:colcon.colcon_core.shell:Creating package script '/home/super/neobotix_workspace/install/neo_simulation2/share/neo_simulation2/package.bash'
+[14.044s] INFO:colcon.colcon_core.shell:Creating package script '/home/super/neobotix_workspace/install/neo_simulation2/share/neo_simulation2/package.zsh'
+[14.045s] Level 1:colcon.colcon_core.environment:create_file_with_runtime_dependencies(/home/super/neobotix_workspace/install/neo_simulation2/share/colcon-core/packages/neo_simulation2)
+[39.344s] DEBUG:colcon.colcon_core.event_handler.log_command:Invoked command in '/home/super/neobotix_workspace/build/neo_msgs2' returned '0': CMAKE_PREFIX_PATH=${CMAKE_PREFIX_PATH}:/opt/ros/humble /usr/bin/cmake --build /home/super/neobotix_workspace/build/neo_msgs2 -- -j8 -l8
+[39.348s] DEBUG:colcon.colcon_core.event_handler.log_command:Invoking command in '/home/super/neobotix_workspace/build/neo_msgs2': CMAKE_PREFIX_PATH=${CMAKE_PREFIX_PATH}:/opt/ros/humble /usr/bin/cmake --install /home/super/neobotix_workspace/build/neo_msgs2
+[39.898s] DEBUG:colcon.colcon_core.event_handler.log_command:Invoked command in '/home/super/neobotix_workspace/build/neo_local_planner2' returned '0': CMAKE_PREFIX_PATH=${CMAKE_PREFIX_PATH}:/opt/ros/humble /usr/bin/cmake --build /home/super/neobotix_workspace/build/neo_local_planner2 -- -j8 -l8
+[39.902s] DEBUG:colcon.colcon_core.event_handler.log_command:Invoking command in '/home/super/neobotix_workspace/build/neo_local_planner2': CMAKE_PREFIX_PATH=${CMAKE_PREFIX_PATH}:/opt/ros/humble /usr/bin/cmake --install /home/super/neobotix_workspace/build/neo_local_planner2
+[40.365s] Level 1:colcon.colcon_core.environment:create_environment_scripts_only(neo_local_planner2)
+[40.366s] Level 1:colcon.colcon_core.environment:checking '/home/super/neobotix_workspace/install/neo_local_planner2' for CMake module files
+[40.367s] DEBUG:colcon.colcon_core.event_handler.log_command:Invoked command in '/home/super/neobotix_workspace/build/neo_local_planner2' returned '0': CMAKE_PREFIX_PATH=${CMAKE_PREFIX_PATH}:/opt/ros/humble /usr/bin/cmake --install /home/super/neobotix_workspace/build/neo_local_planner2
+[40.368s] Level 1:colcon.colcon_core.environment:checking '/home/super/neobotix_workspace/install/neo_local_planner2' for CMake config files
+[40.368s] Level 1:colcon.colcon_core.shell:create_environment_hook('neo_local_planner2', 'cmake_prefix_path')
+[40.369s] INFO:colcon.colcon_core.shell:Creating environment hook '/home/super/neobotix_workspace/install/neo_local_planner2/share/neo_local_planner2/hook/cmake_prefix_path.ps1'
+[40.370s] INFO:colcon.colcon_core.shell:Creating environment descriptor '/home/super/neobotix_workspace/install/neo_local_planner2/share/neo_local_planner2/hook/cmake_prefix_path.dsv'
+[40.370s] INFO:colcon.colcon_core.shell:Creating environment hook '/home/super/neobotix_workspace/install/neo_local_planner2/share/neo_local_planner2/hook/cmake_prefix_path.sh'
+[40.371s] Level 1:colcon.colcon_core.environment:checking '/home/super/neobotix_workspace/install/neo_local_planner2/lib'
+[40.372s] Level 1:colcon.colcon_core.shell:create_environment_hook('neo_local_planner2', 'ld_library_path_lib')
+[40.372s] INFO:colcon.colcon_core.shell:Creating environment hook '/home/super/neobotix_workspace/install/neo_local_planner2/share/neo_local_planner2/hook/ld_library_path_lib.ps1'
+[40.373s] INFO:colcon.colcon_core.shell:Creating environment descriptor '/home/super/neobotix_workspace/install/neo_local_planner2/share/neo_local_planner2/hook/ld_library_path_lib.dsv'
+[40.373s] INFO:colcon.colcon_core.shell:Creating environment hook '/home/super/neobotix_workspace/install/neo_local_planner2/share/neo_local_planner2/hook/ld_library_path_lib.sh'
+[40.374s] Level 1:colcon.colcon_core.environment:checking '/home/super/neobotix_workspace/install/neo_local_planner2/bin'
+[40.374s] Level 1:colcon.colcon_core.environment:checking '/home/super/neobotix_workspace/install/neo_local_planner2/lib/pkgconfig/neo_local_planner2.pc'
+[40.374s] Level 1:colcon.colcon_core.environment:checking '/home/super/neobotix_workspace/install/neo_local_planner2/lib/python3.10/site-packages'
+[40.376s] Level 1:colcon.colcon_core.environment:checking '/home/super/neobotix_workspace/install/neo_local_planner2/bin'
+[40.377s] INFO:colcon.colcon_core.shell:Creating package script '/home/super/neobotix_workspace/install/neo_local_planner2/share/neo_local_planner2/package.ps1'
+[40.378s] INFO:colcon.colcon_core.shell:Creating package descriptor '/home/super/neobotix_workspace/install/neo_local_planner2/share/neo_local_planner2/package.dsv'
+[40.379s] INFO:colcon.colcon_core.shell:Creating package script '/home/super/neobotix_workspace/install/neo_local_planner2/share/neo_local_planner2/package.sh'
+[40.379s] INFO:colcon.colcon_core.shell:Creating package script '/home/super/neobotix_workspace/install/neo_local_planner2/share/neo_local_planner2/package.bash'
+[40.380s] INFO:colcon.colcon_core.shell:Creating package script '/home/super/neobotix_workspace/install/neo_local_planner2/share/neo_local_planner2/package.zsh'
+[40.380s] Level 1:colcon.colcon_core.environment:create_file_with_runtime_dependencies(/home/super/neobotix_workspace/install/neo_local_planner2/share/colcon-core/packages/neo_local_planner2)
+[40.382s] Level 1:colcon.colcon_core.environment:create_environment_scripts_only(neo_local_planner2)
+[40.382s] Level 1:colcon.colcon_core.environment:checking '/home/super/neobotix_workspace/install/neo_local_planner2' for CMake module files
+[40.384s] Level 1:colcon.colcon_core.environment:checking '/home/super/neobotix_workspace/install/neo_local_planner2' for CMake config files
+[40.384s] Level 1:colcon.colcon_core.shell:create_environment_hook('neo_local_planner2', 'cmake_prefix_path')
+[40.385s] INFO:colcon.colcon_core.shell:Creating environment hook '/home/super/neobotix_workspace/install/neo_local_planner2/share/neo_local_planner2/hook/cmake_prefix_path.ps1'
+[40.386s] INFO:colcon.colcon_core.shell:Creating environment descriptor '/home/super/neobotix_workspace/install/neo_local_planner2/share/neo_local_planner2/hook/cmake_prefix_path.dsv'
+[40.387s] INFO:colcon.colcon_core.shell:Creating environment hook '/home/super/neobotix_workspace/install/neo_local_planner2/share/neo_local_planner2/hook/cmake_prefix_path.sh'
+[40.388s] Level 1:colcon.colcon_core.environment:checking '/home/super/neobotix_workspace/install/neo_local_planner2/lib'
+[40.388s] Level 1:colcon.colcon_core.shell:create_environment_hook('neo_local_planner2', 'ld_library_path_lib')
+[40.388s] INFO:colcon.colcon_core.shell:Creating environment hook '/home/super/neobotix_workspace/install/neo_local_planner2/share/neo_local_planner2/hook/ld_library_path_lib.ps1'
+[40.390s] INFO:colcon.colcon_core.shell:Creating environment descriptor '/home/super/neobotix_workspace/install/neo_local_planner2/share/neo_local_planner2/hook/ld_library_path_lib.dsv'
+[40.391s] INFO:colcon.colcon_core.shell:Creating environment hook '/home/super/neobotix_workspace/install/neo_local_planner2/share/neo_local_planner2/hook/ld_library_path_lib.sh'
+[40.392s] Level 1:colcon.colcon_core.environment:checking '/home/super/neobotix_workspace/install/neo_local_planner2/bin'
+[40.392s] Level 1:colcon.colcon_core.environment:checking '/home/super/neobotix_workspace/install/neo_local_planner2/lib/pkgconfig/neo_local_planner2.pc'
+[40.392s] Level 1:colcon.colcon_core.environment:checking '/home/super/neobotix_workspace/install/neo_local_planner2/lib/python3.10/site-packages'
+[40.393s] Level 1:colcon.colcon_core.environment:checking '/home/super/neobotix_workspace/install/neo_local_planner2/bin'
+[40.393s] INFO:colcon.colcon_core.shell:Creating package script '/home/super/neobotix_workspace/install/neo_local_planner2/share/neo_local_planner2/package.ps1'
+[40.395s] INFO:colcon.colcon_core.shell:Creating package descriptor '/home/super/neobotix_workspace/install/neo_local_planner2/share/neo_local_planner2/package.dsv'
+[40.396s] INFO:colcon.colcon_core.shell:Creating package script '/home/super/neobotix_workspace/install/neo_local_planner2/share/neo_local_planner2/package.sh'
+[40.398s] INFO:colcon.colcon_core.shell:Creating package script '/home/super/neobotix_workspace/install/neo_local_planner2/share/neo_local_planner2/package.bash'
+[40.399s] INFO:colcon.colcon_core.shell:Creating package script '/home/super/neobotix_workspace/install/neo_local_planner2/share/neo_local_planner2/package.zsh'
+[40.400s] Level 1:colcon.colcon_core.environment:create_file_with_runtime_dependencies(/home/super/neobotix_workspace/install/neo_local_planner2/share/colcon-core/packages/neo_local_planner2)
+[43.304s] Level 1:colcon.colcon_core.environment:create_environment_scripts_only(neo_msgs2)
+[43.305s] Level 1:colcon.colcon_core.environment:checking '/home/super/neobotix_workspace/install/neo_msgs2' for CMake module files
+[43.306s] DEBUG:colcon.colcon_core.event_handler.log_command:Invoked command in '/home/super/neobotix_workspace/build/neo_msgs2' returned '0': CMAKE_PREFIX_PATH=${CMAKE_PREFIX_PATH}:/opt/ros/humble /usr/bin/cmake --install /home/super/neobotix_workspace/build/neo_msgs2
+[43.307s] Level 1:colcon.colcon_core.environment:checking '/home/super/neobotix_workspace/install/neo_msgs2' for CMake config files
+[43.308s] Level 1:colcon.colcon_core.shell:create_environment_hook('neo_msgs2', 'cmake_prefix_path')
+[43.308s] INFO:colcon.colcon_core.shell:Creating environment hook '/home/super/neobotix_workspace/install/neo_msgs2/share/neo_msgs2/hook/cmake_prefix_path.ps1'
+[43.309s] INFO:colcon.colcon_core.shell:Creating environment descriptor '/home/super/neobotix_workspace/install/neo_msgs2/share/neo_msgs2/hook/cmake_prefix_path.dsv'
+[43.310s] INFO:colcon.colcon_core.shell:Creating environment hook '/home/super/neobotix_workspace/install/neo_msgs2/share/neo_msgs2/hook/cmake_prefix_path.sh'
+[43.311s] Level 1:colcon.colcon_core.environment:checking '/home/super/neobotix_workspace/install/neo_msgs2/lib'
+[43.311s] Level 1:colcon.colcon_core.shell:create_environment_hook('neo_msgs2', 'ld_library_path_lib')
+[43.312s] INFO:colcon.colcon_core.shell:Creating environment hook '/home/super/neobotix_workspace/install/neo_msgs2/share/neo_msgs2/hook/ld_library_path_lib.ps1'
+[43.313s] INFO:colcon.colcon_core.shell:Creating environment descriptor '/home/super/neobotix_workspace/install/neo_msgs2/share/neo_msgs2/hook/ld_library_path_lib.dsv'
+[43.314s] INFO:colcon.colcon_core.shell:Creating environment hook '/home/super/neobotix_workspace/install/neo_msgs2/share/neo_msgs2/hook/ld_library_path_lib.sh'
+[43.315s] Level 1:colcon.colcon_core.environment:checking '/home/super/neobotix_workspace/install/neo_msgs2/bin'
+[43.315s] Level 1:colcon.colcon_core.environment:checking '/home/super/neobotix_workspace/install/neo_msgs2/lib/pkgconfig/neo_msgs2.pc'
+[43.316s] Level 1:colcon.colcon_core.environment:checking '/home/super/neobotix_workspace/install/neo_msgs2/lib/python3.10/site-packages'
+[43.316s] Level 1:colcon.colcon_core.environment:checking '/home/super/neobotix_workspace/install/neo_msgs2/bin'
+[43.317s] INFO:colcon.colcon_core.shell:Creating package script '/home/super/neobotix_workspace/install/neo_msgs2/share/neo_msgs2/package.ps1'
+[43.318s] INFO:colcon.colcon_core.shell:Creating package descriptor '/home/super/neobotix_workspace/install/neo_msgs2/share/neo_msgs2/package.dsv'
+[43.319s] INFO:colcon.colcon_core.shell:Creating package script '/home/super/neobotix_workspace/install/neo_msgs2/share/neo_msgs2/package.sh'
+[43.320s] INFO:colcon.colcon_core.shell:Creating package script '/home/super/neobotix_workspace/install/neo_msgs2/share/neo_msgs2/package.bash'
+[43.321s] INFO:colcon.colcon_core.shell:Creating package script '/home/super/neobotix_workspace/install/neo_msgs2/share/neo_msgs2/package.zsh'
+[43.321s] Level 1:colcon.colcon_core.environment:create_file_with_runtime_dependencies(/home/super/neobotix_workspace/install/neo_msgs2/share/colcon-core/packages/neo_msgs2)
+[43.323s] Level 1:colcon.colcon_core.environment:create_environment_scripts_only(neo_msgs2)
+[43.323s] Level 1:colcon.colcon_core.environment:checking '/home/super/neobotix_workspace/install/neo_msgs2' for CMake module files
+[43.325s] Level 1:colcon.colcon_core.environment:checking '/home/super/neobotix_workspace/install/neo_msgs2' for CMake config files
+[43.325s] Level 1:colcon.colcon_core.shell:create_environment_hook('neo_msgs2', 'cmake_prefix_path')
+[43.326s] INFO:colcon.colcon_core.shell:Creating environment hook '/home/super/neobotix_workspace/install/neo_msgs2/share/neo_msgs2/hook/cmake_prefix_path.ps1'
+[43.327s] INFO:colcon.colcon_core.shell:Creating environment descriptor '/home/super/neobotix_workspace/install/neo_msgs2/share/neo_msgs2/hook/cmake_prefix_path.dsv'
+[43.327s] INFO:colcon.colcon_core.shell:Creating environment hook '/home/super/neobotix_workspace/install/neo_msgs2/share/neo_msgs2/hook/cmake_prefix_path.sh'
+[43.328s] Level 1:colcon.colcon_core.environment:checking '/home/super/neobotix_workspace/install/neo_msgs2/lib'
+[43.328s] Level 1:colcon.colcon_core.shell:create_environment_hook('neo_msgs2', 'ld_library_path_lib')
+[43.328s] INFO:colcon.colcon_core.shell:Creating environment hook '/home/super/neobotix_workspace/install/neo_msgs2/share/neo_msgs2/hook/ld_library_path_lib.ps1'
+[43.329s] INFO:colcon.colcon_core.shell:Creating environment descriptor '/home/super/neobotix_workspace/install/neo_msgs2/share/neo_msgs2/hook/ld_library_path_lib.dsv'
+[43.330s] INFO:colcon.colcon_core.shell:Creating environment hook '/home/super/neobotix_workspace/install/neo_msgs2/share/neo_msgs2/hook/ld_library_path_lib.sh'
+[43.330s] Level 1:colcon.colcon_core.environment:checking '/home/super/neobotix_workspace/install/neo_msgs2/bin'
+[43.330s] Level 1:colcon.colcon_core.environment:checking '/home/super/neobotix_workspace/install/neo_msgs2/lib/pkgconfig/neo_msgs2.pc'
+[43.331s] Level 1:colcon.colcon_core.environment:checking '/home/super/neobotix_workspace/install/neo_msgs2/lib/python3.10/site-packages'
+[43.331s] Level 1:colcon.colcon_core.environment:checking '/home/super/neobotix_workspace/install/neo_msgs2/bin'
+[43.332s] INFO:colcon.colcon_core.shell:Creating package script '/home/super/neobotix_workspace/install/neo_msgs2/share/neo_msgs2/package.ps1'
+[43.332s] INFO:colcon.colcon_core.shell:Creating package descriptor '/home/super/neobotix_workspace/install/neo_msgs2/share/neo_msgs2/package.dsv'
+[43.334s] INFO:colcon.colcon_core.shell:Creating package script '/home/super/neobotix_workspace/install/neo_msgs2/share/neo_msgs2/package.sh'
+[43.335s] INFO:colcon.colcon_core.shell:Creating package script '/home/super/neobotix_workspace/install/neo_msgs2/share/neo_msgs2/package.bash'
+[43.336s] INFO:colcon.colcon_core.shell:Creating package script '/home/super/neobotix_workspace/install/neo_msgs2/share/neo_msgs2/package.zsh'
+[43.337s] Level 1:colcon.colcon_core.environment:create_file_with_runtime_dependencies(/home/super/neobotix_workspace/install/neo_msgs2/share/colcon-core/packages/neo_msgs2)
+[43.338s] INFO:colcon.colcon_ros.task.ament_cmake.build:Building ROS package in '/home/super/neobotix_workspace/src/neo_srvs2' with build type 'ament_cmake'
+[43.339s] INFO:colcon.colcon_cmake.task.cmake.build:Building CMake package in '/home/super/neobotix_workspace/src/neo_srvs2'
+[43.340s] INFO:colcon.colcon_core.shell:Skip shell extension 'powershell' for command environment: Not usable outside of PowerShell
+[43.340s] DEBUG:colcon.colcon_core.shell:Skip shell extension 'dsv' for command environment
+[43.360s] DEBUG:colcon.colcon_core.event_handler.log_command:Invoking command in '/home/super/neobotix_workspace/build/neo_srvs2': CMAKE_PREFIX_PATH=/home/super/neobotix_workspace/install/neo_msgs2:/home/super/neobotix_workspace/install/neo_srvs2:/home/super/neobotix_workspace/install/neo_simulation2:/home/super/neobotix_workspace/install/neo_nav2_bringup:/home/super/neobotix_workspace/install/neo_localization2:/home/super/neobotix_workspace/install/neo_local_planner2:/home/super/neobotix_workspace/install/neo_common2:/opt/ros/humble LD_LIBRARY_PATH=/home/super/neobotix_workspace/install/neo_msgs2/lib:/home/super/neobotix_workspace/install/neo_srvs2/lib:/home/super/neobotix_workspace/install/neo_localization2/lib:/home/super/neobotix_workspace/install/neo_local_planner2/lib:/usr/lib/x86_64-linux-gnu/gazebo-11/plugins:/opt/ros/humble/opt/rviz_ogre_vendor/lib:/opt/ros/humble/lib/x86_64-linux-gnu:/opt/ros/humble/opt/libphidget22/lib:/opt/ros/humble/lib /usr/bin/cmake /home/super/neobotix_workspace/src/neo_srvs2 -DAMENT_CMAKE_SYMLINK_INSTALL=1 -DCMAKE_INSTALL_PREFIX=/home/super/neobotix_workspace/install/neo_srvs2
+[47.328s] DEBUG:colcon.colcon_core.event_handler.log_command:Invoked command in '/home/super/neobotix_workspace/build/neo_srvs2' returned '0': CMAKE_PREFIX_PATH=/home/super/neobotix_workspace/install/neo_msgs2:/home/super/neobotix_workspace/install/neo_srvs2:/home/super/neobotix_workspace/install/neo_simulation2:/home/super/neobotix_workspace/install/neo_nav2_bringup:/home/super/neobotix_workspace/install/neo_localization2:/home/super/neobotix_workspace/install/neo_local_planner2:/home/super/neobotix_workspace/install/neo_common2:/opt/ros/humble LD_LIBRARY_PATH=/home/super/neobotix_workspace/install/neo_msgs2/lib:/home/super/neobotix_workspace/install/neo_srvs2/lib:/home/super/neobotix_workspace/install/neo_localization2/lib:/home/super/neobotix_workspace/install/neo_local_planner2/lib:/usr/lib/x86_64-linux-gnu/gazebo-11/plugins:/opt/ros/humble/opt/rviz_ogre_vendor/lib:/opt/ros/humble/lib/x86_64-linux-gnu:/opt/ros/humble/opt/libphidget22/lib:/opt/ros/humble/lib /usr/bin/cmake /home/super/neobotix_workspace/src/neo_srvs2 -DAMENT_CMAKE_SYMLINK_INSTALL=1 -DCMAKE_INSTALL_PREFIX=/home/super/neobotix_workspace/install/neo_srvs2
+[47.331s] DEBUG:colcon.colcon_core.event_handler.log_command:Invoking command in '/home/super/neobotix_workspace/build/neo_srvs2': CMAKE_PREFIX_PATH=/home/super/neobotix_workspace/install/neo_msgs2:/home/super/neobotix_workspace/install/neo_srvs2:/home/super/neobotix_workspace/install/neo_simulation2:/home/super/neobotix_workspace/install/neo_nav2_bringup:/home/super/neobotix_workspace/install/neo_localization2:/home/super/neobotix_workspace/install/neo_local_planner2:/home/super/neobotix_workspace/install/neo_common2:/opt/ros/humble LD_LIBRARY_PATH=/home/super/neobotix_workspace/install/neo_msgs2/lib:/home/super/neobotix_workspace/install/neo_srvs2/lib:/home/super/neobotix_workspace/install/neo_localization2/lib:/home/super/neobotix_workspace/install/neo_local_planner2/lib:/usr/lib/x86_64-linux-gnu/gazebo-11/plugins:/opt/ros/humble/opt/rviz_ogre_vendor/lib:/opt/ros/humble/lib/x86_64-linux-gnu:/opt/ros/humble/opt/libphidget22/lib:/opt/ros/humble/lib /usr/bin/cmake --build /home/super/neobotix_workspace/build/neo_srvs2 -- -j8 -l8
+[56.977s] DEBUG:colcon.colcon_core.event_handler.log_command:Invoked command in '/home/super/neobotix_workspace/build/neo_localization2' returned '0': CMAKE_PREFIX_PATH=${CMAKE_PREFIX_PATH}:/opt/ros/humble /usr/bin/cmake --build /home/super/neobotix_workspace/build/neo_localization2 -- -j8 -l8
+[56.980s] DEBUG:colcon.colcon_core.event_handler.log_command:Invoking command in '/home/super/neobotix_workspace/build/neo_localization2': CMAKE_PREFIX_PATH=${CMAKE_PREFIX_PATH}:/opt/ros/humble /usr/bin/cmake --install /home/super/neobotix_workspace/build/neo_localization2
+[57.452s] Level 1:colcon.colcon_core.environment:create_environment_scripts_only(neo_localization2)
+[57.453s] Level 1:colcon.colcon_core.environment:checking '/home/super/neobotix_workspace/install/neo_localization2' for CMake module files
+[57.454s] DEBUG:colcon.colcon_core.event_handler.log_command:Invoked command in '/home/super/neobotix_workspace/build/neo_localization2' returned '0': CMAKE_PREFIX_PATH=${CMAKE_PREFIX_PATH}:/opt/ros/humble /usr/bin/cmake --install /home/super/neobotix_workspace/build/neo_localization2
+[57.454s] Level 1:colcon.colcon_core.environment:checking '/home/super/neobotix_workspace/install/neo_localization2' for CMake config files
+[57.455s] Level 1:colcon.colcon_core.shell:create_environment_hook('neo_localization2', 'cmake_prefix_path')
+[57.456s] INFO:colcon.colcon_core.shell:Creating environment hook '/home/super/neobotix_workspace/install/neo_localization2/share/neo_localization2/hook/cmake_prefix_path.ps1'
+[57.456s] INFO:colcon.colcon_core.shell:Creating environment descriptor '/home/super/neobotix_workspace/install/neo_localization2/share/neo_localization2/hook/cmake_prefix_path.dsv'
+[57.457s] INFO:colcon.colcon_core.shell:Creating environment hook '/home/super/neobotix_workspace/install/neo_localization2/share/neo_localization2/hook/cmake_prefix_path.sh'
+[57.458s] Level 1:colcon.colcon_core.environment:checking '/home/super/neobotix_workspace/install/neo_localization2/lib'
+[57.458s] Level 1:colcon.colcon_core.environment:checking '/home/super/neobotix_workspace/install/neo_localization2/bin'
+[57.458s] Level 1:colcon.colcon_core.environment:checking '/home/super/neobotix_workspace/install/neo_localization2/lib/pkgconfig/neo_localization2.pc'
+[57.458s] Level 1:colcon.colcon_core.environment:checking '/home/super/neobotix_workspace/install/neo_localization2/lib/python3.10/site-packages'
+[57.459s] Level 1:colcon.colcon_core.environment:checking '/home/super/neobotix_workspace/install/neo_localization2/bin'
+[57.460s] INFO:colcon.colcon_core.shell:Creating package script '/home/super/neobotix_workspace/install/neo_localization2/share/neo_localization2/package.ps1'
+[57.461s] INFO:colcon.colcon_core.shell:Creating package descriptor '/home/super/neobotix_workspace/install/neo_localization2/share/neo_localization2/package.dsv'
+[57.462s] INFO:colcon.colcon_core.shell:Creating package script '/home/super/neobotix_workspace/install/neo_localization2/share/neo_localization2/package.sh'
+[57.462s] INFO:colcon.colcon_core.shell:Creating package script '/home/super/neobotix_workspace/install/neo_localization2/share/neo_localization2/package.bash'
+[57.463s] INFO:colcon.colcon_core.shell:Creating package script '/home/super/neobotix_workspace/install/neo_localization2/share/neo_localization2/package.zsh'
+[57.464s] Level 1:colcon.colcon_core.environment:create_file_with_runtime_dependencies(/home/super/neobotix_workspace/install/neo_localization2/share/colcon-core/packages/neo_localization2)
+[57.465s] Level 1:colcon.colcon_core.environment:create_environment_scripts_only(neo_localization2)
+[57.465s] Level 1:colcon.colcon_core.environment:checking '/home/super/neobotix_workspace/install/neo_localization2' for CMake module files
+[57.466s] Level 1:colcon.colcon_core.environment:checking '/home/super/neobotix_workspace/install/neo_localization2' for CMake config files
+[57.467s] Level 1:colcon.colcon_core.shell:create_environment_hook('neo_localization2', 'cmake_prefix_path')
+[57.467s] INFO:colcon.colcon_core.shell:Creating environment hook '/home/super/neobotix_workspace/install/neo_localization2/share/neo_localization2/hook/cmake_prefix_path.ps1'
+[57.468s] INFO:colcon.colcon_core.shell:Creating environment descriptor '/home/super/neobotix_workspace/install/neo_localization2/share/neo_localization2/hook/cmake_prefix_path.dsv'
+[57.468s] INFO:colcon.colcon_core.shell:Creating environment hook '/home/super/neobotix_workspace/install/neo_localization2/share/neo_localization2/hook/cmake_prefix_path.sh'
+[57.469s] Level 1:colcon.colcon_core.environment:checking '/home/super/neobotix_workspace/install/neo_localization2/lib'
+[57.470s] Level 1:colcon.colcon_core.environment:checking '/home/super/neobotix_workspace/install/neo_localization2/bin'
+[57.470s] Level 1:colcon.colcon_core.environment:checking '/home/super/neobotix_workspace/install/neo_localization2/lib/pkgconfig/neo_localization2.pc'
+[57.470s] Level 1:colcon.colcon_core.environment:checking '/home/super/neobotix_workspace/install/neo_localization2/lib/python3.10/site-packages'
+[57.471s] Level 1:colcon.colcon_core.environment:checking '/home/super/neobotix_workspace/install/neo_localization2/bin'
+[57.471s] INFO:colcon.colcon_core.shell:Creating package script '/home/super/neobotix_workspace/install/neo_localization2/share/neo_localization2/package.ps1'
+[57.472s] INFO:colcon.colcon_core.shell:Creating package descriptor '/home/super/neobotix_workspace/install/neo_localization2/share/neo_localization2/package.dsv'
+[57.473s] INFO:colcon.colcon_core.shell:Creating package script '/home/super/neobotix_workspace/install/neo_localization2/share/neo_localization2/package.sh'
+[57.474s] INFO:colcon.colcon_core.shell:Creating package script '/home/super/neobotix_workspace/install/neo_localization2/share/neo_localization2/package.bash'
+[57.475s] INFO:colcon.colcon_core.shell:Creating package script '/home/super/neobotix_workspace/install/neo_localization2/share/neo_localization2/package.zsh'
+[57.475s] Level 1:colcon.colcon_core.environment:create_file_with_runtime_dependencies(/home/super/neobotix_workspace/install/neo_localization2/share/colcon-core/packages/neo_localization2)
+[81.281s] DEBUG:colcon.colcon_core.event_handler.log_command:Invoked command in '/home/super/neobotix_workspace/build/neo_srvs2' returned '0': CMAKE_PREFIX_PATH=/home/super/neobotix_workspace/install/neo_msgs2:/home/super/neobotix_workspace/install/neo_srvs2:/home/super/neobotix_workspace/install/neo_simulation2:/home/super/neobotix_workspace/install/neo_nav2_bringup:/home/super/neobotix_workspace/install/neo_localization2:/home/super/neobotix_workspace/install/neo_local_planner2:/home/super/neobotix_workspace/install/neo_common2:/opt/ros/humble LD_LIBRARY_PATH=/home/super/neobotix_workspace/install/neo_msgs2/lib:/home/super/neobotix_workspace/install/neo_srvs2/lib:/home/super/neobotix_workspace/install/neo_localization2/lib:/home/super/neobotix_workspace/install/neo_local_planner2/lib:/usr/lib/x86_64-linux-gnu/gazebo-11/plugins:/opt/ros/humble/opt/rviz_ogre_vendor/lib:/opt/ros/humble/lib/x86_64-linux-gnu:/opt/ros/humble/opt/libphidget22/lib:/opt/ros/humble/lib /usr/bin/cmake --build /home/super/neobotix_workspace/build/neo_srvs2 -- -j8 -l8
+[81.282s] DEBUG:colcon.colcon_core.event_handler.log_command:Invoking command in '/home/super/neobotix_workspace/build/neo_srvs2': CMAKE_PREFIX_PATH=/home/super/neobotix_workspace/install/neo_msgs2:/home/super/neobotix_workspace/install/neo_srvs2:/home/super/neobotix_workspace/install/neo_simulation2:/home/super/neobotix_workspace/install/neo_nav2_bringup:/home/super/neobotix_workspace/install/neo_localization2:/home/super/neobotix_workspace/install/neo_local_planner2:/home/super/neobotix_workspace/install/neo_common2:/opt/ros/humble LD_LIBRARY_PATH=/home/super/neobotix_workspace/install/neo_msgs2/lib:/home/super/neobotix_workspace/install/neo_srvs2/lib:/home/super/neobotix_workspace/install/neo_localization2/lib:/home/super/neobotix_workspace/install/neo_local_planner2/lib:/usr/lib/x86_64-linux-gnu/gazebo-11/plugins:/opt/ros/humble/opt/rviz_ogre_vendor/lib:/opt/ros/humble/lib/x86_64-linux-gnu:/opt/ros/humble/opt/libphidget22/lib:/opt/ros/humble/lib /usr/bin/cmake --install /home/super/neobotix_workspace/build/neo_srvs2
+[86.247s] Level 1:colcon.colcon_core.environment:create_environment_scripts_only(neo_srvs2)
+[86.247s] Level 1:colcon.colcon_core.environment:checking '/home/super/neobotix_workspace/install/neo_srvs2' for CMake module files
+[86.248s] DEBUG:colcon.colcon_core.event_handler.log_command:Invoked command in '/home/super/neobotix_workspace/build/neo_srvs2' returned '0': CMAKE_PREFIX_PATH=/home/super/neobotix_workspace/install/neo_msgs2:/home/super/neobotix_workspace/install/neo_srvs2:/home/super/neobotix_workspace/install/neo_simulation2:/home/super/neobotix_workspace/install/neo_nav2_bringup:/home/super/neobotix_workspace/install/neo_localization2:/home/super/neobotix_workspace/install/neo_local_planner2:/home/super/neobotix_workspace/install/neo_common2:/opt/ros/humble LD_LIBRARY_PATH=/home/super/neobotix_workspace/install/neo_msgs2/lib:/home/super/neobotix_workspace/install/neo_srvs2/lib:/home/super/neobotix_workspace/install/neo_localization2/lib:/home/super/neobotix_workspace/install/neo_local_planner2/lib:/usr/lib/x86_64-linux-gnu/gazebo-11/plugins:/opt/ros/humble/opt/rviz_ogre_vendor/lib:/opt/ros/humble/lib/x86_64-linux-gnu:/opt/ros/humble/opt/libphidget22/lib:/opt/ros/humble/lib /usr/bin/cmake --install /home/super/neobotix_workspace/build/neo_srvs2
+[86.249s] Level 1:colcon.colcon_core.environment:checking '/home/super/neobotix_workspace/install/neo_srvs2' for CMake config files
+[86.250s] Level 1:colcon.colcon_core.shell:create_environment_hook('neo_srvs2', 'cmake_prefix_path')
+[86.250s] INFO:colcon.colcon_core.shell:Creating environment hook '/home/super/neobotix_workspace/install/neo_srvs2/share/neo_srvs2/hook/cmake_prefix_path.ps1'
+[86.251s] INFO:colcon.colcon_core.shell:Creating environment descriptor '/home/super/neobotix_workspace/install/neo_srvs2/share/neo_srvs2/hook/cmake_prefix_path.dsv'
+[86.251s] INFO:colcon.colcon_core.shell:Creating environment hook '/home/super/neobotix_workspace/install/neo_srvs2/share/neo_srvs2/hook/cmake_prefix_path.sh'
+[86.252s] Level 1:colcon.colcon_core.environment:checking '/home/super/neobotix_workspace/install/neo_srvs2/lib'
+[86.252s] Level 1:colcon.colcon_core.shell:create_environment_hook('neo_srvs2', 'ld_library_path_lib')
+[86.253s] INFO:colcon.colcon_core.shell:Creating environment hook '/home/super/neobotix_workspace/install/neo_srvs2/share/neo_srvs2/hook/ld_library_path_lib.ps1'
+[86.254s] INFO:colcon.colcon_core.shell:Creating environment descriptor '/home/super/neobotix_workspace/install/neo_srvs2/share/neo_srvs2/hook/ld_library_path_lib.dsv'
+[86.255s] INFO:colcon.colcon_core.shell:Creating environment hook '/home/super/neobotix_workspace/install/neo_srvs2/share/neo_srvs2/hook/ld_library_path_lib.sh'
+[86.256s] Level 1:colcon.colcon_core.environment:checking '/home/super/neobotix_workspace/install/neo_srvs2/bin'
+[86.256s] Level 1:colcon.colcon_core.environment:checking '/home/super/neobotix_workspace/install/neo_srvs2/lib/pkgconfig/neo_srvs2.pc'
+[86.257s] Level 1:colcon.colcon_core.environment:checking '/home/super/neobotix_workspace/install/neo_srvs2/lib/python3.10/site-packages'
+[86.258s] Level 1:colcon.colcon_core.environment:checking '/home/super/neobotix_workspace/install/neo_srvs2/bin'
+[86.259s] INFO:colcon.colcon_core.shell:Creating package script '/home/super/neobotix_workspace/install/neo_srvs2/share/neo_srvs2/package.ps1'
+[86.260s] INFO:colcon.colcon_core.shell:Creating package descriptor '/home/super/neobotix_workspace/install/neo_srvs2/share/neo_srvs2/package.dsv'
+[86.261s] INFO:colcon.colcon_core.shell:Creating package script '/home/super/neobotix_workspace/install/neo_srvs2/share/neo_srvs2/package.sh'
+[86.262s] INFO:colcon.colcon_core.shell:Creating package script '/home/super/neobotix_workspace/install/neo_srvs2/share/neo_srvs2/package.bash'
+[86.263s] INFO:colcon.colcon_core.shell:Creating package script '/home/super/neobotix_workspace/install/neo_srvs2/share/neo_srvs2/package.zsh'
+[86.264s] Level 1:colcon.colcon_core.environment:create_file_with_runtime_dependencies(/home/super/neobotix_workspace/install/neo_srvs2/share/colcon-core/packages/neo_srvs2)
+[86.265s] Level 1:colcon.colcon_core.environment:create_environment_scripts_only(neo_srvs2)
+[86.265s] Level 1:colcon.colcon_core.environment:checking '/home/super/neobotix_workspace/install/neo_srvs2' for CMake module files
+[86.267s] Level 1:colcon.colcon_core.environment:checking '/home/super/neobotix_workspace/install/neo_srvs2' for CMake config files
+[86.267s] Level 1:colcon.colcon_core.shell:create_environment_hook('neo_srvs2', 'cmake_prefix_path')
+[86.267s] INFO:colcon.colcon_core.shell:Creating environment hook '/home/super/neobotix_workspace/install/neo_srvs2/share/neo_srvs2/hook/cmake_prefix_path.ps1'
+[86.268s] INFO:colcon.colcon_core.shell:Creating environment descriptor '/home/super/neobotix_workspace/install/neo_srvs2/share/neo_srvs2/hook/cmake_prefix_path.dsv'
+[86.269s] INFO:colcon.colcon_core.shell:Creating environment hook '/home/super/neobotix_workspace/install/neo_srvs2/share/neo_srvs2/hook/cmake_prefix_path.sh'
+[86.270s] Level 1:colcon.colcon_core.environment:checking '/home/super/neobotix_workspace/install/neo_srvs2/lib'
+[86.270s] Level 1:colcon.colcon_core.shell:create_environment_hook('neo_srvs2', 'ld_library_path_lib')
+[86.271s] INFO:colcon.colcon_core.shell:Creating environment hook '/home/super/neobotix_workspace/install/neo_srvs2/share/neo_srvs2/hook/ld_library_path_lib.ps1'
+[86.272s] INFO:colcon.colcon_core.shell:Creating environment descriptor '/home/super/neobotix_workspace/install/neo_srvs2/share/neo_srvs2/hook/ld_library_path_lib.dsv'
+[86.273s] INFO:colcon.colcon_core.shell:Creating environment hook '/home/super/neobotix_workspace/install/neo_srvs2/share/neo_srvs2/hook/ld_library_path_lib.sh'
+[86.275s] Level 1:colcon.colcon_core.environment:checking '/home/super/neobotix_workspace/install/neo_srvs2/bin'
+[86.275s] Level 1:colcon.colcon_core.environment:checking '/home/super/neobotix_workspace/install/neo_srvs2/lib/pkgconfig/neo_srvs2.pc'
+[86.275s] Level 1:colcon.colcon_core.environment:checking '/home/super/neobotix_workspace/install/neo_srvs2/lib/python3.10/site-packages'
+[86.276s] Level 1:colcon.colcon_core.environment:checking '/home/super/neobotix_workspace/install/neo_srvs2/bin'
+[86.277s] INFO:colcon.colcon_core.shell:Creating package script '/home/super/neobotix_workspace/install/neo_srvs2/share/neo_srvs2/package.ps1'
+[86.277s] INFO:colcon.colcon_core.shell:Creating package descriptor '/home/super/neobotix_workspace/install/neo_srvs2/share/neo_srvs2/package.dsv'
+[86.278s] INFO:colcon.colcon_core.shell:Creating package script '/home/super/neobotix_workspace/install/neo_srvs2/share/neo_srvs2/package.sh'
+[86.279s] INFO:colcon.colcon_core.shell:Creating package script '/home/super/neobotix_workspace/install/neo_srvs2/share/neo_srvs2/package.bash'
+[86.279s] INFO:colcon.colcon_core.shell:Creating package script '/home/super/neobotix_workspace/install/neo_srvs2/share/neo_srvs2/package.zsh'
+[86.280s] Level 1:colcon.colcon_core.environment:create_file_with_runtime_dependencies(/home/super/neobotix_workspace/install/neo_srvs2/share/colcon-core/packages/neo_srvs2)
+[86.280s] DEBUG:colcon.colcon_parallel_executor.executor.parallel:closing loop
+[86.280s] DEBUG:colcon.colcon_parallel_executor.executor.parallel:loop closed
+[86.280s] DEBUG:colcon.colcon_parallel_executor.executor.parallel:run_until_complete finished with '0'
+[86.280s] DEBUG:colcon.colcon_core.event_reactor:joining thread
+[86.292s] INFO:colcon.colcon_core.plugin_system:Skipping extension 'colcon_notification.desktop_notification.terminal_notifier': Not used on non-Darwin systems
+[86.292s] INFO:colcon.colcon_core.plugin_system:Skipping extension 'colcon_notification.desktop_notification.win32': Not used on non-Windows systems
+[86.292s] INFO:colcon.colcon_notification.desktop_notification:Sending desktop notification using 'notify2'
+[86.313s] DEBUG:colcon.colcon_core.event_reactor:joined thread
+[86.313s] INFO:colcon.colcon_core.shell:Creating prefix script '/home/super/neobotix_workspace/install/local_setup.ps1'
+[86.315s] INFO:colcon.colcon_core.shell:Creating prefix util module '/home/super/neobotix_workspace/install/_local_setup_util_ps1.py'
+[86.317s] INFO:colcon.colcon_core.shell:Creating prefix chain script '/home/super/neobotix_workspace/install/setup.ps1'
+[86.322s] INFO:colcon.colcon_core.shell:Creating prefix script '/home/super/neobotix_workspace/install/local_setup.sh'
+[86.324s] INFO:colcon.colcon_core.shell:Creating prefix util module '/home/super/neobotix_workspace/install/_local_setup_util_sh.py'
+[86.326s] INFO:colcon.colcon_core.shell:Creating prefix chain script '/home/super/neobotix_workspace/install/setup.sh'
+[86.329s] INFO:colcon.colcon_core.shell:Creating prefix script '/home/super/neobotix_workspace/install/local_setup.bash'
+[86.331s] INFO:colcon.colcon_core.shell:Creating prefix chain script '/home/super/neobotix_workspace/install/setup.bash'
+[86.333s] INFO:colcon.colcon_core.shell:Creating prefix script '/home/super/neobotix_workspace/install/local_setup.zsh'
+[86.334s] INFO:colcon.colcon_core.shell:Creating prefix chain script '/home/super/neobotix_workspace/install/setup.zsh'

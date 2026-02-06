@@ -1,0 +1,6749 @@
+<?xml version="1.0" ?>
+<sdf version="1.6">
+  
+  
+  <world name="warbot_enviroment">
+    
+
+    
+    
+    <physics name="default_physics" default="0" type="ode">
+      
+      
+      <max_step_size>0.01</max_step_size>
+      
+      
+      <real_time_factor>1</real_time_factor>
+      
+      
+      <real_time_update_rate>100</real_time_update_rate>
+      
+      
+      <ode>
+        
+        
+        <solver>
+          
+          
+          <type>quick</type>
+          
+          
+          <iters>100</iters>
+          
+          
+          <sor>1.0</sor>
+          
+        
+        </solver>
+        
+        
+        <constraints>
+          
+          
+          <cfm>0</cfm>
+          
+          
+          <erp>0.5</erp>
+          
+          
+          <contact_max_correcting_vel>1000</contact_max_correcting_vel>
+          
+          
+          <contact_surface_layer>0</contact_surface_layer>
+          
+        
+        </constraints>
+        
+      
+      </ode>
+      
+    
+    </physics>
+    
+
+    
+    
+    <scene>
+      
+      
+      <ambient>0.65 0.65 0.65 1</ambient>
+      
+      
+      <background>0.82 0.84 0.86 1</background>
+      
+      
+      <shadows>0</shadows>
+      
+      
+      <grid>false</grid>
+      
+      
+      <origin_visual>false</origin_visual>
+      
+    
+    </scene>
+    
+
+    
+    
+    <include>
+      
+      
+      <uri>model://sun</uri>
+      
+    
+    </include>
+    
+
+    
+    
+    <model name="ground_plane">
+      
+      
+      <static>true</static>
+      
+      
+      <link name="link">
+        
+        
+        <collision name="collision">
+          
+          
+          <geometry>
+            
+            
+            <plane>
+              
+              
+              <normal>0 0 1</normal>
+              
+              
+              <size>80 80</size>
+              
+            
+            </plane>
+            
+          
+          </geometry>
+          
+        
+        </collision>
+        
+        
+        <visual name="visual">
+          
+          
+          <geometry>
+            
+            
+            <plane>
+              
+              
+              <normal>0 0 1</normal>
+              
+              
+              <size>80 80</size>
+              
+            
+            </plane>
+            
+          
+          </geometry>
+          
+          
+          <material>
+            
+            
+            <script>
+              
+              
+              <uri>file://media/materials/scripts/gazebo.material</uri>
+              
+              
+              <name>Gazebo/Grey</name>
+              
+            
+            </script>
+            
+          
+          </material>
+          
+        
+        </visual>
+        
+      
+      </link>
+      
+    
+    </model>
+    
+
+    
+    
+    <model name="wall_north_inner">
+      
+      
+      <static>true</static>
+       
+      <pose>0.000000 9.962500 1.900000 0.000000 0.000000 0.000000</pose>
+      
+      
+      <link name="link">
+        
+        
+        <collision name="c">
+          <geometry>
+            <box>
+              <size>20.300000 0.150000 3.800000</size>
+            </box>
+          </geometry>
+        </collision>
+        
+        
+        <visual name="v">
+          <geometry>
+            <box>
+              <size>20.300000 0.150000 3.800000</size>
+            </box>
+          </geometry>
+          
+          
+          <material>
+            <script>
+              <uri>file://media/materials/scripts/gazebo.material</uri>
+              <name>Gazebo/White</name>
+            </script>
+          </material>
+          
+        
+        </visual>
+        
+      
+      </link>
+      
+    
+    </model>
+    
+    
+    <model name="wall_north_outer">
+      
+      
+      <static>true</static>
+       
+      <pose>0.000000 10.037500 1.900000 0.000000 0.000000 0.000000</pose>
+      
+      
+      <link name="link">
+        
+        
+        <collision name="c">
+          <geometry>
+            <box>
+              <size>20.300000 0.150000 3.800000</size>
+            </box>
+          </geometry>
+        </collision>
+        
+        
+        <visual name="v">
+          <geometry>
+            <box>
+              <size>20.300000 0.150000 3.800000</size>
+            </box>
+          </geometry>
+          
+          
+          <material>
+            <script>
+              <uri>file://media/materials/scripts/gazebo.material</uri>
+              <name>Gazebo/Black</name>
+            </script>
+          </material>
+          
+        
+        </visual>
+        
+      
+      </link>
+      
+    
+    </model>
+    
+
+    
+    <model name="wall_south_inner">
+      
+      
+      <static>true</static>
+       
+      <pose>0.000000 -9.962500 1.900000 0.000000 0.000000 0.000000</pose>
+      
+      
+      <link name="link">
+        
+        
+        <collision name="c">
+          <geometry>
+            <box>
+              <size>20.300000 0.150000 3.800000</size>
+            </box>
+          </geometry>
+        </collision>
+        
+        
+        <visual name="v">
+          <geometry>
+            <box>
+              <size>20.300000 0.150000 3.800000</size>
+            </box>
+          </geometry>
+          
+          
+          <material>
+            <script>
+              <uri>file://media/materials/scripts/gazebo.material</uri>
+              <name>Gazebo/White</name>
+            </script>
+          </material>
+          
+        
+        </visual>
+        
+      
+      </link>
+      
+    
+    </model>
+    
+    
+    <model name="wall_south_outer">
+      
+      
+      <static>true</static>
+       
+      <pose>0.000000 -10.037500 1.900000 0.000000 0.000000 0.000000</pose>
+      
+      
+      <link name="link">
+        
+        
+        <collision name="c">
+          <geometry>
+            <box>
+              <size>20.300000 0.150000 3.800000</size>
+            </box>
+          </geometry>
+        </collision>
+        
+        
+        <visual name="v">
+          <geometry>
+            <box>
+              <size>20.300000 0.150000 3.800000</size>
+            </box>
+          </geometry>
+          
+          
+          <material>
+            <script>
+              <uri>file://media/materials/scripts/gazebo.material</uri>
+              <name>Gazebo/Black</name>
+            </script>
+          </material>
+          
+        
+        </visual>
+        
+      
+      </link>
+      
+    
+    </model>
+    
+
+    
+    <model name="wall_east_inner">
+      
+      
+      <static>true</static>
+       
+      <pose>9.962500 0.000000 1.900000 0.000000 0.000000 0.000000</pose>
+      
+      
+      <link name="link">
+        
+        
+        <collision name="c">
+          <geometry>
+            <box>
+              <size>0.150000 20.300000 3.800000</size>
+            </box>
+          </geometry>
+        </collision>
+        
+        
+        <visual name="v">
+          <geometry>
+            <box>
+              <size>0.150000 20.300000 3.800000</size>
+            </box>
+          </geometry>
+          
+          
+          <material>
+            <script>
+              <uri>file://media/materials/scripts/gazebo.material</uri>
+              <name>Gazebo/White</name>
+            </script>
+          </material>
+          
+        
+        </visual>
+        
+      
+      </link>
+      
+    
+    </model>
+    
+    
+    <model name="wall_east_outer">
+      
+      
+      <static>true</static>
+       
+      <pose>10.037500 0.000000 1.900000 0.000000 0.000000 0.000000</pose>
+      
+      
+      <link name="link">
+        
+        
+        <collision name="c">
+          <geometry>
+            <box>
+              <size>0.150000 20.300000 3.800000</size>
+            </box>
+          </geometry>
+        </collision>
+        
+        
+        <visual name="v">
+          <geometry>
+            <box>
+              <size>0.150000 20.300000 3.800000</size>
+            </box>
+          </geometry>
+          
+          
+          <material>
+            <script>
+              <uri>file://media/materials/scripts/gazebo.material</uri>
+              <name>Gazebo/Black</name>
+            </script>
+          </material>
+          
+        
+        </visual>
+        
+      
+      </link>
+      
+    
+    </model>
+    
+
+    
+    <model name="wall_west_inner">
+      
+      
+      <static>true</static>
+       
+      <pose>-9.962500 0.000000 1.900000 0.000000 0.000000 0.000000</pose>
+      
+      
+      <link name="link">
+        
+        
+        <collision name="c">
+          <geometry>
+            <box>
+              <size>0.150000 20.300000 3.800000</size>
+            </box>
+          </geometry>
+        </collision>
+        
+        
+        <visual name="v">
+          <geometry>
+            <box>
+              <size>0.150000 20.300000 3.800000</size>
+            </box>
+          </geometry>
+          
+          
+          <material>
+            <script>
+              <uri>file://media/materials/scripts/gazebo.material</uri>
+              <name>Gazebo/White</name>
+            </script>
+          </material>
+          
+        
+        </visual>
+        
+      
+      </link>
+      
+    
+    </model>
+    
+    
+    <model name="wall_west_outer">
+      
+      
+      <static>true</static>
+       
+      <pose>-10.037500 0.000000 1.900000 0.000000 0.000000 0.000000</pose>
+      
+      
+      <link name="link">
+        
+        
+        <collision name="c">
+          <geometry>
+            <box>
+              <size>0.150000 20.300000 3.800000</size>
+            </box>
+          </geometry>
+        </collision>
+        
+        
+        <visual name="v">
+          <geometry>
+            <box>
+              <size>0.150000 20.300000 3.800000</size>
+            </box>
+          </geometry>
+          
+          
+          <material>
+            <script>
+              <uri>file://media/materials/scripts/gazebo.material</uri>
+              <name>Gazebo/Black</name>
+            </script>
+          </material>
+          
+        
+        </visual>
+        
+      
+      </link>
+      
+    
+    </model>
+    
+
+
+    
+    
+    <model name="shelf_position_markings">
+      
+      
+      <static>true</static>
+      
+      
+      <pose>0.000000 0.000000 0.000000 0.000000 0.000000 0.000000</pose>
+      
+
+      
+      <link name="n1_top">
+        
+        
+        <pose>-3.500000 6.550000 0.012000 0.000000 0.000000 0.000000</pose>
+        
+        
+        <visual name="v">
+          
+          
+          <geometry>
+            <box>
+              <size>4.8 0.1 0.01</size>
+            </box>
+          </geometry>
+          
+          
+          <material>
+            
+            
+            <ambient>1.0 0.60 0.0 1</ambient>
+            
+            
+            <diffuse>1.0 0.60 0.0 1</diffuse>
+            
+          
+          </material>
+          
+        
+        </visual>
+        
+      
+      </link>
+      
+
+      
+      <link name="n1_bot">
+        
+        
+        <pose>-3.500000 5.450000 0.012000 0.000000 0.000000 0.000000</pose>
+        
+        
+        <visual name="v">
+          
+          
+          <geometry>
+            <box>
+              <size>4.8 0.1 0.01</size>
+            </box>
+          </geometry>
+          
+          
+          <material>
+            
+            
+            <ambient>1.0 0.60 0.0 1</ambient>
+            
+            
+            <diffuse>1.0 0.60 0.0 1</diffuse>
+            
+          
+          </material>
+          
+        
+        </visual>
+        
+      
+      </link>
+      
+
+      
+      <link name="n1_left">
+        
+        
+        <pose>-4.700000 6.000000 0.012000 0.000000 0.000000 1.570796</pose>
+        
+        
+        <visual name="v">
+          
+          
+          <geometry>
+            <box>
+              <size>2.2 0.1 0.01</size>
+            </box>
+          </geometry>
+          
+          
+          <material>
+            
+            
+            <ambient>1.0 0.60 0.0 1</ambient>
+            
+            
+            <diffuse>1.0 0.60 0.0 1</diffuse>
+            
+          
+          </material>
+          
+        
+        </visual>
+        
+      
+      </link>
+      
+
+      
+      <link name="n1_right">
+        
+        
+        <pose>-2.300000 6.000000 0.012000 0.000000 0.000000 1.570796</pose>
+        
+        
+        <visual name="v">
+          
+          
+          <geometry>
+            <box>
+              <size>2.2 0.1 0.01</size>
+            </box>
+          </geometry>
+          
+          
+          <material>
+            
+            
+            <ambient>1.0 0.60 0.0 1</ambient>
+            
+            
+            <diffuse>1.0 0.60 0.0 1</diffuse>
+            
+          
+          </material>
+          
+        
+        </visual>
+        
+      
+      </link>
+      
+
+      
+      <link name="n1_diag0">
+        
+        
+        <pose>-3.500000 5.725000 0.012000 0.000000 0.000000 0.785398</pose>
+        
+        
+        <visual name="v">
+          
+          
+          <geometry>
+            <box>
+              <size>4.488128786030988 0.08 0.01</size>
+            </box>
+          </geometry>
+          
+          
+          <material>
+            
+            
+            <ambient>1.0 0.60 0.0 1</ambient>
+            
+            
+            <diffuse>1.0 0.60 0.0 1</diffuse>
+            
+          
+          </material>
+          
+        
+        </visual>
+        
+      
+      </link>
+      
+
+      
+      <link name="n1_diag1">
+        
+        
+        <pose>-3.500000 6.000000 0.012000 0.000000 0.000000 0.785398</pose>
+        
+        
+        <visual name="v">
+          
+          
+          <geometry>
+            <box>
+              <size>4.488128786030988 0.08 0.01</size>
+            </box>
+          </geometry>
+          
+          
+          <material>
+            
+            
+            <ambient>1.0 0.60 0.0 1</ambient>
+            
+            
+            <diffuse>1.0 0.60 0.0 1</diffuse>
+            
+          
+          </material>
+          
+        
+        </visual>
+        
+      
+      </link>
+      
+
+      
+      <link name="n1_diag2">
+        
+        
+        <pose>-3.500000 6.275000 0.012000 0.000000 0.000000 0.785398</pose>
+        
+        
+        <visual name="v">
+          
+          
+          <geometry>
+            <box>
+              <size>4.488128786030988 0.08 0.01</size>
+            </box>
+          </geometry>
+          
+          
+          <material>
+            
+            
+            <ambient>1.0 0.60 0.0 1</ambient>
+            
+            
+            <diffuse>1.0 0.60 0.0 1</diffuse>
+            
+          
+          </material>
+          
+        
+        </visual>
+        
+      
+      </link>
+      
+      
+      <link name="n2_top">
+        
+        
+        <pose>0.000000 6.550000 0.012000 0.000000 0.000000 0.000000</pose>
+        
+        
+        <visual name="v">
+          
+          
+          <geometry>
+            <box>
+              <size>4.8 0.1 0.01</size>
+            </box>
+          </geometry>
+          
+          
+          <material>
+            
+            
+            <ambient>1.0 0.60 0.0 1</ambient>
+            
+            
+            <diffuse>1.0 0.60 0.0 1</diffuse>
+            
+          
+          </material>
+          
+        
+        </visual>
+        
+      
+      </link>
+      
+
+      
+      <link name="n2_bot">
+        
+        
+        <pose>0.000000 5.450000 0.012000 0.000000 0.000000 0.000000</pose>
+        
+        
+        <visual name="v">
+          
+          
+          <geometry>
+            <box>
+              <size>4.8 0.1 0.01</size>
+            </box>
+          </geometry>
+          
+          
+          <material>
+            
+            
+            <ambient>1.0 0.60 0.0 1</ambient>
+            
+            
+            <diffuse>1.0 0.60 0.0 1</diffuse>
+            
+          
+          </material>
+          
+        
+        </visual>
+        
+      
+      </link>
+      
+
+      
+      <link name="n2_left">
+        
+        
+        <pose>-1.200000 6.000000 0.012000 0.000000 0.000000 1.570796</pose>
+        
+        
+        <visual name="v">
+          
+          
+          <geometry>
+            <box>
+              <size>2.2 0.1 0.01</size>
+            </box>
+          </geometry>
+          
+          
+          <material>
+            
+            
+            <ambient>1.0 0.60 0.0 1</ambient>
+            
+            
+            <diffuse>1.0 0.60 0.0 1</diffuse>
+            
+          
+          </material>
+          
+        
+        </visual>
+        
+      
+      </link>
+      
+
+      
+      <link name="n2_right">
+        
+        
+        <pose>1.200000 6.000000 0.012000 0.000000 0.000000 1.570796</pose>
+        
+        
+        <visual name="v">
+          
+          
+          <geometry>
+            <box>
+              <size>2.2 0.1 0.01</size>
+            </box>
+          </geometry>
+          
+          
+          <material>
+            
+            
+            <ambient>1.0 0.60 0.0 1</ambient>
+            
+            
+            <diffuse>1.0 0.60 0.0 1</diffuse>
+            
+          
+          </material>
+          
+        
+        </visual>
+        
+      
+      </link>
+      
+
+      
+      <link name="n2_diag0">
+        
+        
+        <pose>0.000000 5.725000 0.012000 0.000000 0.000000 0.785398</pose>
+        
+        
+        <visual name="v">
+          
+          
+          <geometry>
+            <box>
+              <size>4.488128786030988 0.08 0.01</size>
+            </box>
+          </geometry>
+          
+          
+          <material>
+            
+            
+            <ambient>1.0 0.60 0.0 1</ambient>
+            
+            
+            <diffuse>1.0 0.60 0.0 1</diffuse>
+            
+          
+          </material>
+          
+        
+        </visual>
+        
+      
+      </link>
+      
+
+      
+      <link name="n2_diag1">
+        
+        
+        <pose>0.000000 6.000000 0.012000 0.000000 0.000000 0.785398</pose>
+        
+        
+        <visual name="v">
+          
+          
+          <geometry>
+            <box>
+              <size>4.488128786030988 0.08 0.01</size>
+            </box>
+          </geometry>
+          
+          
+          <material>
+            
+            
+            <ambient>1.0 0.60 0.0 1</ambient>
+            
+            
+            <diffuse>1.0 0.60 0.0 1</diffuse>
+            
+          
+          </material>
+          
+        
+        </visual>
+        
+      
+      </link>
+      
+
+      
+      <link name="n2_diag2">
+        
+        
+        <pose>0.000000 6.275000 0.012000 0.000000 0.000000 0.785398</pose>
+        
+        
+        <visual name="v">
+          
+          
+          <geometry>
+            <box>
+              <size>4.488128786030988 0.08 0.01</size>
+            </box>
+          </geometry>
+          
+          
+          <material>
+            
+            
+            <ambient>1.0 0.60 0.0 1</ambient>
+            
+            
+            <diffuse>1.0 0.60 0.0 1</diffuse>
+            
+          
+          </material>
+          
+        
+        </visual>
+        
+      
+      </link>
+      
+      
+      <link name="n3_top">
+        
+        
+        <pose>3.500000 6.550000 0.012000 0.000000 0.000000 0.000000</pose>
+        
+        
+        <visual name="v">
+          
+          
+          <geometry>
+            <box>
+              <size>4.8 0.1 0.01</size>
+            </box>
+          </geometry>
+          
+          
+          <material>
+            
+            
+            <ambient>1.0 0.60 0.0 1</ambient>
+            
+            
+            <diffuse>1.0 0.60 0.0 1</diffuse>
+            
+          
+          </material>
+          
+        
+        </visual>
+        
+      
+      </link>
+      
+
+      
+      <link name="n3_bot">
+        
+        
+        <pose>3.500000 5.450000 0.012000 0.000000 0.000000 0.000000</pose>
+        
+        
+        <visual name="v">
+          
+          
+          <geometry>
+            <box>
+              <size>4.8 0.1 0.01</size>
+            </box>
+          </geometry>
+          
+          
+          <material>
+            
+            
+            <ambient>1.0 0.60 0.0 1</ambient>
+            
+            
+            <diffuse>1.0 0.60 0.0 1</diffuse>
+            
+          
+          </material>
+          
+        
+        </visual>
+        
+      
+      </link>
+      
+
+      
+      <link name="n3_left">
+        
+        
+        <pose>2.300000 6.000000 0.012000 0.000000 0.000000 1.570796</pose>
+        
+        
+        <visual name="v">
+          
+          
+          <geometry>
+            <box>
+              <size>2.2 0.1 0.01</size>
+            </box>
+          </geometry>
+          
+          
+          <material>
+            
+            
+            <ambient>1.0 0.60 0.0 1</ambient>
+            
+            
+            <diffuse>1.0 0.60 0.0 1</diffuse>
+            
+          
+          </material>
+          
+        
+        </visual>
+        
+      
+      </link>
+      
+
+      
+      <link name="n3_right">
+        
+        
+        <pose>4.700000 6.000000 0.012000 0.000000 0.000000 1.570796</pose>
+        
+        
+        <visual name="v">
+          
+          
+          <geometry>
+            <box>
+              <size>2.2 0.1 0.01</size>
+            </box>
+          </geometry>
+          
+          
+          <material>
+            
+            
+            <ambient>1.0 0.60 0.0 1</ambient>
+            
+            
+            <diffuse>1.0 0.60 0.0 1</diffuse>
+            
+          
+          </material>
+          
+        
+        </visual>
+        
+      
+      </link>
+      
+
+      
+      <link name="n3_diag0">
+        
+        
+        <pose>3.500000 5.725000 0.012000 0.000000 0.000000 0.785398</pose>
+        
+        
+        <visual name="v">
+          
+          
+          <geometry>
+            <box>
+              <size>4.488128786030988 0.08 0.01</size>
+            </box>
+          </geometry>
+          
+          
+          <material>
+            
+            
+            <ambient>1.0 0.60 0.0 1</ambient>
+            
+            
+            <diffuse>1.0 0.60 0.0 1</diffuse>
+            
+          
+          </material>
+          
+        
+        </visual>
+        
+      
+      </link>
+      
+
+      
+      <link name="n3_diag1">
+        
+        
+        <pose>3.500000 6.000000 0.012000 0.000000 0.000000 0.785398</pose>
+        
+        
+        <visual name="v">
+          
+          
+          <geometry>
+            <box>
+              <size>4.488128786030988 0.08 0.01</size>
+            </box>
+          </geometry>
+          
+          
+          <material>
+            
+            
+            <ambient>1.0 0.60 0.0 1</ambient>
+            
+            
+            <diffuse>1.0 0.60 0.0 1</diffuse>
+            
+          
+          </material>
+          
+        
+        </visual>
+        
+      
+      </link>
+      
+
+      
+      <link name="n3_diag2">
+        
+        
+        <pose>3.500000 6.275000 0.012000 0.000000 0.000000 0.785398</pose>
+        
+        
+        <visual name="v">
+          
+          
+          <geometry>
+            <box>
+              <size>4.488128786030988 0.08 0.01</size>
+            </box>
+          </geometry>
+          
+          
+          <material>
+            
+            
+            <ambient>1.0 0.60 0.0 1</ambient>
+            
+            
+            <diffuse>1.0 0.60 0.0 1</diffuse>
+            
+          
+          </material>
+          
+        
+        </visual>
+        
+      
+      </link>
+      
+      
+      <link name="s1_top">
+        
+        
+        <pose>-3.500000 -5.450000 0.012000 0.000000 0.000000 0.000000</pose>
+        
+        
+        <visual name="v">
+          
+          
+          <geometry>
+            <box>
+              <size>4.8 0.1 0.01</size>
+            </box>
+          </geometry>
+          
+          
+          <material>
+            
+            
+            <ambient>1.0 0.60 0.0 1</ambient>
+            
+            
+            <diffuse>1.0 0.60 0.0 1</diffuse>
+            
+          
+          </material>
+          
+        
+        </visual>
+        
+      
+      </link>
+      
+
+      
+      <link name="s1_bot">
+        
+        
+        <pose>-3.500000 -6.550000 0.012000 0.000000 0.000000 0.000000</pose>
+        
+        
+        <visual name="v">
+          
+          
+          <geometry>
+            <box>
+              <size>4.8 0.1 0.01</size>
+            </box>
+          </geometry>
+          
+          
+          <material>
+            
+            
+            <ambient>1.0 0.60 0.0 1</ambient>
+            
+            
+            <diffuse>1.0 0.60 0.0 1</diffuse>
+            
+          
+          </material>
+          
+        
+        </visual>
+        
+      
+      </link>
+      
+
+      
+      <link name="s1_left">
+        
+        
+        <pose>-4.700000 -6.000000 0.012000 0.000000 0.000000 1.570796</pose>
+        
+        
+        <visual name="v">
+          
+          
+          <geometry>
+            <box>
+              <size>2.2 0.1 0.01</size>
+            </box>
+          </geometry>
+          
+          
+          <material>
+            
+            
+            <ambient>1.0 0.60 0.0 1</ambient>
+            
+            
+            <diffuse>1.0 0.60 0.0 1</diffuse>
+            
+          
+          </material>
+          
+        
+        </visual>
+        
+      
+      </link>
+      
+
+      
+      <link name="s1_right">
+        
+        
+        <pose>-2.300000 -6.000000 0.012000 0.000000 0.000000 1.570796</pose>
+        
+        
+        <visual name="v">
+          
+          
+          <geometry>
+            <box>
+              <size>2.2 0.1 0.01</size>
+            </box>
+          </geometry>
+          
+          
+          <material>
+            
+            
+            <ambient>1.0 0.60 0.0 1</ambient>
+            
+            
+            <diffuse>1.0 0.60 0.0 1</diffuse>
+            
+          
+          </material>
+          
+        
+        </visual>
+        
+      
+      </link>
+      
+
+      
+      <link name="s1_diag0">
+        
+        
+        <pose>-3.500000 -6.275000 0.012000 0.000000 0.000000 0.785398</pose>
+        
+        
+        <visual name="v">
+          
+          
+          <geometry>
+            <box>
+              <size>4.488128786030988 0.08 0.01</size>
+            </box>
+          </geometry>
+          
+          
+          <material>
+            
+            
+            <ambient>1.0 0.60 0.0 1</ambient>
+            
+            
+            <diffuse>1.0 0.60 0.0 1</diffuse>
+            
+          
+          </material>
+          
+        
+        </visual>
+        
+      
+      </link>
+      
+
+      
+      <link name="s1_diag1">
+        
+        
+        <pose>-3.500000 -6.000000 0.012000 0.000000 0.000000 0.785398</pose>
+        
+        
+        <visual name="v">
+          
+          
+          <geometry>
+            <box>
+              <size>4.488128786030988 0.08 0.01</size>
+            </box>
+          </geometry>
+          
+          
+          <material>
+            
+            
+            <ambient>1.0 0.60 0.0 1</ambient>
+            
+            
+            <diffuse>1.0 0.60 0.0 1</diffuse>
+            
+          
+          </material>
+          
+        
+        </visual>
+        
+      
+      </link>
+      
+
+      
+      <link name="s1_diag2">
+        
+        
+        <pose>-3.500000 -5.725000 0.012000 0.000000 0.000000 0.785398</pose>
+        
+        
+        <visual name="v">
+          
+          
+          <geometry>
+            <box>
+              <size>4.488128786030988 0.08 0.01</size>
+            </box>
+          </geometry>
+          
+          
+          <material>
+            
+            
+            <ambient>1.0 0.60 0.0 1</ambient>
+            
+            
+            <diffuse>1.0 0.60 0.0 1</diffuse>
+            
+          
+          </material>
+          
+        
+        </visual>
+        
+      
+      </link>
+      
+      
+      <link name="s2_top">
+        
+        
+        <pose>0.000000 -5.450000 0.012000 0.000000 0.000000 0.000000</pose>
+        
+        
+        <visual name="v">
+          
+          
+          <geometry>
+            <box>
+              <size>4.8 0.1 0.01</size>
+            </box>
+          </geometry>
+          
+          
+          <material>
+            
+            
+            <ambient>1.0 0.60 0.0 1</ambient>
+            
+            
+            <diffuse>1.0 0.60 0.0 1</diffuse>
+            
+          
+          </material>
+          
+        
+        </visual>
+        
+      
+      </link>
+      
+
+      
+      <link name="s2_bot">
+        
+        
+        <pose>0.000000 -6.550000 0.012000 0.000000 0.000000 0.000000</pose>
+        
+        
+        <visual name="v">
+          
+          
+          <geometry>
+            <box>
+              <size>4.8 0.1 0.01</size>
+            </box>
+          </geometry>
+          
+          
+          <material>
+            
+            
+            <ambient>1.0 0.60 0.0 1</ambient>
+            
+            
+            <diffuse>1.0 0.60 0.0 1</diffuse>
+            
+          
+          </material>
+          
+        
+        </visual>
+        
+      
+      </link>
+      
+
+      
+      <link name="s2_left">
+        
+        
+        <pose>-1.200000 -6.000000 0.012000 0.000000 0.000000 1.570796</pose>
+        
+        
+        <visual name="v">
+          
+          
+          <geometry>
+            <box>
+              <size>2.2 0.1 0.01</size>
+            </box>
+          </geometry>
+          
+          
+          <material>
+            
+            
+            <ambient>1.0 0.60 0.0 1</ambient>
+            
+            
+            <diffuse>1.0 0.60 0.0 1</diffuse>
+            
+          
+          </material>
+          
+        
+        </visual>
+        
+      
+      </link>
+      
+
+      
+      <link name="s2_right">
+        
+        
+        <pose>1.200000 -6.000000 0.012000 0.000000 0.000000 1.570796</pose>
+        
+        
+        <visual name="v">
+          
+          
+          <geometry>
+            <box>
+              <size>2.2 0.1 0.01</size>
+            </box>
+          </geometry>
+          
+          
+          <material>
+            
+            
+            <ambient>1.0 0.60 0.0 1</ambient>
+            
+            
+            <diffuse>1.0 0.60 0.0 1</diffuse>
+            
+          
+          </material>
+          
+        
+        </visual>
+        
+      
+      </link>
+      
+
+      
+      <link name="s2_diag0">
+        
+        
+        <pose>0.000000 -6.275000 0.012000 0.000000 0.000000 0.785398</pose>
+        
+        
+        <visual name="v">
+          
+          
+          <geometry>
+            <box>
+              <size>4.488128786030988 0.08 0.01</size>
+            </box>
+          </geometry>
+          
+          
+          <material>
+            
+            
+            <ambient>1.0 0.60 0.0 1</ambient>
+            
+            
+            <diffuse>1.0 0.60 0.0 1</diffuse>
+            
+          
+          </material>
+          
+        
+        </visual>
+        
+      
+      </link>
+      
+
+      
+      <link name="s2_diag1">
+        
+        
+        <pose>0.000000 -6.000000 0.012000 0.000000 0.000000 0.785398</pose>
+        
+        
+        <visual name="v">
+          
+          
+          <geometry>
+            <box>
+              <size>4.488128786030988 0.08 0.01</size>
+            </box>
+          </geometry>
+          
+          
+          <material>
+            
+            
+            <ambient>1.0 0.60 0.0 1</ambient>
+            
+            
+            <diffuse>1.0 0.60 0.0 1</diffuse>
+            
+          
+          </material>
+          
+        
+        </visual>
+        
+      
+      </link>
+      
+
+      
+      <link name="s2_diag2">
+        
+        
+        <pose>0.000000 -5.725000 0.012000 0.000000 0.000000 0.785398</pose>
+        
+        
+        <visual name="v">
+          
+          
+          <geometry>
+            <box>
+              <size>4.488128786030988 0.08 0.01</size>
+            </box>
+          </geometry>
+          
+          
+          <material>
+            
+            
+            <ambient>1.0 0.60 0.0 1</ambient>
+            
+            
+            <diffuse>1.0 0.60 0.0 1</diffuse>
+            
+          
+          </material>
+          
+        
+        </visual>
+        
+      
+      </link>
+      
+      
+      <link name="s3_top">
+        
+        
+        <pose>3.500000 -5.450000 0.012000 0.000000 0.000000 0.000000</pose>
+        
+        
+        <visual name="v">
+          
+          
+          <geometry>
+            <box>
+              <size>4.8 0.1 0.01</size>
+            </box>
+          </geometry>
+          
+          
+          <material>
+            
+            
+            <ambient>1.0 0.60 0.0 1</ambient>
+            
+            
+            <diffuse>1.0 0.60 0.0 1</diffuse>
+            
+          
+          </material>
+          
+        
+        </visual>
+        
+      
+      </link>
+      
+
+      
+      <link name="s3_bot">
+        
+        
+        <pose>3.500000 -6.550000 0.012000 0.000000 0.000000 0.000000</pose>
+        
+        
+        <visual name="v">
+          
+          
+          <geometry>
+            <box>
+              <size>4.8 0.1 0.01</size>
+            </box>
+          </geometry>
+          
+          
+          <material>
+            
+            
+            <ambient>1.0 0.60 0.0 1</ambient>
+            
+            
+            <diffuse>1.0 0.60 0.0 1</diffuse>
+            
+          
+          </material>
+          
+        
+        </visual>
+        
+      
+      </link>
+      
+
+      
+      <link name="s3_left">
+        
+        
+        <pose>2.300000 -6.000000 0.012000 0.000000 0.000000 1.570796</pose>
+        
+        
+        <visual name="v">
+          
+          
+          <geometry>
+            <box>
+              <size>2.2 0.1 0.01</size>
+            </box>
+          </geometry>
+          
+          
+          <material>
+            
+            
+            <ambient>1.0 0.60 0.0 1</ambient>
+            
+            
+            <diffuse>1.0 0.60 0.0 1</diffuse>
+            
+          
+          </material>
+          
+        
+        </visual>
+        
+      
+      </link>
+      
+
+      
+      <link name="s3_right">
+        
+        
+        <pose>4.700000 -6.000000 0.012000 0.000000 0.000000 1.570796</pose>
+        
+        
+        <visual name="v">
+          
+          
+          <geometry>
+            <box>
+              <size>2.2 0.1 0.01</size>
+            </box>
+          </geometry>
+          
+          
+          <material>
+            
+            
+            <ambient>1.0 0.60 0.0 1</ambient>
+            
+            
+            <diffuse>1.0 0.60 0.0 1</diffuse>
+            
+          
+          </material>
+          
+        
+        </visual>
+        
+      
+      </link>
+      
+
+      
+      <link name="s3_diag0">
+        
+        
+        <pose>3.500000 -6.275000 0.012000 0.000000 0.000000 0.785398</pose>
+        
+        
+        <visual name="v">
+          
+          
+          <geometry>
+            <box>
+              <size>4.488128786030988 0.08 0.01</size>
+            </box>
+          </geometry>
+          
+          
+          <material>
+            
+            
+            <ambient>1.0 0.60 0.0 1</ambient>
+            
+            
+            <diffuse>1.0 0.60 0.0 1</diffuse>
+            
+          
+          </material>
+          
+        
+        </visual>
+        
+      
+      </link>
+      
+
+      
+      <link name="s3_diag1">
+        
+        
+        <pose>3.500000 -6.000000 0.012000 0.000000 0.000000 0.785398</pose>
+        
+        
+        <visual name="v">
+          
+          
+          <geometry>
+            <box>
+              <size>4.488128786030988 0.08 0.01</size>
+            </box>
+          </geometry>
+          
+          
+          <material>
+            
+            
+            <ambient>1.0 0.60 0.0 1</ambient>
+            
+            
+            <diffuse>1.0 0.60 0.0 1</diffuse>
+            
+          
+          </material>
+          
+        
+        </visual>
+        
+      
+      </link>
+      
+
+      
+      <link name="s3_diag2">
+        
+        
+        <pose>3.500000 -5.725000 0.012000 0.000000 0.000000 0.785398</pose>
+        
+        
+        <visual name="v">
+          
+          
+          <geometry>
+            <box>
+              <size>4.488128786030988 0.08 0.01</size>
+            </box>
+          </geometry>
+          
+          
+          <material>
+            
+            
+            <ambient>1.0 0.60 0.0 1</ambient>
+            
+            
+            <diffuse>1.0 0.60 0.0 1</diffuse>
+            
+          
+          </material>
+          
+        
+        </visual>
+        
+      
+      </link>
+      
+      
+      <link name="e1_top">
+        
+        
+        <pose>5.450000 -3.500000 0.012000 0.000000 0.000000 1.570796</pose>
+        
+        
+        <visual name="v">
+          
+          
+          <geometry>
+            <box>
+              <size>4.8 0.1 0.01</size>
+            </box>
+          </geometry>
+          
+          
+          <material>
+            
+            
+            <ambient>1.0 0.60 0.0 1</ambient>
+            
+            
+            <diffuse>1.0 0.60 0.0 1</diffuse>
+            
+          
+          </material>
+          
+        
+        </visual>
+        
+      
+      </link>
+      
+
+      
+      <link name="e1_bot">
+        
+        
+        <pose>6.550000 -3.500000 0.012000 0.000000 0.000000 1.570796</pose>
+        
+        
+        <visual name="v">
+          
+          
+          <geometry>
+            <box>
+              <size>4.8 0.1 0.01</size>
+            </box>
+          </geometry>
+          
+          
+          <material>
+            
+            
+            <ambient>1.0 0.60 0.0 1</ambient>
+            
+            
+            <diffuse>1.0 0.60 0.0 1</diffuse>
+            
+          
+          </material>
+          
+        
+        </visual>
+        
+      
+      </link>
+      
+
+      
+      <link name="e1_left">
+        
+        
+        <pose>6.000000 -4.700000 0.012000 0.000000 0.000000 3.141593</pose>
+        
+        
+        <visual name="v">
+          
+          
+          <geometry>
+            <box>
+              <size>2.2 0.1 0.01</size>
+            </box>
+          </geometry>
+          
+          
+          <material>
+            
+            
+            <ambient>1.0 0.60 0.0 1</ambient>
+            
+            
+            <diffuse>1.0 0.60 0.0 1</diffuse>
+            
+          
+          </material>
+          
+        
+        </visual>
+        
+      
+      </link>
+      
+
+      
+      <link name="e1_right">
+        
+        
+        <pose>6.000000 -2.300000 0.012000 0.000000 0.000000 3.141593</pose>
+        
+        
+        <visual name="v">
+          
+          
+          <geometry>
+            <box>
+              <size>2.2 0.1 0.01</size>
+            </box>
+          </geometry>
+          
+          
+          <material>
+            
+            
+            <ambient>1.0 0.60 0.0 1</ambient>
+            
+            
+            <diffuse>1.0 0.60 0.0 1</diffuse>
+            
+          
+          </material>
+          
+        
+        </visual>
+        
+      
+      </link>
+      
+
+      
+      <link name="e1_diag0">
+        
+        
+        <pose>6.275000 -3.500000 0.012000 0.000000 0.000000 2.356194</pose>
+        
+        
+        <visual name="v">
+          
+          
+          <geometry>
+            <box>
+              <size>4.488128786030988 0.08 0.01</size>
+            </box>
+          </geometry>
+          
+          
+          <material>
+            
+            
+            <ambient>1.0 0.60 0.0 1</ambient>
+            
+            
+            <diffuse>1.0 0.60 0.0 1</diffuse>
+            
+          
+          </material>
+          
+        
+        </visual>
+        
+      
+      </link>
+      
+
+      
+      <link name="e1_diag1">
+        
+        
+        <pose>6.000000 -3.500000 0.012000 0.000000 0.000000 2.356194</pose>
+        
+        
+        <visual name="v">
+          
+          
+          <geometry>
+            <box>
+              <size>4.488128786030988 0.08 0.01</size>
+            </box>
+          </geometry>
+          
+          
+          <material>
+            
+            
+            <ambient>1.0 0.60 0.0 1</ambient>
+            
+            
+            <diffuse>1.0 0.60 0.0 1</diffuse>
+            
+          
+          </material>
+          
+        
+        </visual>
+        
+      
+      </link>
+      
+
+      
+      <link name="e1_diag2">
+        
+        
+        <pose>5.725000 -3.500000 0.012000 0.000000 0.000000 2.356194</pose>
+        
+        
+        <visual name="v">
+          
+          
+          <geometry>
+            <box>
+              <size>4.488128786030988 0.08 0.01</size>
+            </box>
+          </geometry>
+          
+          
+          <material>
+            
+            
+            <ambient>1.0 0.60 0.0 1</ambient>
+            
+            
+            <diffuse>1.0 0.60 0.0 1</diffuse>
+            
+          
+          </material>
+          
+        
+        </visual>
+        
+      
+      </link>
+      
+      
+      <link name="e2_top">
+        
+        
+        <pose>5.450000 0.000000 0.012000 0.000000 0.000000 1.570796</pose>
+        
+        
+        <visual name="v">
+          
+          
+          <geometry>
+            <box>
+              <size>4.8 0.1 0.01</size>
+            </box>
+          </geometry>
+          
+          
+          <material>
+            
+            
+            <ambient>1.0 0.60 0.0 1</ambient>
+            
+            
+            <diffuse>1.0 0.60 0.0 1</diffuse>
+            
+          
+          </material>
+          
+        
+        </visual>
+        
+      
+      </link>
+      
+
+      
+      <link name="e2_bot">
+        
+        
+        <pose>6.550000 -0.000000 0.012000 0.000000 0.000000 1.570796</pose>
+        
+        
+        <visual name="v">
+          
+          
+          <geometry>
+            <box>
+              <size>4.8 0.1 0.01</size>
+            </box>
+          </geometry>
+          
+          
+          <material>
+            
+            
+            <ambient>1.0 0.60 0.0 1</ambient>
+            
+            
+            <diffuse>1.0 0.60 0.0 1</diffuse>
+            
+          
+          </material>
+          
+        
+        </visual>
+        
+      
+      </link>
+      
+
+      
+      <link name="e2_left">
+        
+        
+        <pose>6.000000 -1.200000 0.012000 0.000000 0.000000 3.141593</pose>
+        
+        
+        <visual name="v">
+          
+          
+          <geometry>
+            <box>
+              <size>2.2 0.1 0.01</size>
+            </box>
+          </geometry>
+          
+          
+          <material>
+            
+            
+            <ambient>1.0 0.60 0.0 1</ambient>
+            
+            
+            <diffuse>1.0 0.60 0.0 1</diffuse>
+            
+          
+          </material>
+          
+        
+        </visual>
+        
+      
+      </link>
+      
+
+      
+      <link name="e2_right">
+        
+        
+        <pose>6.000000 1.200000 0.012000 0.000000 0.000000 3.141593</pose>
+        
+        
+        <visual name="v">
+          
+          
+          <geometry>
+            <box>
+              <size>2.2 0.1 0.01</size>
+            </box>
+          </geometry>
+          
+          
+          <material>
+            
+            
+            <ambient>1.0 0.60 0.0 1</ambient>
+            
+            
+            <diffuse>1.0 0.60 0.0 1</diffuse>
+            
+          
+          </material>
+          
+        
+        </visual>
+        
+      
+      </link>
+      
+
+      
+      <link name="e2_diag0">
+        
+        
+        <pose>6.275000 -0.000000 0.012000 0.000000 0.000000 2.356194</pose>
+        
+        
+        <visual name="v">
+          
+          
+          <geometry>
+            <box>
+              <size>4.488128786030988 0.08 0.01</size>
+            </box>
+          </geometry>
+          
+          
+          <material>
+            
+            
+            <ambient>1.0 0.60 0.0 1</ambient>
+            
+            
+            <diffuse>1.0 0.60 0.0 1</diffuse>
+            
+          
+          </material>
+          
+        
+        </visual>
+        
+      
+      </link>
+      
+
+      
+      <link name="e2_diag1">
+        
+        
+        <pose>6.000000 0.000000 0.012000 0.000000 0.000000 2.356194</pose>
+        
+        
+        <visual name="v">
+          
+          
+          <geometry>
+            <box>
+              <size>4.488128786030988 0.08 0.01</size>
+            </box>
+          </geometry>
+          
+          
+          <material>
+            
+            
+            <ambient>1.0 0.60 0.0 1</ambient>
+            
+            
+            <diffuse>1.0 0.60 0.0 1</diffuse>
+            
+          
+          </material>
+          
+        
+        </visual>
+        
+      
+      </link>
+      
+
+      
+      <link name="e2_diag2">
+        
+        
+        <pose>5.725000 0.000000 0.012000 0.000000 0.000000 2.356194</pose>
+        
+        
+        <visual name="v">
+          
+          
+          <geometry>
+            <box>
+              <size>4.488128786030988 0.08 0.01</size>
+            </box>
+          </geometry>
+          
+          
+          <material>
+            
+            
+            <ambient>1.0 0.60 0.0 1</ambient>
+            
+            
+            <diffuse>1.0 0.60 0.0 1</diffuse>
+            
+          
+          </material>
+          
+        
+        </visual>
+        
+      
+      </link>
+      
+      
+      <link name="e3_top">
+        
+        
+        <pose>5.450000 3.500000 0.012000 0.000000 0.000000 1.570796</pose>
+        
+        
+        <visual name="v">
+          
+          
+          <geometry>
+            <box>
+              <size>4.8 0.1 0.01</size>
+            </box>
+          </geometry>
+          
+          
+          <material>
+            
+            
+            <ambient>1.0 0.60 0.0 1</ambient>
+            
+            
+            <diffuse>1.0 0.60 0.0 1</diffuse>
+            
+          
+          </material>
+          
+        
+        </visual>
+        
+      
+      </link>
+      
+
+      
+      <link name="e3_bot">
+        
+        
+        <pose>6.550000 3.500000 0.012000 0.000000 0.000000 1.570796</pose>
+        
+        
+        <visual name="v">
+          
+          
+          <geometry>
+            <box>
+              <size>4.8 0.1 0.01</size>
+            </box>
+          </geometry>
+          
+          
+          <material>
+            
+            
+            <ambient>1.0 0.60 0.0 1</ambient>
+            
+            
+            <diffuse>1.0 0.60 0.0 1</diffuse>
+            
+          
+          </material>
+          
+        
+        </visual>
+        
+      
+      </link>
+      
+
+      
+      <link name="e3_left">
+        
+        
+        <pose>6.000000 2.300000 0.012000 0.000000 0.000000 3.141593</pose>
+        
+        
+        <visual name="v">
+          
+          
+          <geometry>
+            <box>
+              <size>2.2 0.1 0.01</size>
+            </box>
+          </geometry>
+          
+          
+          <material>
+            
+            
+            <ambient>1.0 0.60 0.0 1</ambient>
+            
+            
+            <diffuse>1.0 0.60 0.0 1</diffuse>
+            
+          
+          </material>
+          
+        
+        </visual>
+        
+      
+      </link>
+      
+
+      
+      <link name="e3_right">
+        
+        
+        <pose>6.000000 4.700000 0.012000 0.000000 0.000000 3.141593</pose>
+        
+        
+        <visual name="v">
+          
+          
+          <geometry>
+            <box>
+              <size>2.2 0.1 0.01</size>
+            </box>
+          </geometry>
+          
+          
+          <material>
+            
+            
+            <ambient>1.0 0.60 0.0 1</ambient>
+            
+            
+            <diffuse>1.0 0.60 0.0 1</diffuse>
+            
+          
+          </material>
+          
+        
+        </visual>
+        
+      
+      </link>
+      
+
+      
+      <link name="e3_diag0">
+        
+        
+        <pose>6.275000 3.500000 0.012000 0.000000 0.000000 2.356194</pose>
+        
+        
+        <visual name="v">
+          
+          
+          <geometry>
+            <box>
+              <size>4.488128786030988 0.08 0.01</size>
+            </box>
+          </geometry>
+          
+          
+          <material>
+            
+            
+            <ambient>1.0 0.60 0.0 1</ambient>
+            
+            
+            <diffuse>1.0 0.60 0.0 1</diffuse>
+            
+          
+          </material>
+          
+        
+        </visual>
+        
+      
+      </link>
+      
+
+      
+      <link name="e3_diag1">
+        
+        
+        <pose>6.000000 3.500000 0.012000 0.000000 0.000000 2.356194</pose>
+        
+        
+        <visual name="v">
+          
+          
+          <geometry>
+            <box>
+              <size>4.488128786030988 0.08 0.01</size>
+            </box>
+          </geometry>
+          
+          
+          <material>
+            
+            
+            <ambient>1.0 0.60 0.0 1</ambient>
+            
+            
+            <diffuse>1.0 0.60 0.0 1</diffuse>
+            
+          
+          </material>
+          
+        
+        </visual>
+        
+      
+      </link>
+      
+
+      
+      <link name="e3_diag2">
+        
+        
+        <pose>5.725000 3.500000 0.012000 0.000000 0.000000 2.356194</pose>
+        
+        
+        <visual name="v">
+          
+          
+          <geometry>
+            <box>
+              <size>4.488128786030988 0.08 0.01</size>
+            </box>
+          </geometry>
+          
+          
+          <material>
+            
+            
+            <ambient>1.0 0.60 0.0 1</ambient>
+            
+            
+            <diffuse>1.0 0.60 0.0 1</diffuse>
+            
+          
+          </material>
+          
+        
+        </visual>
+        
+      
+      </link>
+      
+      
+      <link name="w1_top">
+        
+        
+        <pose>-6.550000 -3.500000 0.012000 0.000000 0.000000 1.570796</pose>
+        
+        
+        <visual name="v">
+          
+          
+          <geometry>
+            <box>
+              <size>4.8 0.1 0.01</size>
+            </box>
+          </geometry>
+          
+          
+          <material>
+            
+            
+            <ambient>1.0 0.60 0.0 1</ambient>
+            
+            
+            <diffuse>1.0 0.60 0.0 1</diffuse>
+            
+          
+          </material>
+          
+        
+        </visual>
+        
+      
+      </link>
+      
+
+      
+      <link name="w1_bot">
+        
+        
+        <pose>-5.450000 -3.500000 0.012000 0.000000 0.000000 1.570796</pose>
+        
+        
+        <visual name="v">
+          
+          
+          <geometry>
+            <box>
+              <size>4.8 0.1 0.01</size>
+            </box>
+          </geometry>
+          
+          
+          <material>
+            
+            
+            <ambient>1.0 0.60 0.0 1</ambient>
+            
+            
+            <diffuse>1.0 0.60 0.0 1</diffuse>
+            
+          
+          </material>
+          
+        
+        </visual>
+        
+      
+      </link>
+      
+
+      
+      <link name="w1_left">
+        
+        
+        <pose>-6.000000 -4.700000 0.012000 0.000000 0.000000 3.141593</pose>
+        
+        
+        <visual name="v">
+          
+          
+          <geometry>
+            <box>
+              <size>2.2 0.1 0.01</size>
+            </box>
+          </geometry>
+          
+          
+          <material>
+            
+            
+            <ambient>1.0 0.60 0.0 1</ambient>
+            
+            
+            <diffuse>1.0 0.60 0.0 1</diffuse>
+            
+          
+          </material>
+          
+        
+        </visual>
+        
+      
+      </link>
+      
+
+      
+      <link name="w1_right">
+        
+        
+        <pose>-6.000000 -2.300000 0.012000 0.000000 0.000000 3.141593</pose>
+        
+        
+        <visual name="v">
+          
+          
+          <geometry>
+            <box>
+              <size>2.2 0.1 0.01</size>
+            </box>
+          </geometry>
+          
+          
+          <material>
+            
+            
+            <ambient>1.0 0.60 0.0 1</ambient>
+            
+            
+            <diffuse>1.0 0.60 0.0 1</diffuse>
+            
+          
+          </material>
+          
+        
+        </visual>
+        
+      
+      </link>
+      
+
+      
+      <link name="w1_diag0">
+        
+        
+        <pose>-5.725000 -3.500000 0.012000 0.000000 0.000000 2.356194</pose>
+        
+        
+        <visual name="v">
+          
+          
+          <geometry>
+            <box>
+              <size>4.488128786030988 0.08 0.01</size>
+            </box>
+          </geometry>
+          
+          
+          <material>
+            
+            
+            <ambient>1.0 0.60 0.0 1</ambient>
+            
+            
+            <diffuse>1.0 0.60 0.0 1</diffuse>
+            
+          
+          </material>
+          
+        
+        </visual>
+        
+      
+      </link>
+      
+
+      
+      <link name="w1_diag1">
+        
+        
+        <pose>-6.000000 -3.500000 0.012000 0.000000 0.000000 2.356194</pose>
+        
+        
+        <visual name="v">
+          
+          
+          <geometry>
+            <box>
+              <size>4.488128786030988 0.08 0.01</size>
+            </box>
+          </geometry>
+          
+          
+          <material>
+            
+            
+            <ambient>1.0 0.60 0.0 1</ambient>
+            
+            
+            <diffuse>1.0 0.60 0.0 1</diffuse>
+            
+          
+          </material>
+          
+        
+        </visual>
+        
+      
+      </link>
+      
+
+      
+      <link name="w1_diag2">
+        
+        
+        <pose>-6.275000 -3.500000 0.012000 0.000000 0.000000 2.356194</pose>
+        
+        
+        <visual name="v">
+          
+          
+          <geometry>
+            <box>
+              <size>4.488128786030988 0.08 0.01</size>
+            </box>
+          </geometry>
+          
+          
+          <material>
+            
+            
+            <ambient>1.0 0.60 0.0 1</ambient>
+            
+            
+            <diffuse>1.0 0.60 0.0 1</diffuse>
+            
+          
+          </material>
+          
+        
+        </visual>
+        
+      
+      </link>
+      
+      
+      <link name="w2_top">
+        
+        
+        <pose>-6.550000 0.000000 0.012000 0.000000 0.000000 1.570796</pose>
+        
+        
+        <visual name="v">
+          
+          
+          <geometry>
+            <box>
+              <size>4.8 0.1 0.01</size>
+            </box>
+          </geometry>
+          
+          
+          <material>
+            
+            
+            <ambient>1.0 0.60 0.0 1</ambient>
+            
+            
+            <diffuse>1.0 0.60 0.0 1</diffuse>
+            
+          
+          </material>
+          
+        
+        </visual>
+        
+      
+      </link>
+      
+
+      
+      <link name="w2_bot">
+        
+        
+        <pose>-5.450000 -0.000000 0.012000 0.000000 0.000000 1.570796</pose>
+        
+        
+        <visual name="v">
+          
+          
+          <geometry>
+            <box>
+              <size>4.8 0.1 0.01</size>
+            </box>
+          </geometry>
+          
+          
+          <material>
+            
+            
+            <ambient>1.0 0.60 0.0 1</ambient>
+            
+            
+            <diffuse>1.0 0.60 0.0 1</diffuse>
+            
+          
+          </material>
+          
+        
+        </visual>
+        
+      
+      </link>
+      
+
+      
+      <link name="w2_left">
+        
+        
+        <pose>-6.000000 -1.200000 0.012000 0.000000 0.000000 3.141593</pose>
+        
+        
+        <visual name="v">
+          
+          
+          <geometry>
+            <box>
+              <size>2.2 0.1 0.01</size>
+            </box>
+          </geometry>
+          
+          
+          <material>
+            
+            
+            <ambient>1.0 0.60 0.0 1</ambient>
+            
+            
+            <diffuse>1.0 0.60 0.0 1</diffuse>
+            
+          
+          </material>
+          
+        
+        </visual>
+        
+      
+      </link>
+      
+
+      
+      <link name="w2_right">
+        
+        
+        <pose>-6.000000 1.200000 0.012000 0.000000 0.000000 3.141593</pose>
+        
+        
+        <visual name="v">
+          
+          
+          <geometry>
+            <box>
+              <size>2.2 0.1 0.01</size>
+            </box>
+          </geometry>
+          
+          
+          <material>
+            
+            
+            <ambient>1.0 0.60 0.0 1</ambient>
+            
+            
+            <diffuse>1.0 0.60 0.0 1</diffuse>
+            
+          
+          </material>
+          
+        
+        </visual>
+        
+      
+      </link>
+      
+
+      
+      <link name="w2_diag0">
+        
+        
+        <pose>-5.725000 -0.000000 0.012000 0.000000 0.000000 2.356194</pose>
+        
+        
+        <visual name="v">
+          
+          
+          <geometry>
+            <box>
+              <size>4.488128786030988 0.08 0.01</size>
+            </box>
+          </geometry>
+          
+          
+          <material>
+            
+            
+            <ambient>1.0 0.60 0.0 1</ambient>
+            
+            
+            <diffuse>1.0 0.60 0.0 1</diffuse>
+            
+          
+          </material>
+          
+        
+        </visual>
+        
+      
+      </link>
+      
+
+      
+      <link name="w2_diag1">
+        
+        
+        <pose>-6.000000 0.000000 0.012000 0.000000 0.000000 2.356194</pose>
+        
+        
+        <visual name="v">
+          
+          
+          <geometry>
+            <box>
+              <size>4.488128786030988 0.08 0.01</size>
+            </box>
+          </geometry>
+          
+          
+          <material>
+            
+            
+            <ambient>1.0 0.60 0.0 1</ambient>
+            
+            
+            <diffuse>1.0 0.60 0.0 1</diffuse>
+            
+          
+          </material>
+          
+        
+        </visual>
+        
+      
+      </link>
+      
+
+      
+      <link name="w2_diag2">
+        
+        
+        <pose>-6.275000 0.000000 0.012000 0.000000 0.000000 2.356194</pose>
+        
+        
+        <visual name="v">
+          
+          
+          <geometry>
+            <box>
+              <size>4.488128786030988 0.08 0.01</size>
+            </box>
+          </geometry>
+          
+          
+          <material>
+            
+            
+            <ambient>1.0 0.60 0.0 1</ambient>
+            
+            
+            <diffuse>1.0 0.60 0.0 1</diffuse>
+            
+          
+          </material>
+          
+        
+        </visual>
+        
+      
+      </link>
+      
+      
+      <link name="w3_top">
+        
+        
+        <pose>-6.550000 3.500000 0.012000 0.000000 0.000000 1.570796</pose>
+        
+        
+        <visual name="v">
+          
+          
+          <geometry>
+            <box>
+              <size>4.8 0.1 0.01</size>
+            </box>
+          </geometry>
+          
+          
+          <material>
+            
+            
+            <ambient>1.0 0.60 0.0 1</ambient>
+            
+            
+            <diffuse>1.0 0.60 0.0 1</diffuse>
+            
+          
+          </material>
+          
+        
+        </visual>
+        
+      
+      </link>
+      
+
+      
+      <link name="w3_bot">
+        
+        
+        <pose>-5.450000 3.500000 0.012000 0.000000 0.000000 1.570796</pose>
+        
+        
+        <visual name="v">
+          
+          
+          <geometry>
+            <box>
+              <size>4.8 0.1 0.01</size>
+            </box>
+          </geometry>
+          
+          
+          <material>
+            
+            
+            <ambient>1.0 0.60 0.0 1</ambient>
+            
+            
+            <diffuse>1.0 0.60 0.0 1</diffuse>
+            
+          
+          </material>
+          
+        
+        </visual>
+        
+      
+      </link>
+      
+
+      
+      <link name="w3_left">
+        
+        
+        <pose>-6.000000 2.300000 0.012000 0.000000 0.000000 3.141593</pose>
+        
+        
+        <visual name="v">
+          
+          
+          <geometry>
+            <box>
+              <size>2.2 0.1 0.01</size>
+            </box>
+          </geometry>
+          
+          
+          <material>
+            
+            
+            <ambient>1.0 0.60 0.0 1</ambient>
+            
+            
+            <diffuse>1.0 0.60 0.0 1</diffuse>
+            
+          
+          </material>
+          
+        
+        </visual>
+        
+      
+      </link>
+      
+
+      
+      <link name="w3_right">
+        
+        
+        <pose>-6.000000 4.700000 0.012000 0.000000 0.000000 3.141593</pose>
+        
+        
+        <visual name="v">
+          
+          
+          <geometry>
+            <box>
+              <size>2.2 0.1 0.01</size>
+            </box>
+          </geometry>
+          
+          
+          <material>
+            
+            
+            <ambient>1.0 0.60 0.0 1</ambient>
+            
+            
+            <diffuse>1.0 0.60 0.0 1</diffuse>
+            
+          
+          </material>
+          
+        
+        </visual>
+        
+      
+      </link>
+      
+
+      
+      <link name="w3_diag0">
+        
+        
+        <pose>-5.725000 3.500000 0.012000 0.000000 0.000000 2.356194</pose>
+        
+        
+        <visual name="v">
+          
+          
+          <geometry>
+            <box>
+              <size>4.488128786030988 0.08 0.01</size>
+            </box>
+          </geometry>
+          
+          
+          <material>
+            
+            
+            <ambient>1.0 0.60 0.0 1</ambient>
+            
+            
+            <diffuse>1.0 0.60 0.0 1</diffuse>
+            
+          
+          </material>
+          
+        
+        </visual>
+        
+      
+      </link>
+      
+
+      
+      <link name="w3_diag1">
+        
+        
+        <pose>-6.000000 3.500000 0.012000 0.000000 0.000000 2.356194</pose>
+        
+        
+        <visual name="v">
+          
+          
+          <geometry>
+            <box>
+              <size>4.488128786030988 0.08 0.01</size>
+            </box>
+          </geometry>
+          
+          
+          <material>
+            
+            
+            <ambient>1.0 0.60 0.0 1</ambient>
+            
+            
+            <diffuse>1.0 0.60 0.0 1</diffuse>
+            
+          
+          </material>
+          
+        
+        </visual>
+        
+      
+      </link>
+      
+
+      
+      <link name="w3_diag2">
+        
+        
+        <pose>-6.275000 3.500000 0.012000 0.000000 0.000000 2.356194</pose>
+        
+        
+        <visual name="v">
+          
+          
+          <geometry>
+            <box>
+              <size>4.488128786030988 0.08 0.01</size>
+            </box>
+          </geometry>
+          
+          
+          <material>
+            
+            
+            <ambient>1.0 0.60 0.0 1</ambient>
+            
+            
+            <diffuse>1.0 0.60 0.0 1</diffuse>
+            
+          
+          </material>
+          
+        
+        </visual>
+        
+      
+      </link>
+      
+    
+    </model>
+    
+
+
+
+
+    
+    <model name="office_desk">
+      
+      
+      <static>true</static>
+      
+      
+      <pose>1.500000 0.000000 0.000000 0.000000 0.000000 0.000000</pose>
+      
+      
+      <link name="desk">
+        
+        
+        <pose>0.000000 0.000000 0.000000 0.000000 0.000000 0.000000</pose>
+        
+
+        
+        
+        <collision name="c">
+          
+          
+          <pose>0 0 0.40 0 0 0</pose>
+          
+          
+          <geometry>
+            <box>
+              <size>1.2 0.6 0.80</size>
+            </box>
+          </geometry>
+          
+        
+        </collision>
+        
+
+        
+        
+        <visual name="top">
+          
+          
+          <pose>0 0 0.76 0 0 0</pose>
+          
+          
+          <geometry>
+            <box>
+              <size>1.2 0.6 0.05</size>
+            </box>
+          </geometry>
+          
+          
+          <material>
+            <script>
+              <uri>file://media/materials/scripts/gazebo.material</uri>
+              <name>Gazebo/Wood</name>
+            </script>
+          </material>
+          
+        
+        </visual>
+        
+
+        
+        
+        <visual name="leg1">
+          <pose> 0.55  0.25 0.38 0 0 0</pose>
+          <geometry>
+            <box>
+              <size>0.06 0.06 0.75</size>
+            </box>
+          </geometry>
+          <material>
+            <script>
+              <uri>file://media/materials/scripts/gazebo.material</uri>
+              <name>Gazebo/Wood</name>
+            </script>
+          </material>
+        </visual>
+        
+        
+        <visual name="leg2">
+          <pose>-0.55  0.25 0.38 0 0 0</pose>
+          <geometry>
+            <box>
+              <size>0.06 0.06 0.75</size>
+            </box>
+          </geometry>
+          <material>
+            <script>
+              <uri>file://media/materials/scripts/gazebo.material</uri>
+              <name>Gazebo/Wood</name>
+            </script>
+          </material>
+        </visual>
+        
+        
+        <visual name="leg3">
+          <pose> 0.55 -0.25 0.38 0 0 0</pose>
+          <geometry>
+            <box>
+              <size>0.06 0.06 0.75</size>
+            </box>
+          </geometry>
+          <material>
+            <script>
+              <uri>file://media/materials/scripts/gazebo.material</uri>
+              <name>Gazebo/Wood</name>
+            </script>
+          </material>
+        </visual>
+        
+        
+        <visual name="leg4">
+          <pose>-0.55 -0.25 0.38 0 0 0</pose>
+          <geometry>
+            <box>
+              <size>0.06 0.06 0.75</size>
+            </box>
+          </geometry>
+          <material>
+            <script>
+              <uri>file://media/materials/scripts/gazebo.material</uri>
+              <name>Gazebo/Wood</name>
+            </script>
+          </material>
+        </visual>
+        
+
+        
+        
+        <visual name="monitor">
+          
+          
+          <pose>0.35 0 0.92 0 0 0</pose>
+          
+          
+          <geometry>
+            <box>
+              <size>0.05 0.30 0.22</size>
+            </box>
+          </geometry>
+          
+          
+          <material>
+            <ambient>0.08 0.08 0.08 1</ambient>
+            <diffuse>0.08 0.08 0.08 1</diffuse>
+          </material>
+          
+        
+        </visual>
+        
+      
+      </link>
+      
+    
+    </model>
+    
+
+    
+    <model name="office_chair">
+      
+      
+      <static>true</static>
+      
+      
+      <pose>1.050000 0.000000 0.000000 0.000000 0.000000 0.000000</pose>
+      
+      
+      <link name="chair">
+        
+        
+        
+        <collision name="seat_c">
+          
+          
+          <pose>0 0 0.28 0 0 0</pose>
+          
+          
+          <geometry>
+            <box>
+              <size>0.50 0.50 0.10</size>
+            </box>
+          </geometry>
+          
+        
+        </collision>
+        
+        
+        
+        <collision name="back_c">
+          
+          
+          <pose>-0.22 0 0.55 0 0 0</pose>
+          
+          
+          <geometry>
+            <box>
+              <size>0.08 0.50 0.55</size>
+            </box>
+          </geometry>
+          
+        
+        </collision>
+        
+
+        
+        <visual name="seat">
+          
+          
+          <pose>0 0 0.28 0 0 0</pose>
+          
+          
+          <geometry>
+            <box>
+              <size>0.50 0.50 0.08</size>
+            </box>
+          </geometry>
+          
+          
+          <material>
+            <script>
+              <uri>file://media/materials/scripts/gazebo.material</uri>
+              <name>Gazebo/DarkGrey</name>
+            </script>
+          </material>
+          
+        
+        </visual>
+        
+        
+        <visual name="back">
+          
+          
+          <pose>-0.22 0 0.55 0 0 0</pose>
+          
+          
+          <geometry>
+            <box>
+              <size>0.08 0.50 0.55</size>
+            </box>
+          </geometry>
+          
+          
+          <material>
+            <script>
+              <uri>file://media/materials/scripts/gazebo.material</uri>
+              <name>Gazebo/DarkGrey</name>
+            </script>
+          </material>
+          
+        
+        </visual>
+        
+        
+        <visual name="leg">
+          
+          
+          <pose>0 0 0.12 0 0 0</pose>
+          
+          
+          <geometry>
+            <box>
+              <size>0.10 0.10 0.24</size>
+            </box>
+          </geometry>
+          
+          
+          <material>
+            <script>
+              <uri>file://media/materials/scripts/gazebo.material</uri>
+              <name>Gazebo/Black</name>
+            </script>
+          </material>
+          
+        
+        </visual>
+        
+      
+      </link>
+      
+    
+    </model>
+    
+
+
+
+    
+
+    
+    
+
+
+
+
+
+    
+    
+    <model name="corner_stack_nw">
+      
+      
+      <static>true</static>
+       
+      <pose>-6.000000 6.000000 0.500000 0.000000 0.000000 0.000000</pose>
+      
+      
+      <link name="l">
+        
+        
+        <collision name="c">
+          <geometry>
+            <box>
+              <size>2.2 2.2 1.0</size>
+            </box>
+          </geometry>
+        </collision>
+        
+        
+        <visual name="v">
+          <geometry>
+            <box>
+              <size>2.2 2.2 1.0</size>
+            </box>
+          </geometry>
+          <material>
+            <ambient>0.60 0.45 0.28 1</ambient>
+          </material>
+        </visual>
+        
+      
+      </link>
+      
+    
+    </model>
+    
+    
+    <model name="corner_stack_ne">
+      
+      
+      <static>true</static>
+       
+      <pose>6.000000 6.000000 0.500000 0.000000 0.000000 0.000000</pose>
+      
+      
+      <link name="l">
+        
+        
+        <collision name="c">
+          <geometry>
+            <box>
+              <size>2.2 2.2 1.0</size>
+            </box>
+          </geometry>
+        </collision>
+        
+        
+        <visual name="v">
+          <geometry>
+            <box>
+              <size>2.2 2.2 1.0</size>
+            </box>
+          </geometry>
+          <material>
+            <ambient>0.60 0.45 0.28 1</ambient>
+          </material>
+        </visual>
+        
+      
+      </link>
+      
+    
+    </model>
+    
+    
+    <model name="corner_stack_sw">
+      
+      
+      <static>true</static>
+       
+      <pose>-6.000000 -6.000000 0.500000 0.000000 0.000000 0.000000</pose>
+      
+      
+      <link name="l">
+        
+        
+        <collision name="c">
+          <geometry>
+            <box>
+              <size>2.2 2.2 1.0</size>
+            </box>
+          </geometry>
+        </collision>
+        
+        
+        <visual name="v">
+          <geometry>
+            <box>
+              <size>2.2 2.2 1.0</size>
+            </box>
+          </geometry>
+          <material>
+            <ambient>0.60 0.45 0.28 1</ambient>
+          </material>
+        </visual>
+        
+      
+      </link>
+      
+    
+    </model>
+    
+    
+    <model name="corner_stack_se">
+      
+      
+      <static>true</static>
+       
+      <pose>6.000000 -6.000000 0.500000 0.000000 0.000000 0.000000</pose>
+      
+      
+      <link name="l">
+        
+        
+        <collision name="c">
+          <geometry>
+            <box>
+              <size>2.2 2.2 1.0</size>
+            </box>
+          </geometry>
+        </collision>
+        
+        
+        <visual name="v">
+          <geometry>
+            <box>
+              <size>2.2 2.2 1.0</size>
+            </box>
+          </geometry>
+          <material>
+            <ambient>0.60 0.45 0.28 1</ambient>
+          </material>
+        </visual>
+        
+      
+      </link>
+      
+    
+    </model>
+    
+
+    
+    
+    <model name="shelf_long_1">
+      
+      
+      <static>true</static>
+       
+      <pose>0.000000 8.900000 1.000000 0.000000 0.000000 0.000000</pose>
+      
+      
+      <link name="l">
+        
+        
+        <collision name="c">
+          <geometry>
+            <box>
+              <size>14 0.6 2</size>
+            </box>
+          </geometry>
+        </collision>
+        
+        
+        <visual name="v">
+          <geometry>
+            <box>
+              <size>14 0.6 2</size>
+            </box>
+          </geometry>
+          
+          
+          <material>
+            <script>
+              <uri>file://media/materials/scripts/gazebo.material</uri>
+              <name>Gazebo/DarkGrey</name>
+            </script>
+          </material>
+          
+        
+        </visual>
+        
+      
+      </link>
+      
+    
+    </model>
+    
+    
+    <model name="shelf_long_2">
+      
+      
+      <static>true</static>
+       
+      <pose>0.000000 -8.900000 1.000000 0.000000 0.000000 0.000000</pose>
+      
+      
+      <link name="l">
+        
+        
+        <collision name="c">
+          <geometry>
+            <box>
+              <size>14 0.6 2</size>
+            </box>
+          </geometry>
+        </collision>
+        
+        
+        <visual name="v">
+          <geometry>
+            <box>
+              <size>14 0.6 2</size>
+            </box>
+          </geometry>
+          
+          
+          <material>
+            <script>
+              <uri>file://media/materials/scripts/gazebo.material</uri>
+              <name>Gazebo/DarkGrey</name>
+            </script>
+          </material>
+          
+        
+        </visual>
+        
+      
+      </link>
+      
+    
+    </model>
+    
+
+    
+
+
+    
+    
+    <model name="charge_station_0">
+      
+      
+      <static>true</static>
+       
+      <pose>4.0 7.4 0 0 0 0</pose>
+      
+      
+      <link name="link">
+        
+        
+        <collision name="plate_collision">
+          <pose>0 0 0.01 0 0 0</pose>
+          <geometry>
+            <box>
+              <size>1.600000 1.600000 0.020000</size>
+            </box>
+          </geometry>
+        </collision>
+        <visual name="plate_visual">
+          <pose>0 0 0.01 0 0 0</pose>
+          <geometry>
+            <box>
+              <size>1.600000 1.600000 0.020000</size>
+            </box>
+          </geometry>
+          <material>
+            <ambient>1.000 1.000 0.000 1.000</ambient>
+            <diffuse>1.000 1.000 0.000 1.000</diffuse>
+            <specular>0.100 0.100 0.100 1.000</specular>
+            <emissive>0.000 0.000 0.000 1.000</emissive>
+          </material>
+        </visual>
+        <visual name="stripe_1">
+          <pose>0 0 0.021 0 0 0.785398</pose>
+          <geometry>
+            <box>
+              <size>2.262742 0.100000 0.010000</size>
+            </box>
+          </geometry>
+          <material>
+            <ambient>1.000 0.550 0.000 1.000</ambient>
+            <diffuse>1.000 0.550 0.000 1.000</diffuse>
+            <specular>0.100 0.100 0.100 1.000</specular>
+            <emissive>0.000 0.000 0.000 1.000</emissive>
+          </material>
+        </visual>
+        <visual name="stripe_2">
+          <pose>0 0 0.021 0 0 -0.785398</pose>
+          <geometry>
+            <box>
+              <size>2.262742 0.100000 0.010000</size>
+            </box>
+          </geometry>
+          <material>
+            <ambient>1.000 0.550 0.000 1.000</ambient>
+            <diffuse>1.000 0.550 0.000 1.000</diffuse>
+            <specular>0.100 0.100 0.100 1.000</specular>
+            <emissive>0.000 0.000 0.000 1.000</emissive>
+          </material>
+        </visual>
+      </link>
+      
+    
+    </model>
+    
+    
+    <model name="charge_station_1">
+      
+      
+      <static>true</static>
+       
+      <pose>-4.0 -7.4 0 0 0 0</pose>
+      
+      
+      <link name="link">
+        
+        
+        <collision name="plate_collision">
+          <pose>0 0 0.01 0 0 0</pose>
+          <geometry>
+            <box>
+              <size>1.600000 1.600000 0.020000</size>
+            </box>
+          </geometry>
+        </collision>
+        <visual name="plate_visual">
+          <pose>0 0 0.01 0 0 0</pose>
+          <geometry>
+            <box>
+              <size>1.600000 1.600000 0.020000</size>
+            </box>
+          </geometry>
+          <material>
+            <ambient>1.000 1.000 0.000 1.000</ambient>
+            <diffuse>1.000 1.000 0.000 1.000</diffuse>
+            <specular>0.100 0.100 0.100 1.000</specular>
+            <emissive>0.000 0.000 0.000 1.000</emissive>
+          </material>
+        </visual>
+        <visual name="stripe_1">
+          <pose>0 0 0.021 0 0 0.785398</pose>
+          <geometry>
+            <box>
+              <size>2.262742 0.100000 0.010000</size>
+            </box>
+          </geometry>
+          <material>
+            <ambient>1.000 0.550 0.000 1.000</ambient>
+            <diffuse>1.000 0.550 0.000 1.000</diffuse>
+            <specular>0.100 0.100 0.100 1.000</specular>
+            <emissive>0.000 0.000 0.000 1.000</emissive>
+          </material>
+        </visual>
+        <visual name="stripe_2">
+          <pose>0 0 0.021 0 0 -0.785398</pose>
+          <geometry>
+            <box>
+              <size>2.262742 0.100000 0.010000</size>
+            </box>
+          </geometry>
+          <material>
+            <ambient>1.000 0.550 0.000 1.000</ambient>
+            <diffuse>1.000 0.550 0.000 1.000</diffuse>
+            <specular>0.100 0.100 0.100 1.000</specular>
+            <emissive>0.000 0.000 0.000 1.000</emissive>
+          </material>
+        </visual>
+      </link>
+      
+    
+    </model>
+    
+    
+    <model name="charge_station_2">
+      
+      
+      <static>true</static>
+       
+      <pose>7.4 -4.0 0 0 0 0</pose>
+      
+      
+      <link name="link">
+        
+        
+        <collision name="plate_collision">
+          <pose>0 0 0.01 0 0 0</pose>
+          <geometry>
+            <box>
+              <size>1.600000 1.600000 0.020000</size>
+            </box>
+          </geometry>
+        </collision>
+        <visual name="plate_visual">
+          <pose>0 0 0.01 0 0 0</pose>
+          <geometry>
+            <box>
+              <size>1.600000 1.600000 0.020000</size>
+            </box>
+          </geometry>
+          <material>
+            <ambient>1.000 1.000 0.000 1.000</ambient>
+            <diffuse>1.000 1.000 0.000 1.000</diffuse>
+            <specular>0.100 0.100 0.100 1.000</specular>
+            <emissive>0.000 0.000 0.000 1.000</emissive>
+          </material>
+        </visual>
+        <visual name="stripe_1">
+          <pose>0 0 0.021 0 0 0.785398</pose>
+          <geometry>
+            <box>
+              <size>2.262742 0.100000 0.010000</size>
+            </box>
+          </geometry>
+          <material>
+            <ambient>1.000 0.550 0.000 1.000</ambient>
+            <diffuse>1.000 0.550 0.000 1.000</diffuse>
+            <specular>0.100 0.100 0.100 1.000</specular>
+            <emissive>0.000 0.000 0.000 1.000</emissive>
+          </material>
+        </visual>
+        <visual name="stripe_2">
+          <pose>0 0 0.021 0 0 -0.785398</pose>
+          <geometry>
+            <box>
+              <size>2.262742 0.100000 0.010000</size>
+            </box>
+          </geometry>
+          <material>
+            <ambient>1.000 0.550 0.000 1.000</ambient>
+            <diffuse>1.000 0.550 0.000 1.000</diffuse>
+            <specular>0.100 0.100 0.100 1.000</specular>
+            <emissive>0.000 0.000 0.000 1.000</emissive>
+          </material>
+        </visual>
+      </link>
+      
+    
+    </model>
+    
+    
+    <model name="charge_station_3">
+      
+      
+      <static>true</static>
+       
+      <pose>-7.4 4.0 0 0 0 0</pose>
+      
+      
+      <link name="link">
+        
+        
+        <collision name="plate_collision">
+          <pose>0 0 0.01 0 0 0</pose>
+          <geometry>
+            <box>
+              <size>1.600000 1.600000 0.020000</size>
+            </box>
+          </geometry>
+        </collision>
+        <visual name="plate_visual">
+          <pose>0 0 0.01 0 0 0</pose>
+          <geometry>
+            <box>
+              <size>1.600000 1.600000 0.020000</size>
+            </box>
+          </geometry>
+          <material>
+            <ambient>1.000 1.000 0.000 1.000</ambient>
+            <diffuse>1.000 1.000 0.000 1.000</diffuse>
+            <specular>0.100 0.100 0.100 1.000</specular>
+            <emissive>0.000 0.000 0.000 1.000</emissive>
+          </material>
+        </visual>
+        <visual name="stripe_1">
+          <pose>0 0 0.021 0 0 0.785398</pose>
+          <geometry>
+            <box>
+              <size>2.262742 0.100000 0.010000</size>
+            </box>
+          </geometry>
+          <material>
+            <ambient>1.000 0.550 0.000 1.000</ambient>
+            <diffuse>1.000 0.550 0.000 1.000</diffuse>
+            <specular>0.100 0.100 0.100 1.000</specular>
+            <emissive>0.000 0.000 0.000 1.000</emissive>
+          </material>
+        </visual>
+        <visual name="stripe_2">
+          <pose>0 0 0.021 0 0 -0.785398</pose>
+          <geometry>
+            <box>
+              <size>2.262742 0.100000 0.010000</size>
+            </box>
+          </geometry>
+          <material>
+            <ambient>1.000 0.550 0.000 1.000</ambient>
+            <diffuse>1.000 0.550 0.000 1.000</diffuse>
+            <specular>0.100 0.100 0.100 1.000</specular>
+            <emissive>0.000 0.000 0.000 1.000</emissive>
+          </material>
+        </visual>
+      </link>
+      
+    
+    </model>
+    
+
+    
+    
+    
+    <model name="charge_label_0">
+      
+      
+      <static>true</static>
+       
+      <pose>4.000000 8.750000 0.020000 0.000000 0.000000 0.000000</pose>
+      
+      
+      <link name="C_v">
+        <pose>-0.275000 0.000000 0.000000 0.000000 0.000000 0.000000</pose>
+        <visual name="v">
+          <geometry>
+            <box>
+              <size>0.08 0.50 0.01</size>
+            </box>
+          </geometry>
+          <material>
+            <script>
+              <uri>file://media/materials/scripts/gazebo.material</uri>
+              <name>Gazebo/Blue</name>
+            </script>
+          </material>
+        </visual>
+      </link>
+      
+      
+      <link name="C_t">
+        <pose>-0.210000 0.090000 0.000000 0.000000 0.000000 0.000000</pose>
+        <visual name="v">
+          <geometry>
+            <box>
+              <size>0.34 0.08 0.01</size>
+            </box>
+          </geometry>
+          <material>
+            <script>
+              <uri>file://media/materials/scripts/gazebo.material</uri>
+              <name>Gazebo/Blue</name>
+            </script>
+          </material>
+        </visual>
+      </link>
+      
+      
+      <link name="C_b">
+        <pose>-0.210000 -0.090000 0.000000 0.000000 0.000000 0.000000</pose>
+        <visual name="v">
+          <geometry>
+            <box>
+              <size>0.34 0.08 0.01</size>
+            </box>
+          </geometry>
+          <material>
+            <script>
+              <uri>file://media/materials/scripts/gazebo.material</uri>
+              <name>Gazebo/Blue</name>
+            </script>
+          </material>
+        </visual>
+      </link>
+      
+
+      
+      <link name="H_l">
+        <pose>0.000000 0.000000 0.000000 0.000000 0.000000 0.000000</pose>
+        <visual name="v">
+          <geometry>
+            <box>
+              <size>0.08 0.50 0.01</size>
+            </box>
+          </geometry>
+          <material>
+            <script>
+              <uri>file://media/materials/scripts/gazebo.material</uri>
+              <name>Gazebo/Blue</name>
+            </script>
+          </material>
+        </visual>
+      </link>
+      
+      
+      <link name="H_r">
+        <pose>0.130000 0.000000 0.000000 0.000000 0.000000 0.000000</pose>
+        <visual name="v">
+          <geometry>
+            <box>
+              <size>0.08 0.50 0.01</size>
+            </box>
+          </geometry>
+          <material>
+            <script>
+              <uri>file://media/materials/scripts/gazebo.material</uri>
+              <name>Gazebo/Blue</name>
+            </script>
+          </material>
+        </visual>
+      </link>
+      
+      
+      <link name="H_m">
+        <pose>0.065000 0.000000 0.000000 0.000000 0.000000 0.000000</pose>
+        <visual name="v">
+          <geometry>
+            <box>
+              <size>0.34 0.08 0.01</size>
+            </box>
+          </geometry>
+          <material>
+            <script>
+              <uri>file://media/materials/scripts/gazebo.material</uri>
+              <name>Gazebo/Blue</name>
+            </script>
+          </material>
+        </visual>
+      </link>
+      
+
+      
+      <link name="G_v">
+        <pose>0.350000 0.000000 0.000000 0.000000 0.000000 0.000000</pose>
+        <visual name="v">
+          <geometry>
+            <box>
+              <size>0.08 0.50 0.01</size>
+            </box>
+          </geometry>
+          <material>
+            <script>
+              <uri>file://media/materials/scripts/gazebo.material</uri>
+              <name>Gazebo/Blue</name>
+            </script>
+          </material>
+        </visual>
+      </link>
+      
+      
+      <link name="G_t">
+        <pose>0.415000 0.090000 0.000000 0.000000 0.000000 0.000000</pose>
+        <visual name="v">
+          <geometry>
+            <box>
+              <size>0.34 0.08 0.01</size>
+            </box>
+          </geometry>
+          <material>
+            <script>
+              <uri>file://media/materials/scripts/gazebo.material</uri>
+              <name>Gazebo/Blue</name>
+            </script>
+          </material>
+        </visual>
+      </link>
+      
+      
+      <link name="G_b">
+        <pose>0.415000 -0.090000 0.000000 0.000000 0.000000 0.000000</pose>
+        <visual name="v">
+          <geometry>
+            <box>
+              <size>0.34 0.08 0.01</size>
+            </box>
+          </geometry>
+          <material>
+            <script>
+              <uri>file://media/materials/scripts/gazebo.material</uri>
+              <name>Gazebo/Blue</name>
+            </script>
+          </material>
+        </visual>
+      </link>
+      
+      
+      <link name="G_m">
+        <pose>0.430000 0.000000 0.000000 0.000000 0.000000 0.000000</pose>
+        <visual name="v">
+          <geometry>
+            <box>
+              <size>0.28 0.08 0.01</size>
+            </box>
+          </geometry>
+          <material>
+            <script>
+              <uri>file://media/materials/scripts/gazebo.material</uri>
+              <name>Gazebo/Blue</name>
+            </script>
+          </material>
+        </visual>
+      </link>
+      
+      
+      <link name="G_r">
+        <pose>0.500000 -0.030000 0.000000 0.000000 0.000000 0.000000</pose>
+        <visual name="v">
+          <geometry>
+            <box>
+              <size>0.08 0.28 0.01</size>
+            </box>
+          </geometry>
+          <material>
+            <script>
+              <uri>file://media/materials/scripts/gazebo.material</uri>
+              <name>Gazebo/Blue</name>
+            </script>
+          </material>
+        </visual>
+      </link>
+      
+    
+    </model>
+    
+
+    
+    <model name="charge_label_1">
+      
+      
+      <static>true</static>
+       
+      <pose>-4.000000 -8.750000 0.020000 0.000000 0.000000 0.000000</pose>
+      
+      
+      <link name="C_v">
+        <pose>-0.275000 0.000000 0.000000 0.000000 0.000000 0.000000</pose>
+        <visual name="v">
+          <geometry>
+            <box>
+              <size>0.08 0.50 0.01</size>
+            </box>
+          </geometry>
+          <material>
+            <script>
+              <uri>file://media/materials/scripts/gazebo.material</uri>
+              <name>Gazebo/Blue</name>
+            </script>
+          </material>
+        </visual>
+      </link>
+      
+      
+      <link name="C_t">
+        <pose>-0.210000 0.090000 0.000000 0.000000 0.000000 0.000000</pose>
+        <visual name="v">
+          <geometry>
+            <box>
+              <size>0.34 0.08 0.01</size>
+            </box>
+          </geometry>
+          <material>
+            <script>
+              <uri>file://media/materials/scripts/gazebo.material</uri>
+              <name>Gazebo/Blue</name>
+            </script>
+          </material>
+        </visual>
+      </link>
+      
+      
+      <link name="C_b">
+        <pose>-0.210000 -0.090000 0.000000 0.000000 0.000000 0.000000</pose>
+        <visual name="v">
+          <geometry>
+            <box>
+              <size>0.34 0.08 0.01</size>
+            </box>
+          </geometry>
+          <material>
+            <script>
+              <uri>file://media/materials/scripts/gazebo.material</uri>
+              <name>Gazebo/Blue</name>
+            </script>
+          </material>
+        </visual>
+      </link>
+      
+
+      
+      <link name="H_l">
+        <pose>0.000000 0.000000 0.000000 0.000000 0.000000 0.000000</pose>
+        <visual name="v">
+          <geometry>
+            <box>
+              <size>0.08 0.50 0.01</size>
+            </box>
+          </geometry>
+          <material>
+            <script>
+              <uri>file://media/materials/scripts/gazebo.material</uri>
+              <name>Gazebo/Blue</name>
+            </script>
+          </material>
+        </visual>
+      </link>
+      
+      
+      <link name="H_r">
+        <pose>0.130000 0.000000 0.000000 0.000000 0.000000 0.000000</pose>
+        <visual name="v">
+          <geometry>
+            <box>
+              <size>0.08 0.50 0.01</size>
+            </box>
+          </geometry>
+          <material>
+            <script>
+              <uri>file://media/materials/scripts/gazebo.material</uri>
+              <name>Gazebo/Blue</name>
+            </script>
+          </material>
+        </visual>
+      </link>
+      
+      
+      <link name="H_m">
+        <pose>0.065000 0.000000 0.000000 0.000000 0.000000 0.000000</pose>
+        <visual name="v">
+          <geometry>
+            <box>
+              <size>0.34 0.08 0.01</size>
+            </box>
+          </geometry>
+          <material>
+            <script>
+              <uri>file://media/materials/scripts/gazebo.material</uri>
+              <name>Gazebo/Blue</name>
+            </script>
+          </material>
+        </visual>
+      </link>
+      
+
+      
+      <link name="G_v">
+        <pose>0.350000 0.000000 0.000000 0.000000 0.000000 0.000000</pose>
+        <visual name="v">
+          <geometry>
+            <box>
+              <size>0.08 0.50 0.01</size>
+            </box>
+          </geometry>
+          <material>
+            <script>
+              <uri>file://media/materials/scripts/gazebo.material</uri>
+              <name>Gazebo/Blue</name>
+            </script>
+          </material>
+        </visual>
+      </link>
+      
+      
+      <link name="G_t">
+        <pose>0.415000 0.090000 0.000000 0.000000 0.000000 0.000000</pose>
+        <visual name="v">
+          <geometry>
+            <box>
+              <size>0.34 0.08 0.01</size>
+            </box>
+          </geometry>
+          <material>
+            <script>
+              <uri>file://media/materials/scripts/gazebo.material</uri>
+              <name>Gazebo/Blue</name>
+            </script>
+          </material>
+        </visual>
+      </link>
+      
+      
+      <link name="G_b">
+        <pose>0.415000 -0.090000 0.000000 0.000000 0.000000 0.000000</pose>
+        <visual name="v">
+          <geometry>
+            <box>
+              <size>0.34 0.08 0.01</size>
+            </box>
+          </geometry>
+          <material>
+            <script>
+              <uri>file://media/materials/scripts/gazebo.material</uri>
+              <name>Gazebo/Blue</name>
+            </script>
+          </material>
+        </visual>
+      </link>
+      
+      
+      <link name="G_m">
+        <pose>0.430000 0.000000 0.000000 0.000000 0.000000 0.000000</pose>
+        <visual name="v">
+          <geometry>
+            <box>
+              <size>0.28 0.08 0.01</size>
+            </box>
+          </geometry>
+          <material>
+            <script>
+              <uri>file://media/materials/scripts/gazebo.material</uri>
+              <name>Gazebo/Blue</name>
+            </script>
+          </material>
+        </visual>
+      </link>
+      
+      
+      <link name="G_r">
+        <pose>0.500000 -0.030000 0.000000 0.000000 0.000000 0.000000</pose>
+        <visual name="v">
+          <geometry>
+            <box>
+              <size>0.08 0.28 0.01</size>
+            </box>
+          </geometry>
+          <material>
+            <script>
+              <uri>file://media/materials/scripts/gazebo.material</uri>
+              <name>Gazebo/Blue</name>
+            </script>
+          </material>
+        </visual>
+      </link>
+      
+    
+    </model>
+    
+    
+    <model name="charge_label_2">
+      
+      
+      <static>true</static>
+       
+      <pose>8.750000 -4.000000 0.020000 0.000000 0.000000 0.000000</pose>
+      
+      
+      <link name="C_v">
+        <pose>-0.275000 0.000000 0.000000 0.000000 0.000000 0.000000</pose>
+        <visual name="v">
+          <geometry>
+            <box>
+              <size>0.08 0.50 0.01</size>
+            </box>
+          </geometry>
+          <material>
+            <script>
+              <uri>file://media/materials/scripts/gazebo.material</uri>
+              <name>Gazebo/Blue</name>
+            </script>
+          </material>
+        </visual>
+      </link>
+      
+      
+      <link name="C_t">
+        <pose>-0.210000 0.090000 0.000000 0.000000 0.000000 0.000000</pose>
+        <visual name="v">
+          <geometry>
+            <box>
+              <size>0.34 0.08 0.01</size>
+            </box>
+          </geometry>
+          <material>
+            <script>
+              <uri>file://media/materials/scripts/gazebo.material</uri>
+              <name>Gazebo/Blue</name>
+            </script>
+          </material>
+        </visual>
+      </link>
+      
+      
+      <link name="C_b">
+        <pose>-0.210000 -0.090000 0.000000 0.000000 0.000000 0.000000</pose>
+        <visual name="v">
+          <geometry>
+            <box>
+              <size>0.34 0.08 0.01</size>
+            </box>
+          </geometry>
+          <material>
+            <script>
+              <uri>file://media/materials/scripts/gazebo.material</uri>
+              <name>Gazebo/Blue</name>
+            </script>
+          </material>
+        </visual>
+      </link>
+      
+
+      
+      <link name="H_l">
+        <pose>0.000000 0.000000 0.000000 0.000000 0.000000 0.000000</pose>
+        <visual name="v">
+          <geometry>
+            <box>
+              <size>0.08 0.50 0.01</size>
+            </box>
+          </geometry>
+          <material>
+            <script>
+              <uri>file://media/materials/scripts/gazebo.material</uri>
+              <name>Gazebo/Blue</name>
+            </script>
+          </material>
+        </visual>
+      </link>
+      
+      
+      <link name="H_r">
+        <pose>0.130000 0.000000 0.000000 0.000000 0.000000 0.000000</pose>
+        <visual name="v">
+          <geometry>
+            <box>
+              <size>0.08 0.50 0.01</size>
+            </box>
+          </geometry>
+          <material>
+            <script>
+              <uri>file://media/materials/scripts/gazebo.material</uri>
+              <name>Gazebo/Blue</name>
+            </script>
+          </material>
+        </visual>
+      </link>
+      
+      
+      <link name="H_m">
+        <pose>0.065000 0.000000 0.000000 0.000000 0.000000 0.000000</pose>
+        <visual name="v">
+          <geometry>
+            <box>
+              <size>0.34 0.08 0.01</size>
+            </box>
+          </geometry>
+          <material>
+            <script>
+              <uri>file://media/materials/scripts/gazebo.material</uri>
+              <name>Gazebo/Blue</name>
+            </script>
+          </material>
+        </visual>
+      </link>
+      
+
+      
+      <link name="G_v">
+        <pose>0.350000 0.000000 0.000000 0.000000 0.000000 0.000000</pose>
+        <visual name="v">
+          <geometry>
+            <box>
+              <size>0.08 0.50 0.01</size>
+            </box>
+          </geometry>
+          <material>
+            <script>
+              <uri>file://media/materials/scripts/gazebo.material</uri>
+              <name>Gazebo/Blue</name>
+            </script>
+          </material>
+        </visual>
+      </link>
+      
+      
+      <link name="G_t">
+        <pose>0.415000 0.090000 0.000000 0.000000 0.000000 0.000000</pose>
+        <visual name="v">
+          <geometry>
+            <box>
+              <size>0.34 0.08 0.01</size>
+            </box>
+          </geometry>
+          <material>
+            <script>
+              <uri>file://media/materials/scripts/gazebo.material</uri>
+              <name>Gazebo/Blue</name>
+            </script>
+          </material>
+        </visual>
+      </link>
+      
+      
+      <link name="G_b">
+        <pose>0.415000 -0.090000 0.000000 0.000000 0.000000 0.000000</pose>
+        <visual name="v">
+          <geometry>
+            <box>
+              <size>0.34 0.08 0.01</size>
+            </box>
+          </geometry>
+          <material>
+            <script>
+              <uri>file://media/materials/scripts/gazebo.material</uri>
+              <name>Gazebo/Blue</name>
+            </script>
+          </material>
+        </visual>
+      </link>
+      
+      
+      <link name="G_m">
+        <pose>0.430000 0.000000 0.000000 0.000000 0.000000 0.000000</pose>
+        <visual name="v">
+          <geometry>
+            <box>
+              <size>0.28 0.08 0.01</size>
+            </box>
+          </geometry>
+          <material>
+            <script>
+              <uri>file://media/materials/scripts/gazebo.material</uri>
+              <name>Gazebo/Blue</name>
+            </script>
+          </material>
+        </visual>
+      </link>
+      
+      
+      <link name="G_r">
+        <pose>0.500000 -0.030000 0.000000 0.000000 0.000000 0.000000</pose>
+        <visual name="v">
+          <geometry>
+            <box>
+              <size>0.08 0.28 0.01</size>
+            </box>
+          </geometry>
+          <material>
+            <script>
+              <uri>file://media/materials/scripts/gazebo.material</uri>
+              <name>Gazebo/Blue</name>
+            </script>
+          </material>
+        </visual>
+      </link>
+      
+    
+    </model>
+    
+    
+    <model name="charge_label_3">
+      
+      
+      <static>true</static>
+       
+      <pose>-8.750000 4.000000 0.020000 0.000000 0.000000 0.000000</pose>
+      
+      
+      <link name="C_v">
+        <pose>-0.275000 0.000000 0.000000 0.000000 0.000000 0.000000</pose>
+        <visual name="v">
+          <geometry>
+            <box>
+              <size>0.08 0.50 0.01</size>
+            </box>
+          </geometry>
+          <material>
+            <script>
+              <uri>file://media/materials/scripts/gazebo.material</uri>
+              <name>Gazebo/Blue</name>
+            </script>
+          </material>
+        </visual>
+      </link>
+      
+      
+      <link name="C_t">
+        <pose>-0.210000 0.090000 0.000000 0.000000 0.000000 0.000000</pose>
+        <visual name="v">
+          <geometry>
+            <box>
+              <size>0.34 0.08 0.01</size>
+            </box>
+          </geometry>
+          <material>
+            <script>
+              <uri>file://media/materials/scripts/gazebo.material</uri>
+              <name>Gazebo/Blue</name>
+            </script>
+          </material>
+        </visual>
+      </link>
+      
+      
+      <link name="C_b">
+        <pose>-0.210000 -0.090000 0.000000 0.000000 0.000000 0.000000</pose>
+        <visual name="v">
+          <geometry>
+            <box>
+              <size>0.34 0.08 0.01</size>
+            </box>
+          </geometry>
+          <material>
+            <script>
+              <uri>file://media/materials/scripts/gazebo.material</uri>
+              <name>Gazebo/Blue</name>
+            </script>
+          </material>
+        </visual>
+      </link>
+      
+
+      
+      <link name="H_l">
+        <pose>0.000000 0.000000 0.000000 0.000000 0.000000 0.000000</pose>
+        <visual name="v">
+          <geometry>
+            <box>
+              <size>0.08 0.50 0.01</size>
+            </box>
+          </geometry>
+          <material>
+            <script>
+              <uri>file://media/materials/scripts/gazebo.material</uri>
+              <name>Gazebo/Blue</name>
+            </script>
+          </material>
+        </visual>
+      </link>
+      
+      
+      <link name="H_r">
+        <pose>0.130000 0.000000 0.000000 0.000000 0.000000 0.000000</pose>
+        <visual name="v">
+          <geometry>
+            <box>
+              <size>0.08 0.50 0.01</size>
+            </box>
+          </geometry>
+          <material>
+            <script>
+              <uri>file://media/materials/scripts/gazebo.material</uri>
+              <name>Gazebo/Blue</name>
+            </script>
+          </material>
+        </visual>
+      </link>
+      
+      
+      <link name="H_m">
+        <pose>0.065000 0.000000 0.000000 0.000000 0.000000 0.000000</pose>
+        <visual name="v">
+          <geometry>
+            <box>
+              <size>0.34 0.08 0.01</size>
+            </box>
+          </geometry>
+          <material>
+            <script>
+              <uri>file://media/materials/scripts/gazebo.material</uri>
+              <name>Gazebo/Blue</name>
+            </script>
+          </material>
+        </visual>
+      </link>
+      
+
+      
+      <link name="G_v">
+        <pose>0.350000 0.000000 0.000000 0.000000 0.000000 0.000000</pose>
+        <visual name="v">
+          <geometry>
+            <box>
+              <size>0.08 0.50 0.01</size>
+            </box>
+          </geometry>
+          <material>
+            <script>
+              <uri>file://media/materials/scripts/gazebo.material</uri>
+              <name>Gazebo/Blue</name>
+            </script>
+          </material>
+        </visual>
+      </link>
+      
+      
+      <link name="G_t">
+        <pose>0.415000 0.090000 0.000000 0.000000 0.000000 0.000000</pose>
+        <visual name="v">
+          <geometry>
+            <box>
+              <size>0.34 0.08 0.01</size>
+            </box>
+          </geometry>
+          <material>
+            <script>
+              <uri>file://media/materials/scripts/gazebo.material</uri>
+              <name>Gazebo/Blue</name>
+            </script>
+          </material>
+        </visual>
+      </link>
+      
+      
+      <link name="G_b">
+        <pose>0.415000 -0.090000 0.000000 0.000000 0.000000 0.000000</pose>
+        <visual name="v">
+          <geometry>
+            <box>
+              <size>0.34 0.08 0.01</size>
+            </box>
+          </geometry>
+          <material>
+            <script>
+              <uri>file://media/materials/scripts/gazebo.material</uri>
+              <name>Gazebo/Blue</name>
+            </script>
+          </material>
+        </visual>
+      </link>
+      
+      
+      <link name="G_m">
+        <pose>0.430000 0.000000 0.000000 0.000000 0.000000 0.000000</pose>
+        <visual name="v">
+          <geometry>
+            <box>
+              <size>0.28 0.08 0.01</size>
+            </box>
+          </geometry>
+          <material>
+            <script>
+              <uri>file://media/materials/scripts/gazebo.material</uri>
+              <name>Gazebo/Blue</name>
+            </script>
+          </material>
+        </visual>
+      </link>
+      
+      
+      <link name="G_r">
+        <pose>0.500000 -0.030000 0.000000 0.000000 0.000000 0.000000</pose>
+        <visual name="v">
+          <geometry>
+            <box>
+              <size>0.08 0.28 0.01</size>
+            </box>
+          </geometry>
+          <material>
+            <script>
+              <uri>file://media/materials/scripts/gazebo.material</uri>
+              <name>Gazebo/Blue</name>
+            </script>
+          </material>
+        </visual>
+      </link>
+      
+    
+    </model>
+    
+
+  
+    <model name="warebot_on_wall_n">
+      <static>true</static>
+      <pose>0.000000 9.900000 2.000000 0.000000 0.000000 3.141593</pose>
+      <link name="sign_link">
+        <visual name="panel">
+          <pose>0 0 0 0 0 0</pose>
+          <geometry>
+            <box>
+              <size>10.000000 0.040000 1.800000</size>
+            </box>
+          </geometry>
+          <material>
+            <ambient>0.850 0.850 0.850 1.000</ambient>
+            <diffuse>0.850 0.850 0.850 1.000</diffuse>
+            <specular>0.100 0.100 0.100 1.000</specular>
+            <emissive>0.000 0.000 0.000 1.000</emissive>
+          </material>
+        </visual>
+        <visual name="v000_W">
+          <pose>-4.350000 -0.030000 0.000000 0.000000 0.000000 0.000000</pose>
+          <geometry>
+            <box>
+              <size>0.100000 0.040000 1.400000</size>
+            </box>
+          </geometry>
+          <material>
+            <ambient>0.050 0.050 0.050 1.000</ambient>
+            <diffuse>0.050 0.050 0.050 1.000</diffuse>
+            <specular>0.100 0.100 0.100 1.000</specular>
+            <emissive>0.000 0.000 0.000 1.000</emissive>
+          </material>
+        </visual>
+        <visual name="v001_W">
+          <pose>-3.450000 -0.030000 0.000000 0.000000 0.000000 0.000000</pose>
+          <geometry>
+            <box>
+              <size>0.100000 0.040000 1.400000</size>
+            </box>
+          </geometry>
+          <material>
+            <ambient>0.050 0.050 0.050 1.000</ambient>
+            <diffuse>0.050 0.050 0.050 1.000</diffuse>
+            <specular>0.100 0.100 0.100 1.000</specular>
+            <emissive>0.000 0.000 0.000 1.000</emissive>
+          </material>
+        </visual>
+        <visual name="v002_W">
+          <pose>-4.125000 -0.030000 0.000000 0.000000 -1.259798 0.000000</pose>
+          <geometry>
+            <box>
+              <size>1.470544 0.040000 0.100000</size>
+            </box>
+          </geometry>
+          <material>
+            <ambient>0.050 0.050 0.050 1.000</ambient>
+            <diffuse>0.050 0.050 0.050 1.000</diffuse>
+            <specular>0.100 0.100 0.100 1.000</specular>
+            <emissive>0.000 0.000 0.000 1.000</emissive>
+          </material>
+        </visual>
+        <visual name="v003_W">
+          <pose>-3.675000 -0.030000 0.000000 0.000000 1.259798 0.000000</pose>
+          <geometry>
+            <box>
+              <size>1.470544 0.040000 0.100000</size>
+            </box>
+          </geometry>
+          <material>
+            <ambient>0.050 0.050 0.050 1.000</ambient>
+            <diffuse>0.050 0.050 0.050 1.000</diffuse>
+            <specular>0.100 0.100 0.100 1.000</specular>
+            <emissive>0.000 0.000 0.000 1.000</emissive>
+          </material>
+        </visual>
+        <visual name="v004_A">
+          <pose>-2.825000 -0.030000 0.000000 0.000000 -1.259798 0.000000</pose>
+          <geometry>
+            <box>
+              <size>1.470544 0.040000 0.100000</size>
+            </box>
+          </geometry>
+          <material>
+            <ambient>0.050 0.050 0.050 1.000</ambient>
+            <diffuse>0.050 0.050 0.050 1.000</diffuse>
+            <specular>0.100 0.100 0.100 1.000</specular>
+            <emissive>0.000 0.000 0.000 1.000</emissive>
+          </material>
+        </visual>
+        <visual name="v005_A">
+          <pose>-2.375000 -0.030000 0.000000 0.000000 1.259798 0.000000</pose>
+          <geometry>
+            <box>
+              <size>1.470544 0.040000 0.100000</size>
+            </box>
+          </geometry>
+          <material>
+            <ambient>0.050 0.050 0.050 1.000</ambient>
+            <diffuse>0.050 0.050 0.050 1.000</diffuse>
+            <specular>0.100 0.100 0.100 1.000</specular>
+            <emissive>0.000 0.000 0.000 1.000</emissive>
+          </material>
+        </visual>
+        <visual name="v006_A">
+          <pose>-2.600000 -0.030000 0.000000 0.000000 0.000000 0.000000</pose>
+          <geometry>
+            <box>
+              <size>0.540000 0.040000 0.100000</size>
+            </box>
+          </geometry>
+          <material>
+            <ambient>0.050 0.050 0.050 1.000</ambient>
+            <diffuse>0.050 0.050 0.050 1.000</diffuse>
+            <specular>0.100 0.100 0.100 1.000</specular>
+            <emissive>0.000 0.000 0.000 1.000</emissive>
+          </material>
+        </visual>
+        <visual name="v007_R">
+          <pose>-1.750000 -0.030000 0.000000 0.000000 0.000000 0.000000</pose>
+          <geometry>
+            <box>
+              <size>0.100000 0.040000 1.400000</size>
+            </box>
+          </geometry>
+          <material>
+            <ambient>0.050 0.050 0.050 1.000</ambient>
+            <diffuse>0.050 0.050 0.050 1.000</diffuse>
+            <specular>0.100 0.100 0.100 1.000</specular>
+            <emissive>0.000 0.000 0.000 1.000</emissive>
+          </material>
+        </visual>
+        <visual name="v008_R">
+          <pose>-1.300000 -0.030000 0.650000 0.000000 0.000000 0.000000</pose>
+          <geometry>
+            <box>
+              <size>0.900000 0.040000 0.100000</size>
+            </box>
+          </geometry>
+          <material>
+            <ambient>0.050 0.050 0.050 1.000</ambient>
+            <diffuse>0.050 0.050 0.050 1.000</diffuse>
+            <specular>0.100 0.100 0.100 1.000</specular>
+            <emissive>0.000 0.000 0.000 1.000</emissive>
+          </material>
+        </visual>
+        <visual name="v009_R">
+          <pose>-1.300000 -0.030000 0.000000 0.000000 0.000000 0.000000</pose>
+          <geometry>
+            <box>
+              <size>0.720000 0.040000 0.100000</size>
+            </box>
+          </geometry>
+          <material>
+            <ambient>0.050 0.050 0.050 1.000</ambient>
+            <diffuse>0.050 0.050 0.050 1.000</diffuse>
+            <specular>0.100 0.100 0.100 1.000</specular>
+            <emissive>0.000 0.000 0.000 1.000</emissive>
+          </material>
+        </visual>
+        <visual name="v010_R">
+          <pose>-0.850000 -0.030000 0.350000 0.000000 0.000000 0.000000</pose>
+          <geometry>
+            <box>
+              <size>0.100000 0.040000 0.700000</size>
+            </box>
+          </geometry>
+          <material>
+            <ambient>0.050 0.050 0.050 1.000</ambient>
+            <diffuse>0.050 0.050 0.050 1.000</diffuse>
+            <specular>0.100 0.100 0.100 1.000</specular>
+            <emissive>0.000 0.000 0.000 1.000</emissive>
+          </material>
+        </visual>
+        <visual name="v011_R">
+          <pose>-1.075000 -0.030000 -0.350000 0.000000 0.999459 0.000000</pose>
+          <geometry>
+            <box>
+              <size>0.832166 0.040000 0.100000</size>
+            </box>
+          </geometry>
+          <material>
+            <ambient>0.050 0.050 0.050 1.000</ambient>
+            <diffuse>0.050 0.050 0.050 1.000</diffuse>
+            <specular>0.100 0.100 0.100 1.000</specular>
+            <emissive>0.000 0.000 0.000 1.000</emissive>
+          </material>
+        </visual>
+        <visual name="v012_E">
+          <pose>-0.450000 -0.030000 0.000000 0.000000 0.000000 0.000000</pose>
+          <geometry>
+            <box>
+              <size>0.100000 0.040000 1.400000</size>
+            </box>
+          </geometry>
+          <material>
+            <ambient>0.050 0.050 0.050 1.000</ambient>
+            <diffuse>0.050 0.050 0.050 1.000</diffuse>
+            <specular>0.100 0.100 0.100 1.000</specular>
+            <emissive>0.000 0.000 0.000 1.000</emissive>
+          </material>
+        </visual>
+        <visual name="v013_E">
+          <pose>0.000000 -0.030000 0.650000 0.000000 0.000000 0.000000</pose>
+          <geometry>
+            <box>
+              <size>0.900000 0.040000 0.100000</size>
+            </box>
+          </geometry>
+          <material>
+            <ambient>0.050 0.050 0.050 1.000</ambient>
+            <diffuse>0.050 0.050 0.050 1.000</diffuse>
+            <specular>0.100 0.100 0.100 1.000</specular>
+            <emissive>0.000 0.000 0.000 1.000</emissive>
+          </material>
+        </visual>
+        <visual name="v014_E">
+          <pose>-0.050000 -0.030000 0.000000 0.000000 0.000000 0.000000</pose>
+          <geometry>
+            <box>
+              <size>0.720000 0.040000 0.100000</size>
+            </box>
+          </geometry>
+          <material>
+            <ambient>0.050 0.050 0.050 1.000</ambient>
+            <diffuse>0.050 0.050 0.050 1.000</diffuse>
+            <specular>0.100 0.100 0.100 1.000</specular>
+            <emissive>0.000 0.000 0.000 1.000</emissive>
+          </material>
+        </visual>
+        <visual name="v015_E">
+          <pose>0.000000 -0.030000 -0.650000 0.000000 0.000000 0.000000</pose>
+          <geometry>
+            <box>
+              <size>0.900000 0.040000 0.100000</size>
+            </box>
+          </geometry>
+          <material>
+            <ambient>0.050 0.050 0.050 1.000</ambient>
+            <diffuse>0.050 0.050 0.050 1.000</diffuse>
+            <specular>0.100 0.100 0.100 1.000</specular>
+            <emissive>0.000 0.000 0.000 1.000</emissive>
+          </material>
+        </visual>
+        <visual name="v016_B">
+          <pose>0.850000 -0.030000 0.000000 0.000000 0.000000 0.000000</pose>
+          <geometry>
+            <box>
+              <size>0.100000 0.040000 1.400000</size>
+            </box>
+          </geometry>
+          <material>
+            <ambient>0.050 0.050 0.050 1.000</ambient>
+            <diffuse>0.050 0.050 0.050 1.000</diffuse>
+            <specular>0.100 0.100 0.100 1.000</specular>
+            <emissive>0.000 0.000 0.000 1.000</emissive>
+          </material>
+        </visual>
+        <visual name="v017_B">
+          <pose>1.750000 -0.030000 0.000000 0.000000 0.000000 0.000000</pose>
+          <geometry>
+            <box>
+              <size>0.100000 0.040000 1.400000</size>
+            </box>
+          </geometry>
+          <material>
+            <ambient>0.050 0.050 0.050 1.000</ambient>
+            <diffuse>0.050 0.050 0.050 1.000</diffuse>
+            <specular>0.100 0.100 0.100 1.000</specular>
+            <emissive>0.000 0.000 0.000 1.000</emissive>
+          </material>
+        </visual>
+        <visual name="v018_B">
+          <pose>1.300000 -0.030000 0.650000 0.000000 0.000000 0.000000</pose>
+          <geometry>
+            <box>
+              <size>0.810000 0.040000 0.100000</size>
+            </box>
+          </geometry>
+          <material>
+            <ambient>0.050 0.050 0.050 1.000</ambient>
+            <diffuse>0.050 0.050 0.050 1.000</diffuse>
+            <specular>0.100 0.100 0.100 1.000</specular>
+            <emissive>0.000 0.000 0.000 1.000</emissive>
+          </material>
+        </visual>
+        <visual name="v019_B">
+          <pose>1.300000 -0.030000 0.000000 0.000000 0.000000 0.000000</pose>
+          <geometry>
+            <box>
+              <size>0.810000 0.040000 0.100000</size>
+            </box>
+          </geometry>
+          <material>
+            <ambient>0.050 0.050 0.050 1.000</ambient>
+            <diffuse>0.050 0.050 0.050 1.000</diffuse>
+            <specular>0.100 0.100 0.100 1.000</specular>
+            <emissive>0.000 0.000 0.000 1.000</emissive>
+          </material>
+        </visual>
+        <visual name="v020_B">
+          <pose>1.300000 -0.030000 -0.650000 0.000000 0.000000 0.000000</pose>
+          <geometry>
+            <box>
+              <size>0.810000 0.040000 0.100000</size>
+            </box>
+          </geometry>
+          <material>
+            <ambient>0.050 0.050 0.050 1.000</ambient>
+            <diffuse>0.050 0.050 0.050 1.000</diffuse>
+            <specular>0.100 0.100 0.100 1.000</specular>
+            <emissive>0.000 0.000 0.000 1.000</emissive>
+          </material>
+        </visual>
+        <visual name="v021_O">
+          <pose>2.150000 -0.030000 0.000000 0.000000 0.000000 0.000000</pose>
+          <geometry>
+            <box>
+              <size>0.100000 0.040000 1.400000</size>
+            </box>
+          </geometry>
+          <material>
+            <ambient>0.050 0.050 0.050 1.000</ambient>
+            <diffuse>0.050 0.050 0.050 1.000</diffuse>
+            <specular>0.100 0.100 0.100 1.000</specular>
+            <emissive>0.000 0.000 0.000 1.000</emissive>
+          </material>
+        </visual>
+        <visual name="v022_O">
+          <pose>3.050000 -0.030000 0.000000 0.000000 0.000000 0.000000</pose>
+          <geometry>
+            <box>
+              <size>0.100000 0.040000 1.400000</size>
+            </box>
+          </geometry>
+          <material>
+            <ambient>0.050 0.050 0.050 1.000</ambient>
+            <diffuse>0.050 0.050 0.050 1.000</diffuse>
+            <specular>0.100 0.100 0.100 1.000</specular>
+            <emissive>0.000 0.000 0.000 1.000</emissive>
+          </material>
+        </visual>
+        <visual name="v023_O">
+          <pose>2.600000 -0.030000 0.650000 0.000000 0.000000 0.000000</pose>
+          <geometry>
+            <box>
+              <size>0.900000 0.040000 0.100000</size>
+            </box>
+          </geometry>
+          <material>
+            <ambient>0.050 0.050 0.050 1.000</ambient>
+            <diffuse>0.050 0.050 0.050 1.000</diffuse>
+            <specular>0.100 0.100 0.100 1.000</specular>
+            <emissive>0.000 0.000 0.000 1.000</emissive>
+          </material>
+        </visual>
+        <visual name="v024_O">
+          <pose>2.600000 -0.030000 -0.650000 0.000000 0.000000 0.000000</pose>
+          <geometry>
+            <box>
+              <size>0.900000 0.040000 0.100000</size>
+            </box>
+          </geometry>
+          <material>
+            <ambient>0.050 0.050 0.050 1.000</ambient>
+            <diffuse>0.050 0.050 0.050 1.000</diffuse>
+            <specular>0.100 0.100 0.100 1.000</specular>
+            <emissive>0.000 0.000 0.000 1.000</emissive>
+          </material>
+        </visual>
+        <visual name="v025_T">
+          <pose>3.900000 -0.030000 0.650000 0.000000 0.000000 0.000000</pose>
+          <geometry>
+            <box>
+              <size>0.900000 0.040000 0.100000</size>
+            </box>
+          </geometry>
+          <material>
+            <ambient>0.050 0.050 0.050 1.000</ambient>
+            <diffuse>0.050 0.050 0.050 1.000</diffuse>
+            <specular>0.100 0.100 0.100 1.000</specular>
+            <emissive>0.000 0.000 0.000 1.000</emissive>
+          </material>
+        </visual>
+        <visual name="v026_T">
+          <pose>3.900000 -0.030000 0.000000 0.000000 0.000000 0.000000</pose>
+          <geometry>
+            <box>
+              <size>0.100000 0.040000 1.400000</size>
+            </box>
+          </geometry>
+          <material>
+            <ambient>0.050 0.050 0.050 1.000</ambient>
+            <diffuse>0.050 0.050 0.050 1.000</diffuse>
+            <specular>0.100 0.100 0.100 1.000</specular>
+            <emissive>0.000 0.000 0.000 1.000</emissive>
+          </material>
+        </visual>
+      </link>
+    </model>
+    <model name="warebot_on_wall_s">
+      <static>true</static>
+      <pose>0.000000 -9.900000 2.000000 0.000000 0.000000 0.000000</pose>
+      <link name="sign_link">
+        <visual name="panel">
+          <pose>0 0 0 0 0 0</pose>
+          <geometry>
+            <box>
+              <size>10.000000 0.040000 1.800000</size>
+            </box>
+          </geometry>
+          <material>
+            <ambient>0.850 0.850 0.850 1.000</ambient>
+            <diffuse>0.850 0.850 0.850 1.000</diffuse>
+            <specular>0.100 0.100 0.100 1.000</specular>
+            <emissive>0.000 0.000 0.000 1.000</emissive>
+          </material>
+        </visual>
+        <visual name="v000_W">
+          <pose>-4.350000 -0.030000 0.000000 0.000000 0.000000 0.000000</pose>
+          <geometry>
+            <box>
+              <size>0.100000 0.040000 1.400000</size>
+            </box>
+          </geometry>
+          <material>
+            <ambient>0.050 0.050 0.050 1.000</ambient>
+            <diffuse>0.050 0.050 0.050 1.000</diffuse>
+            <specular>0.100 0.100 0.100 1.000</specular>
+            <emissive>0.000 0.000 0.000 1.000</emissive>
+          </material>
+        </visual>
+        <visual name="v001_W">
+          <pose>-3.450000 -0.030000 0.000000 0.000000 0.000000 0.000000</pose>
+          <geometry>
+            <box>
+              <size>0.100000 0.040000 1.400000</size>
+            </box>
+          </geometry>
+          <material>
+            <ambient>0.050 0.050 0.050 1.000</ambient>
+            <diffuse>0.050 0.050 0.050 1.000</diffuse>
+            <specular>0.100 0.100 0.100 1.000</specular>
+            <emissive>0.000 0.000 0.000 1.000</emissive>
+          </material>
+        </visual>
+        <visual name="v002_W">
+          <pose>-4.125000 -0.030000 0.000000 0.000000 -1.259798 0.000000</pose>
+          <geometry>
+            <box>
+              <size>1.470544 0.040000 0.100000</size>
+            </box>
+          </geometry>
+          <material>
+            <ambient>0.050 0.050 0.050 1.000</ambient>
+            <diffuse>0.050 0.050 0.050 1.000</diffuse>
+            <specular>0.100 0.100 0.100 1.000</specular>
+            <emissive>0.000 0.000 0.000 1.000</emissive>
+          </material>
+        </visual>
+        <visual name="v003_W">
+          <pose>-3.675000 -0.030000 0.000000 0.000000 1.259798 0.000000</pose>
+          <geometry>
+            <box>
+              <size>1.470544 0.040000 0.100000</size>
+            </box>
+          </geometry>
+          <material>
+            <ambient>0.050 0.050 0.050 1.000</ambient>
+            <diffuse>0.050 0.050 0.050 1.000</diffuse>
+            <specular>0.100 0.100 0.100 1.000</specular>
+            <emissive>0.000 0.000 0.000 1.000</emissive>
+          </material>
+        </visual>
+        <visual name="v004_A">
+          <pose>-2.825000 -0.030000 0.000000 0.000000 -1.259798 0.000000</pose>
+          <geometry>
+            <box>
+              <size>1.470544 0.040000 0.100000</size>
+            </box>
+          </geometry>
+          <material>
+            <ambient>0.050 0.050 0.050 1.000</ambient>
+            <diffuse>0.050 0.050 0.050 1.000</diffuse>
+            <specular>0.100 0.100 0.100 1.000</specular>
+            <emissive>0.000 0.000 0.000 1.000</emissive>
+          </material>
+        </visual>
+        <visual name="v005_A">
+          <pose>-2.375000 -0.030000 0.000000 0.000000 1.259798 0.000000</pose>
+          <geometry>
+            <box>
+              <size>1.470544 0.040000 0.100000</size>
+            </box>
+          </geometry>
+          <material>
+            <ambient>0.050 0.050 0.050 1.000</ambient>
+            <diffuse>0.050 0.050 0.050 1.000</diffuse>
+            <specular>0.100 0.100 0.100 1.000</specular>
+            <emissive>0.000 0.000 0.000 1.000</emissive>
+          </material>
+        </visual>
+        <visual name="v006_A">
+          <pose>-2.600000 -0.030000 0.000000 0.000000 0.000000 0.000000</pose>
+          <geometry>
+            <box>
+              <size>0.540000 0.040000 0.100000</size>
+            </box>
+          </geometry>
+          <material>
+            <ambient>0.050 0.050 0.050 1.000</ambient>
+            <diffuse>0.050 0.050 0.050 1.000</diffuse>
+            <specular>0.100 0.100 0.100 1.000</specular>
+            <emissive>0.000 0.000 0.000 1.000</emissive>
+          </material>
+        </visual>
+        <visual name="v007_R">
+          <pose>-1.750000 -0.030000 0.000000 0.000000 0.000000 0.000000</pose>
+          <geometry>
+            <box>
+              <size>0.100000 0.040000 1.400000</size>
+            </box>
+          </geometry>
+          <material>
+            <ambient>0.050 0.050 0.050 1.000</ambient>
+            <diffuse>0.050 0.050 0.050 1.000</diffuse>
+            <specular>0.100 0.100 0.100 1.000</specular>
+            <emissive>0.000 0.000 0.000 1.000</emissive>
+          </material>
+        </visual>
+        <visual name="v008_R">
+          <pose>-1.300000 -0.030000 0.650000 0.000000 0.000000 0.000000</pose>
+          <geometry>
+            <box>
+              <size>0.900000 0.040000 0.100000</size>
+            </box>
+          </geometry>
+          <material>
+            <ambient>0.050 0.050 0.050 1.000</ambient>
+            <diffuse>0.050 0.050 0.050 1.000</diffuse>
+            <specular>0.100 0.100 0.100 1.000</specular>
+            <emissive>0.000 0.000 0.000 1.000</emissive>
+          </material>
+        </visual>
+        <visual name="v009_R">
+          <pose>-1.300000 -0.030000 0.000000 0.000000 0.000000 0.000000</pose>
+          <geometry>
+            <box>
+              <size>0.720000 0.040000 0.100000</size>
+            </box>
+          </geometry>
+          <material>
+            <ambient>0.050 0.050 0.050 1.000</ambient>
+            <diffuse>0.050 0.050 0.050 1.000</diffuse>
+            <specular>0.100 0.100 0.100 1.000</specular>
+            <emissive>0.000 0.000 0.000 1.000</emissive>
+          </material>
+        </visual>
+        <visual name="v010_R">
+          <pose>-0.850000 -0.030000 0.350000 0.000000 0.000000 0.000000</pose>
+          <geometry>
+            <box>
+              <size>0.100000 0.040000 0.700000</size>
+            </box>
+          </geometry>
+          <material>
+            <ambient>0.050 0.050 0.050 1.000</ambient>
+            <diffuse>0.050 0.050 0.050 1.000</diffuse>
+            <specular>0.100 0.100 0.100 1.000</specular>
+            <emissive>0.000 0.000 0.000 1.000</emissive>
+          </material>
+        </visual>
+        <visual name="v011_R">
+          <pose>-1.075000 -0.030000 -0.350000 0.000000 0.999459 0.000000</pose>
+          <geometry>
+            <box>
+              <size>0.832166 0.040000 0.100000</size>
+            </box>
+          </geometry>
+          <material>
+            <ambient>0.050 0.050 0.050 1.000</ambient>
+            <diffuse>0.050 0.050 0.050 1.000</diffuse>
+            <specular>0.100 0.100 0.100 1.000</specular>
+            <emissive>0.000 0.000 0.000 1.000</emissive>
+          </material>
+        </visual>
+        <visual name="v012_E">
+          <pose>-0.450000 -0.030000 0.000000 0.000000 0.000000 0.000000</pose>
+          <geometry>
+            <box>
+              <size>0.100000 0.040000 1.400000</size>
+            </box>
+          </geometry>
+          <material>
+            <ambient>0.050 0.050 0.050 1.000</ambient>
+            <diffuse>0.050 0.050 0.050 1.000</diffuse>
+            <specular>0.100 0.100 0.100 1.000</specular>
+            <emissive>0.000 0.000 0.000 1.000</emissive>
+          </material>
+        </visual>
+        <visual name="v013_E">
+          <pose>0.000000 -0.030000 0.650000 0.000000 0.000000 0.000000</pose>
+          <geometry>
+            <box>
+              <size>0.900000 0.040000 0.100000</size>
+            </box>
+          </geometry>
+          <material>
+            <ambient>0.050 0.050 0.050 1.000</ambient>
+            <diffuse>0.050 0.050 0.050 1.000</diffuse>
+            <specular>0.100 0.100 0.100 1.000</specular>
+            <emissive>0.000 0.000 0.000 1.000</emissive>
+          </material>
+        </visual>
+        <visual name="v014_E">
+          <pose>-0.050000 -0.030000 0.000000 0.000000 0.000000 0.000000</pose>
+          <geometry>
+            <box>
+              <size>0.720000 0.040000 0.100000</size>
+            </box>
+          </geometry>
+          <material>
+            <ambient>0.050 0.050 0.050 1.000</ambient>
+            <diffuse>0.050 0.050 0.050 1.000</diffuse>
+            <specular>0.100 0.100 0.100 1.000</specular>
+            <emissive>0.000 0.000 0.000 1.000</emissive>
+          </material>
+        </visual>
+        <visual name="v015_E">
+          <pose>0.000000 -0.030000 -0.650000 0.000000 0.000000 0.000000</pose>
+          <geometry>
+            <box>
+              <size>0.900000 0.040000 0.100000</size>
+            </box>
+          </geometry>
+          <material>
+            <ambient>0.050 0.050 0.050 1.000</ambient>
+            <diffuse>0.050 0.050 0.050 1.000</diffuse>
+            <specular>0.100 0.100 0.100 1.000</specular>
+            <emissive>0.000 0.000 0.000 1.000</emissive>
+          </material>
+        </visual>
+        <visual name="v016_B">
+          <pose>0.850000 -0.030000 0.000000 0.000000 0.000000 0.000000</pose>
+          <geometry>
+            <box>
+              <size>0.100000 0.040000 1.400000</size>
+            </box>
+          </geometry>
+          <material>
+            <ambient>0.050 0.050 0.050 1.000</ambient>
+            <diffuse>0.050 0.050 0.050 1.000</diffuse>
+            <specular>0.100 0.100 0.100 1.000</specular>
+            <emissive>0.000 0.000 0.000 1.000</emissive>
+          </material>
+        </visual>
+        <visual name="v017_B">
+          <pose>1.750000 -0.030000 0.000000 0.000000 0.000000 0.000000</pose>
+          <geometry>
+            <box>
+              <size>0.100000 0.040000 1.400000</size>
+            </box>
+          </geometry>
+          <material>
+            <ambient>0.050 0.050 0.050 1.000</ambient>
+            <diffuse>0.050 0.050 0.050 1.000</diffuse>
+            <specular>0.100 0.100 0.100 1.000</specular>
+            <emissive>0.000 0.000 0.000 1.000</emissive>
+          </material>
+        </visual>
+        <visual name="v018_B">
+          <pose>1.300000 -0.030000 0.650000 0.000000 0.000000 0.000000</pose>
+          <geometry>
+            <box>
+              <size>0.810000 0.040000 0.100000</size>
+            </box>
+          </geometry>
+          <material>
+            <ambient>0.050 0.050 0.050 1.000</ambient>
+            <diffuse>0.050 0.050 0.050 1.000</diffuse>
+            <specular>0.100 0.100 0.100 1.000</specular>
+            <emissive>0.000 0.000 0.000 1.000</emissive>
+          </material>
+        </visual>
+        <visual name="v019_B">
+          <pose>1.300000 -0.030000 0.000000 0.000000 0.000000 0.000000</pose>
+          <geometry>
+            <box>
+              <size>0.810000 0.040000 0.100000</size>
+            </box>
+          </geometry>
+          <material>
+            <ambient>0.050 0.050 0.050 1.000</ambient>
+            <diffuse>0.050 0.050 0.050 1.000</diffuse>
+            <specular>0.100 0.100 0.100 1.000</specular>
+            <emissive>0.000 0.000 0.000 1.000</emissive>
+          </material>
+        </visual>
+        <visual name="v020_B">
+          <pose>1.300000 -0.030000 -0.650000 0.000000 0.000000 0.000000</pose>
+          <geometry>
+            <box>
+              <size>0.810000 0.040000 0.100000</size>
+            </box>
+          </geometry>
+          <material>
+            <ambient>0.050 0.050 0.050 1.000</ambient>
+            <diffuse>0.050 0.050 0.050 1.000</diffuse>
+            <specular>0.100 0.100 0.100 1.000</specular>
+            <emissive>0.000 0.000 0.000 1.000</emissive>
+          </material>
+        </visual>
+        <visual name="v021_O">
+          <pose>2.150000 -0.030000 0.000000 0.000000 0.000000 0.000000</pose>
+          <geometry>
+            <box>
+              <size>0.100000 0.040000 1.400000</size>
+            </box>
+          </geometry>
+          <material>
+            <ambient>0.050 0.050 0.050 1.000</ambient>
+            <diffuse>0.050 0.050 0.050 1.000</diffuse>
+            <specular>0.100 0.100 0.100 1.000</specular>
+            <emissive>0.000 0.000 0.000 1.000</emissive>
+          </material>
+        </visual>
+        <visual name="v022_O">
+          <pose>3.050000 -0.030000 0.000000 0.000000 0.000000 0.000000</pose>
+          <geometry>
+            <box>
+              <size>0.100000 0.040000 1.400000</size>
+            </box>
+          </geometry>
+          <material>
+            <ambient>0.050 0.050 0.050 1.000</ambient>
+            <diffuse>0.050 0.050 0.050 1.000</diffuse>
+            <specular>0.100 0.100 0.100 1.000</specular>
+            <emissive>0.000 0.000 0.000 1.000</emissive>
+          </material>
+        </visual>
+        <visual name="v023_O">
+          <pose>2.600000 -0.030000 0.650000 0.000000 0.000000 0.000000</pose>
+          <geometry>
+            <box>
+              <size>0.900000 0.040000 0.100000</size>
+            </box>
+          </geometry>
+          <material>
+            <ambient>0.050 0.050 0.050 1.000</ambient>
+            <diffuse>0.050 0.050 0.050 1.000</diffuse>
+            <specular>0.100 0.100 0.100 1.000</specular>
+            <emissive>0.000 0.000 0.000 1.000</emissive>
+          </material>
+        </visual>
+        <visual name="v024_O">
+          <pose>2.600000 -0.030000 -0.650000 0.000000 0.000000 0.000000</pose>
+          <geometry>
+            <box>
+              <size>0.900000 0.040000 0.100000</size>
+            </box>
+          </geometry>
+          <material>
+            <ambient>0.050 0.050 0.050 1.000</ambient>
+            <diffuse>0.050 0.050 0.050 1.000</diffuse>
+            <specular>0.100 0.100 0.100 1.000</specular>
+            <emissive>0.000 0.000 0.000 1.000</emissive>
+          </material>
+        </visual>
+        <visual name="v025_T">
+          <pose>3.900000 -0.030000 0.650000 0.000000 0.000000 0.000000</pose>
+          <geometry>
+            <box>
+              <size>0.900000 0.040000 0.100000</size>
+            </box>
+          </geometry>
+          <material>
+            <ambient>0.050 0.050 0.050 1.000</ambient>
+            <diffuse>0.050 0.050 0.050 1.000</diffuse>
+            <specular>0.100 0.100 0.100 1.000</specular>
+            <emissive>0.000 0.000 0.000 1.000</emissive>
+          </material>
+        </visual>
+        <visual name="v026_T">
+          <pose>3.900000 -0.030000 0.000000 0.000000 0.000000 0.000000</pose>
+          <geometry>
+            <box>
+              <size>0.100000 0.040000 1.400000</size>
+            </box>
+          </geometry>
+          <material>
+            <ambient>0.050 0.050 0.050 1.000</ambient>
+            <diffuse>0.050 0.050 0.050 1.000</diffuse>
+            <specular>0.100 0.100 0.100 1.000</specular>
+            <emissive>0.000 0.000 0.000 1.000</emissive>
+          </material>
+        </visual>
+      </link>
+    </model>
+    <model name="warebot_on_wall_e">
+      <static>true</static>
+      <pose>9.900000 0.000000 2.000000 0.000000 0.000000 -1.570796</pose>
+      <link name="sign_link">
+        <visual name="panel">
+          <pose>0 0 0 0 0 0</pose>
+          <geometry>
+            <box>
+              <size>10.000000 0.040000 1.800000</size>
+            </box>
+          </geometry>
+          <material>
+            <ambient>0.850 0.850 0.850 1.000</ambient>
+            <diffuse>0.850 0.850 0.850 1.000</diffuse>
+            <specular>0.100 0.100 0.100 1.000</specular>
+            <emissive>0.000 0.000 0.000 1.000</emissive>
+          </material>
+        </visual>
+        <visual name="v000_W">
+          <pose>-4.350000 -0.030000 0.000000 0.000000 0.000000 0.000000</pose>
+          <geometry>
+            <box>
+              <size>0.100000 0.040000 1.400000</size>
+            </box>
+          </geometry>
+          <material>
+            <ambient>0.050 0.050 0.050 1.000</ambient>
+            <diffuse>0.050 0.050 0.050 1.000</diffuse>
+            <specular>0.100 0.100 0.100 1.000</specular>
+            <emissive>0.000 0.000 0.000 1.000</emissive>
+          </material>
+        </visual>
+        <visual name="v001_W">
+          <pose>-3.450000 -0.030000 0.000000 0.000000 0.000000 0.000000</pose>
+          <geometry>
+            <box>
+              <size>0.100000 0.040000 1.400000</size>
+            </box>
+          </geometry>
+          <material>
+            <ambient>0.050 0.050 0.050 1.000</ambient>
+            <diffuse>0.050 0.050 0.050 1.000</diffuse>
+            <specular>0.100 0.100 0.100 1.000</specular>
+            <emissive>0.000 0.000 0.000 1.000</emissive>
+          </material>
+        </visual>
+        <visual name="v002_W">
+          <pose>-4.125000 -0.030000 0.000000 0.000000 -1.259798 0.000000</pose>
+          <geometry>
+            <box>
+              <size>1.470544 0.040000 0.100000</size>
+            </box>
+          </geometry>
+          <material>
+            <ambient>0.050 0.050 0.050 1.000</ambient>
+            <diffuse>0.050 0.050 0.050 1.000</diffuse>
+            <specular>0.100 0.100 0.100 1.000</specular>
+            <emissive>0.000 0.000 0.000 1.000</emissive>
+          </material>
+        </visual>
+        <visual name="v003_W">
+          <pose>-3.675000 -0.030000 0.000000 0.000000 1.259798 0.000000</pose>
+          <geometry>
+            <box>
+              <size>1.470544 0.040000 0.100000</size>
+            </box>
+          </geometry>
+          <material>
+            <ambient>0.050 0.050 0.050 1.000</ambient>
+            <diffuse>0.050 0.050 0.050 1.000</diffuse>
+            <specular>0.100 0.100 0.100 1.000</specular>
+            <emissive>0.000 0.000 0.000 1.000</emissive>
+          </material>
+        </visual>
+        <visual name="v004_A">
+          <pose>-2.825000 -0.030000 0.000000 0.000000 -1.259798 0.000000</pose>
+          <geometry>
+            <box>
+              <size>1.470544 0.040000 0.100000</size>
+            </box>
+          </geometry>
+          <material>
+            <ambient>0.050 0.050 0.050 1.000</ambient>
+            <diffuse>0.050 0.050 0.050 1.000</diffuse>
+            <specular>0.100 0.100 0.100 1.000</specular>
+            <emissive>0.000 0.000 0.000 1.000</emissive>
+          </material>
+        </visual>
+        <visual name="v005_A">
+          <pose>-2.375000 -0.030000 0.000000 0.000000 1.259798 0.000000</pose>
+          <geometry>
+            <box>
+              <size>1.470544 0.040000 0.100000</size>
+            </box>
+          </geometry>
+          <material>
+            <ambient>0.050 0.050 0.050 1.000</ambient>
+            <diffuse>0.050 0.050 0.050 1.000</diffuse>
+            <specular>0.100 0.100 0.100 1.000</specular>
+            <emissive>0.000 0.000 0.000 1.000</emissive>
+          </material>
+        </visual>
+        <visual name="v006_A">
+          <pose>-2.600000 -0.030000 0.000000 0.000000 0.000000 0.000000</pose>
+          <geometry>
+            <box>
+              <size>0.540000 0.040000 0.100000</size>
+            </box>
+          </geometry>
+          <material>
+            <ambient>0.050 0.050 0.050 1.000</ambient>
+            <diffuse>0.050 0.050 0.050 1.000</diffuse>
+            <specular>0.100 0.100 0.100 1.000</specular>
+            <emissive>0.000 0.000 0.000 1.000</emissive>
+          </material>
+        </visual>
+        <visual name="v007_R">
+          <pose>-1.750000 -0.030000 0.000000 0.000000 0.000000 0.000000</pose>
+          <geometry>
+            <box>
+              <size>0.100000 0.040000 1.400000</size>
+            </box>
+          </geometry>
+          <material>
+            <ambient>0.050 0.050 0.050 1.000</ambient>
+            <diffuse>0.050 0.050 0.050 1.000</diffuse>
+            <specular>0.100 0.100 0.100 1.000</specular>
+            <emissive>0.000 0.000 0.000 1.000</emissive>
+          </material>
+        </visual>
+        <visual name="v008_R">
+          <pose>-1.300000 -0.030000 0.650000 0.000000 0.000000 0.000000</pose>
+          <geometry>
+            <box>
+              <size>0.900000 0.040000 0.100000</size>
+            </box>
+          </geometry>
+          <material>
+            <ambient>0.050 0.050 0.050 1.000</ambient>
+            <diffuse>0.050 0.050 0.050 1.000</diffuse>
+            <specular>0.100 0.100 0.100 1.000</specular>
+            <emissive>0.000 0.000 0.000 1.000</emissive>
+          </material>
+        </visual>
+        <visual name="v009_R">
+          <pose>-1.300000 -0.030000 0.000000 0.000000 0.000000 0.000000</pose>
+          <geometry>
+            <box>
+              <size>0.720000 0.040000 0.100000</size>
+            </box>
+          </geometry>
+          <material>
+            <ambient>0.050 0.050 0.050 1.000</ambient>
+            <diffuse>0.050 0.050 0.050 1.000</diffuse>
+            <specular>0.100 0.100 0.100 1.000</specular>
+            <emissive>0.000 0.000 0.000 1.000</emissive>
+          </material>
+        </visual>
+        <visual name="v010_R">
+          <pose>-0.850000 -0.030000 0.350000 0.000000 0.000000 0.000000</pose>
+          <geometry>
+            <box>
+              <size>0.100000 0.040000 0.700000</size>
+            </box>
+          </geometry>
+          <material>
+            <ambient>0.050 0.050 0.050 1.000</ambient>
+            <diffuse>0.050 0.050 0.050 1.000</diffuse>
+            <specular>0.100 0.100 0.100 1.000</specular>
+            <emissive>0.000 0.000 0.000 1.000</emissive>
+          </material>
+        </visual>
+        <visual name="v011_R">
+          <pose>-1.075000 -0.030000 -0.350000 0.000000 0.999459 0.000000</pose>
+          <geometry>
+            <box>
+              <size>0.832166 0.040000 0.100000</size>
+            </box>
+          </geometry>
+          <material>
+            <ambient>0.050 0.050 0.050 1.000</ambient>
+            <diffuse>0.050 0.050 0.050 1.000</diffuse>
+            <specular>0.100 0.100 0.100 1.000</specular>
+            <emissive>0.000 0.000 0.000 1.000</emissive>
+          </material>
+        </visual>
+        <visual name="v012_E">
+          <pose>-0.450000 -0.030000 0.000000 0.000000 0.000000 0.000000</pose>
+          <geometry>
+            <box>
+              <size>0.100000 0.040000 1.400000</size>
+            </box>
+          </geometry>
+          <material>
+            <ambient>0.050 0.050 0.050 1.000</ambient>
+            <diffuse>0.050 0.050 0.050 1.000</diffuse>
+            <specular>0.100 0.100 0.100 1.000</specular>
+            <emissive>0.000 0.000 0.000 1.000</emissive>
+          </material>
+        </visual>
+        <visual name="v013_E">
+          <pose>0.000000 -0.030000 0.650000 0.000000 0.000000 0.000000</pose>
+          <geometry>
+            <box>
+              <size>0.900000 0.040000 0.100000</size>
+            </box>
+          </geometry>
+          <material>
+            <ambient>0.050 0.050 0.050 1.000</ambient>
+            <diffuse>0.050 0.050 0.050 1.000</diffuse>
+            <specular>0.100 0.100 0.100 1.000</specular>
+            <emissive>0.000 0.000 0.000 1.000</emissive>
+          </material>
+        </visual>
+        <visual name="v014_E">
+          <pose>-0.050000 -0.030000 0.000000 0.000000 0.000000 0.000000</pose>
+          <geometry>
+            <box>
+              <size>0.720000 0.040000 0.100000</size>
+            </box>
+          </geometry>
+          <material>
+            <ambient>0.050 0.050 0.050 1.000</ambient>
+            <diffuse>0.050 0.050 0.050 1.000</diffuse>
+            <specular>0.100 0.100 0.100 1.000</specular>
+            <emissive>0.000 0.000 0.000 1.000</emissive>
+          </material>
+        </visual>
+        <visual name="v015_E">
+          <pose>0.000000 -0.030000 -0.650000 0.000000 0.000000 0.000000</pose>
+          <geometry>
+            <box>
+              <size>0.900000 0.040000 0.100000</size>
+            </box>
+          </geometry>
+          <material>
+            <ambient>0.050 0.050 0.050 1.000</ambient>
+            <diffuse>0.050 0.050 0.050 1.000</diffuse>
+            <specular>0.100 0.100 0.100 1.000</specular>
+            <emissive>0.000 0.000 0.000 1.000</emissive>
+          </material>
+        </visual>
+        <visual name="v016_B">
+          <pose>0.850000 -0.030000 0.000000 0.000000 0.000000 0.000000</pose>
+          <geometry>
+            <box>
+              <size>0.100000 0.040000 1.400000</size>
+            </box>
+          </geometry>
+          <material>
+            <ambient>0.050 0.050 0.050 1.000</ambient>
+            <diffuse>0.050 0.050 0.050 1.000</diffuse>
+            <specular>0.100 0.100 0.100 1.000</specular>
+            <emissive>0.000 0.000 0.000 1.000</emissive>
+          </material>
+        </visual>
+        <visual name="v017_B">
+          <pose>1.750000 -0.030000 0.000000 0.000000 0.000000 0.000000</pose>
+          <geometry>
+            <box>
+              <size>0.100000 0.040000 1.400000</size>
+            </box>
+          </geometry>
+          <material>
+            <ambient>0.050 0.050 0.050 1.000</ambient>
+            <diffuse>0.050 0.050 0.050 1.000</diffuse>
+            <specular>0.100 0.100 0.100 1.000</specular>
+            <emissive>0.000 0.000 0.000 1.000</emissive>
+          </material>
+        </visual>
+        <visual name="v018_B">
+          <pose>1.300000 -0.030000 0.650000 0.000000 0.000000 0.000000</pose>
+          <geometry>
+            <box>
+              <size>0.810000 0.040000 0.100000</size>
+            </box>
+          </geometry>
+          <material>
+            <ambient>0.050 0.050 0.050 1.000</ambient>
+            <diffuse>0.050 0.050 0.050 1.000</diffuse>
+            <specular>0.100 0.100 0.100 1.000</specular>
+            <emissive>0.000 0.000 0.000 1.000</emissive>
+          </material>
+        </visual>
+        <visual name="v019_B">
+          <pose>1.300000 -0.030000 0.000000 0.000000 0.000000 0.000000</pose>
+          <geometry>
+            <box>
+              <size>0.810000 0.040000 0.100000</size>
+            </box>
+          </geometry>
+          <material>
+            <ambient>0.050 0.050 0.050 1.000</ambient>
+            <diffuse>0.050 0.050 0.050 1.000</diffuse>
+            <specular>0.100 0.100 0.100 1.000</specular>
+            <emissive>0.000 0.000 0.000 1.000</emissive>
+          </material>
+        </visual>
+        <visual name="v020_B">
+          <pose>1.300000 -0.030000 -0.650000 0.000000 0.000000 0.000000</pose>
+          <geometry>
+            <box>
+              <size>0.810000 0.040000 0.100000</size>
+            </box>
+          </geometry>
+          <material>
+            <ambient>0.050 0.050 0.050 1.000</ambient>
+            <diffuse>0.050 0.050 0.050 1.000</diffuse>
+            <specular>0.100 0.100 0.100 1.000</specular>
+            <emissive>0.000 0.000 0.000 1.000</emissive>
+          </material>
+        </visual>
+        <visual name="v021_O">
+          <pose>2.150000 -0.030000 0.000000 0.000000 0.000000 0.000000</pose>
+          <geometry>
+            <box>
+              <size>0.100000 0.040000 1.400000</size>
+            </box>
+          </geometry>
+          <material>
+            <ambient>0.050 0.050 0.050 1.000</ambient>
+            <diffuse>0.050 0.050 0.050 1.000</diffuse>
+            <specular>0.100 0.100 0.100 1.000</specular>
+            <emissive>0.000 0.000 0.000 1.000</emissive>
+          </material>
+        </visual>
+        <visual name="v022_O">
+          <pose>3.050000 -0.030000 0.000000 0.000000 0.000000 0.000000</pose>
+          <geometry>
+            <box>
+              <size>0.100000 0.040000 1.400000</size>
+            </box>
+          </geometry>
+          <material>
+            <ambient>0.050 0.050 0.050 1.000</ambient>
+            <diffuse>0.050 0.050 0.050 1.000</diffuse>
+            <specular>0.100 0.100 0.100 1.000</specular>
+            <emissive>0.000 0.000 0.000 1.000</emissive>
+          </material>
+        </visual>
+        <visual name="v023_O">
+          <pose>2.600000 -0.030000 0.650000 0.000000 0.000000 0.000000</pose>
+          <geometry>
+            <box>
+              <size>0.900000 0.040000 0.100000</size>
+            </box>
+          </geometry>
+          <material>
+            <ambient>0.050 0.050 0.050 1.000</ambient>
+            <diffuse>0.050 0.050 0.050 1.000</diffuse>
+            <specular>0.100 0.100 0.100 1.000</specular>
+            <emissive>0.000 0.000 0.000 1.000</emissive>
+          </material>
+        </visual>
+        <visual name="v024_O">
+          <pose>2.600000 -0.030000 -0.650000 0.000000 0.000000 0.000000</pose>
+          <geometry>
+            <box>
+              <size>0.900000 0.040000 0.100000</size>
+            </box>
+          </geometry>
+          <material>
+            <ambient>0.050 0.050 0.050 1.000</ambient>
+            <diffuse>0.050 0.050 0.050 1.000</diffuse>
+            <specular>0.100 0.100 0.100 1.000</specular>
+            <emissive>0.000 0.000 0.000 1.000</emissive>
+          </material>
+        </visual>
+        <visual name="v025_T">
+          <pose>3.900000 -0.030000 0.650000 0.000000 0.000000 0.000000</pose>
+          <geometry>
+            <box>
+              <size>0.900000 0.040000 0.100000</size>
+            </box>
+          </geometry>
+          <material>
+            <ambient>0.050 0.050 0.050 1.000</ambient>
+            <diffuse>0.050 0.050 0.050 1.000</diffuse>
+            <specular>0.100 0.100 0.100 1.000</specular>
+            <emissive>0.000 0.000 0.000 1.000</emissive>
+          </material>
+        </visual>
+        <visual name="v026_T">
+          <pose>3.900000 -0.030000 0.000000 0.000000 0.000000 0.000000</pose>
+          <geometry>
+            <box>
+              <size>0.100000 0.040000 1.400000</size>
+            </box>
+          </geometry>
+          <material>
+            <ambient>0.050 0.050 0.050 1.000</ambient>
+            <diffuse>0.050 0.050 0.050 1.000</diffuse>
+            <specular>0.100 0.100 0.100 1.000</specular>
+            <emissive>0.000 0.000 0.000 1.000</emissive>
+          </material>
+        </visual>
+      </link>
+    </model>
+    <model name="warebot_on_wall_w">
+      <static>true</static>
+      <pose>-9.900000 0.000000 2.000000 0.000000 0.000000 1.570796</pose>
+      <link name="sign_link">
+        <visual name="panel">
+          <pose>0 0 0 0 0 0</pose>
+          <geometry>
+            <box>
+              <size>10.000000 0.040000 1.800000</size>
+            </box>
+          </geometry>
+          <material>
+            <ambient>0.850 0.850 0.850 1.000</ambient>
+            <diffuse>0.850 0.850 0.850 1.000</diffuse>
+            <specular>0.100 0.100 0.100 1.000</specular>
+            <emissive>0.000 0.000 0.000 1.000</emissive>
+          </material>
+        </visual>
+        <visual name="v000_W">
+          <pose>-4.350000 -0.030000 0.000000 0.000000 0.000000 0.000000</pose>
+          <geometry>
+            <box>
+              <size>0.100000 0.040000 1.400000</size>
+            </box>
+          </geometry>
+          <material>
+            <ambient>0.050 0.050 0.050 1.000</ambient>
+            <diffuse>0.050 0.050 0.050 1.000</diffuse>
+            <specular>0.100 0.100 0.100 1.000</specular>
+            <emissive>0.000 0.000 0.000 1.000</emissive>
+          </material>
+        </visual>
+        <visual name="v001_W">
+          <pose>-3.450000 -0.030000 0.000000 0.000000 0.000000 0.000000</pose>
+          <geometry>
+            <box>
+              <size>0.100000 0.040000 1.400000</size>
+            </box>
+          </geometry>
+          <material>
+            <ambient>0.050 0.050 0.050 1.000</ambient>
+            <diffuse>0.050 0.050 0.050 1.000</diffuse>
+            <specular>0.100 0.100 0.100 1.000</specular>
+            <emissive>0.000 0.000 0.000 1.000</emissive>
+          </material>
+        </visual>
+        <visual name="v002_W">
+          <pose>-4.125000 -0.030000 0.000000 0.000000 -1.259798 0.000000</pose>
+          <geometry>
+            <box>
+              <size>1.470544 0.040000 0.100000</size>
+            </box>
+          </geometry>
+          <material>
+            <ambient>0.050 0.050 0.050 1.000</ambient>
+            <diffuse>0.050 0.050 0.050 1.000</diffuse>
+            <specular>0.100 0.100 0.100 1.000</specular>
+            <emissive>0.000 0.000 0.000 1.000</emissive>
+          </material>
+        </visual>
+        <visual name="v003_W">
+          <pose>-3.675000 -0.030000 0.000000 0.000000 1.259798 0.000000</pose>
+          <geometry>
+            <box>
+              <size>1.470544 0.040000 0.100000</size>
+            </box>
+          </geometry>
+          <material>
+            <ambient>0.050 0.050 0.050 1.000</ambient>
+            <diffuse>0.050 0.050 0.050 1.000</diffuse>
+            <specular>0.100 0.100 0.100 1.000</specular>
+            <emissive>0.000 0.000 0.000 1.000</emissive>
+          </material>
+        </visual>
+        <visual name="v004_A">
+          <pose>-2.825000 -0.030000 0.000000 0.000000 -1.259798 0.000000</pose>
+          <geometry>
+            <box>
+              <size>1.470544 0.040000 0.100000</size>
+            </box>
+          </geometry>
+          <material>
+            <ambient>0.050 0.050 0.050 1.000</ambient>
+            <diffuse>0.050 0.050 0.050 1.000</diffuse>
+            <specular>0.100 0.100 0.100 1.000</specular>
+            <emissive>0.000 0.000 0.000 1.000</emissive>
+          </material>
+        </visual>
+        <visual name="v005_A">
+          <pose>-2.375000 -0.030000 0.000000 0.000000 1.259798 0.000000</pose>
+          <geometry>
+            <box>
+              <size>1.470544 0.040000 0.100000</size>
+            </box>
+          </geometry>
+          <material>
+            <ambient>0.050 0.050 0.050 1.000</ambient>
+            <diffuse>0.050 0.050 0.050 1.000</diffuse>
+            <specular>0.100 0.100 0.100 1.000</specular>
+            <emissive>0.000 0.000 0.000 1.000</emissive>
+          </material>
+        </visual>
+        <visual name="v006_A">
+          <pose>-2.600000 -0.030000 0.000000 0.000000 0.000000 0.000000</pose>
+          <geometry>
+            <box>
+              <size>0.540000 0.040000 0.100000</size>
+            </box>
+          </geometry>
+          <material>
+            <ambient>0.050 0.050 0.050 1.000</ambient>
+            <diffuse>0.050 0.050 0.050 1.000</diffuse>
+            <specular>0.100 0.100 0.100 1.000</specular>
+            <emissive>0.000 0.000 0.000 1.000</emissive>
+          </material>
+        </visual>
+        <visual name="v007_R">
+          <pose>-1.750000 -0.030000 0.000000 0.000000 0.000000 0.000000</pose>
+          <geometry>
+            <box>
+              <size>0.100000 0.040000 1.400000</size>
+            </box>
+          </geometry>
+          <material>
+            <ambient>0.050 0.050 0.050 1.000</ambient>
+            <diffuse>0.050 0.050 0.050 1.000</diffuse>
+            <specular>0.100 0.100 0.100 1.000</specular>
+            <emissive>0.000 0.000 0.000 1.000</emissive>
+          </material>
+        </visual>
+        <visual name="v008_R">
+          <pose>-1.300000 -0.030000 0.650000 0.000000 0.000000 0.000000</pose>
+          <geometry>
+            <box>
+              <size>0.900000 0.040000 0.100000</size>
+            </box>
+          </geometry>
+          <material>
+            <ambient>0.050 0.050 0.050 1.000</ambient>
+            <diffuse>0.050 0.050 0.050 1.000</diffuse>
+            <specular>0.100 0.100 0.100 1.000</specular>
+            <emissive>0.000 0.000 0.000 1.000</emissive>
+          </material>
+        </visual>
+        <visual name="v009_R">
+          <pose>-1.300000 -0.030000 0.000000 0.000000 0.000000 0.000000</pose>
+          <geometry>
+            <box>
+              <size>0.720000 0.040000 0.100000</size>
+            </box>
+          </geometry>
+          <material>
+            <ambient>0.050 0.050 0.050 1.000</ambient>
+            <diffuse>0.050 0.050 0.050 1.000</diffuse>
+            <specular>0.100 0.100 0.100 1.000</specular>
+            <emissive>0.000 0.000 0.000 1.000</emissive>
+          </material>
+        </visual>
+        <visual name="v010_R">
+          <pose>-0.850000 -0.030000 0.350000 0.000000 0.000000 0.000000</pose>
+          <geometry>
+            <box>
+              <size>0.100000 0.040000 0.700000</size>
+            </box>
+          </geometry>
+          <material>
+            <ambient>0.050 0.050 0.050 1.000</ambient>
+            <diffuse>0.050 0.050 0.050 1.000</diffuse>
+            <specular>0.100 0.100 0.100 1.000</specular>
+            <emissive>0.000 0.000 0.000 1.000</emissive>
+          </material>
+        </visual>
+        <visual name="v011_R">
+          <pose>-1.075000 -0.030000 -0.350000 0.000000 0.999459 0.000000</pose>
+          <geometry>
+            <box>
+              <size>0.832166 0.040000 0.100000</size>
+            </box>
+          </geometry>
+          <material>
+            <ambient>0.050 0.050 0.050 1.000</ambient>
+            <diffuse>0.050 0.050 0.050 1.000</diffuse>
+            <specular>0.100 0.100 0.100 1.000</specular>
+            <emissive>0.000 0.000 0.000 1.000</emissive>
+          </material>
+        </visual>
+        <visual name="v012_E">
+          <pose>-0.450000 -0.030000 0.000000 0.000000 0.000000 0.000000</pose>
+          <geometry>
+            <box>
+              <size>0.100000 0.040000 1.400000</size>
+            </box>
+          </geometry>
+          <material>
+            <ambient>0.050 0.050 0.050 1.000</ambient>
+            <diffuse>0.050 0.050 0.050 1.000</diffuse>
+            <specular>0.100 0.100 0.100 1.000</specular>
+            <emissive>0.000 0.000 0.000 1.000</emissive>
+          </material>
+        </visual>
+        <visual name="v013_E">
+          <pose>0.000000 -0.030000 0.650000 0.000000 0.000000 0.000000</pose>
+          <geometry>
+            <box>
+              <size>0.900000 0.040000 0.100000</size>
+            </box>
+          </geometry>
+          <material>
+            <ambient>0.050 0.050 0.050 1.000</ambient>
+            <diffuse>0.050 0.050 0.050 1.000</diffuse>
+            <specular>0.100 0.100 0.100 1.000</specular>
+            <emissive>0.000 0.000 0.000 1.000</emissive>
+          </material>
+        </visual>
+        <visual name="v014_E">
+          <pose>-0.050000 -0.030000 0.000000 0.000000 0.000000 0.000000</pose>
+          <geometry>
+            <box>
+              <size>0.720000 0.040000 0.100000</size>
+            </box>
+          </geometry>
+          <material>
+            <ambient>0.050 0.050 0.050 1.000</ambient>
+            <diffuse>0.050 0.050 0.050 1.000</diffuse>
+            <specular>0.100 0.100 0.100 1.000</specular>
+            <emissive>0.000 0.000 0.000 1.000</emissive>
+          </material>
+        </visual>
+        <visual name="v015_E">
+          <pose>0.000000 -0.030000 -0.650000 0.000000 0.000000 0.000000</pose>
+          <geometry>
+            <box>
+              <size>0.900000 0.040000 0.100000</size>
+            </box>
+          </geometry>
+          <material>
+            <ambient>0.050 0.050 0.050 1.000</ambient>
+            <diffuse>0.050 0.050 0.050 1.000</diffuse>
+            <specular>0.100 0.100 0.100 1.000</specular>
+            <emissive>0.000 0.000 0.000 1.000</emissive>
+          </material>
+        </visual>
+        <visual name="v016_B">
+          <pose>0.850000 -0.030000 0.000000 0.000000 0.000000 0.000000</pose>
+          <geometry>
+            <box>
+              <size>0.100000 0.040000 1.400000</size>
+            </box>
+          </geometry>
+          <material>
+            <ambient>0.050 0.050 0.050 1.000</ambient>
+            <diffuse>0.050 0.050 0.050 1.000</diffuse>
+            <specular>0.100 0.100 0.100 1.000</specular>
+            <emissive>0.000 0.000 0.000 1.000</emissive>
+          </material>
+        </visual>
+        <visual name="v017_B">
+          <pose>1.750000 -0.030000 0.000000 0.000000 0.000000 0.000000</pose>
+          <geometry>
+            <box>
+              <size>0.100000 0.040000 1.400000</size>
+            </box>
+          </geometry>
+          <material>
+            <ambient>0.050 0.050 0.050 1.000</ambient>
+            <diffuse>0.050 0.050 0.050 1.000</diffuse>
+            <specular>0.100 0.100 0.100 1.000</specular>
+            <emissive>0.000 0.000 0.000 1.000</emissive>
+          </material>
+        </visual>
+        <visual name="v018_B">
+          <pose>1.300000 -0.030000 0.650000 0.000000 0.000000 0.000000</pose>
+          <geometry>
+            <box>
+              <size>0.810000 0.040000 0.100000</size>
+            </box>
+          </geometry>
+          <material>
+            <ambient>0.050 0.050 0.050 1.000</ambient>
+            <diffuse>0.050 0.050 0.050 1.000</diffuse>
+            <specular>0.100 0.100 0.100 1.000</specular>
+            <emissive>0.000 0.000 0.000 1.000</emissive>
+          </material>
+        </visual>
+        <visual name="v019_B">
+          <pose>1.300000 -0.030000 0.000000 0.000000 0.000000 0.000000</pose>
+          <geometry>
+            <box>
+              <size>0.810000 0.040000 0.100000</size>
+            </box>
+          </geometry>
+          <material>
+            <ambient>0.050 0.050 0.050 1.000</ambient>
+            <diffuse>0.050 0.050 0.050 1.000</diffuse>
+            <specular>0.100 0.100 0.100 1.000</specular>
+            <emissive>0.000 0.000 0.000 1.000</emissive>
+          </material>
+        </visual>
+        <visual name="v020_B">
+          <pose>1.300000 -0.030000 -0.650000 0.000000 0.000000 0.000000</pose>
+          <geometry>
+            <box>
+              <size>0.810000 0.040000 0.100000</size>
+            </box>
+          </geometry>
+          <material>
+            <ambient>0.050 0.050 0.050 1.000</ambient>
+            <diffuse>0.050 0.050 0.050 1.000</diffuse>
+            <specular>0.100 0.100 0.100 1.000</specular>
+            <emissive>0.000 0.000 0.000 1.000</emissive>
+          </material>
+        </visual>
+        <visual name="v021_O">
+          <pose>2.150000 -0.030000 0.000000 0.000000 0.000000 0.000000</pose>
+          <geometry>
+            <box>
+              <size>0.100000 0.040000 1.400000</size>
+            </box>
+          </geometry>
+          <material>
+            <ambient>0.050 0.050 0.050 1.000</ambient>
+            <diffuse>0.050 0.050 0.050 1.000</diffuse>
+            <specular>0.100 0.100 0.100 1.000</specular>
+            <emissive>0.000 0.000 0.000 1.000</emissive>
+          </material>
+        </visual>
+        <visual name="v022_O">
+          <pose>3.050000 -0.030000 0.000000 0.000000 0.000000 0.000000</pose>
+          <geometry>
+            <box>
+              <size>0.100000 0.040000 1.400000</size>
+            </box>
+          </geometry>
+          <material>
+            <ambient>0.050 0.050 0.050 1.000</ambient>
+            <diffuse>0.050 0.050 0.050 1.000</diffuse>
+            <specular>0.100 0.100 0.100 1.000</specular>
+            <emissive>0.000 0.000 0.000 1.000</emissive>
+          </material>
+        </visual>
+        <visual name="v023_O">
+          <pose>2.600000 -0.030000 0.650000 0.000000 0.000000 0.000000</pose>
+          <geometry>
+            <box>
+              <size>0.900000 0.040000 0.100000</size>
+            </box>
+          </geometry>
+          <material>
+            <ambient>0.050 0.050 0.050 1.000</ambient>
+            <diffuse>0.050 0.050 0.050 1.000</diffuse>
+            <specular>0.100 0.100 0.100 1.000</specular>
+            <emissive>0.000 0.000 0.000 1.000</emissive>
+          </material>
+        </visual>
+        <visual name="v024_O">
+          <pose>2.600000 -0.030000 -0.650000 0.000000 0.000000 0.000000</pose>
+          <geometry>
+            <box>
+              <size>0.900000 0.040000 0.100000</size>
+            </box>
+          </geometry>
+          <material>
+            <ambient>0.050 0.050 0.050 1.000</ambient>
+            <diffuse>0.050 0.050 0.050 1.000</diffuse>
+            <specular>0.100 0.100 0.100 1.000</specular>
+            <emissive>0.000 0.000 0.000 1.000</emissive>
+          </material>
+        </visual>
+        <visual name="v025_T">
+          <pose>3.900000 -0.030000 0.650000 0.000000 0.000000 0.000000</pose>
+          <geometry>
+            <box>
+              <size>0.900000 0.040000 0.100000</size>
+            </box>
+          </geometry>
+          <material>
+            <ambient>0.050 0.050 0.050 1.000</ambient>
+            <diffuse>0.050 0.050 0.050 1.000</diffuse>
+            <specular>0.100 0.100 0.100 1.000</specular>
+            <emissive>0.000 0.000 0.000 1.000</emissive>
+          </material>
+        </visual>
+        <visual name="v026_T">
+          <pose>3.900000 -0.030000 0.000000 0.000000 0.000000 0.000000</pose>
+          <geometry>
+            <box>
+              <size>0.100000 0.040000 1.400000</size>
+            </box>
+          </geometry>
+          <material>
+            <ambient>0.050 0.050 0.050 1.000</ambient>
+            <diffuse>0.050 0.050 0.050 1.000</diffuse>
+            <specular>0.100 0.100 0.100 1.000</specular>
+            <emissive>0.000 0.000 0.000 1.000</emissive>
+          </material>
+        </visual>
+      </link>
+    </model>
+  </world>
+  
+
+</sdf>

@@ -1,0 +1,1 @@
+ament_cmake_symlink_install_targets("TARGET_FILES" "/home/super/neobotix_workspace/build/neo_msgs2/rosidl_generator_py/neo_msgs2/neo_msgs2_s__rosidl_typesupport_c.cpython-310-x86_64-linux-gnu.so" "TARGETS" "neo_msgs2__rosidl_typesupport_c__pyext" "DESTINATION" "local/lib/python3.10/dist-packages/neo_msgs2")

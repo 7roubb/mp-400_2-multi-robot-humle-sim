@@ -1,0 +1,3 @@
+[console_scripts]
+other_robot_cloud = neo_multi_tools.other_robot_cloud:main
+

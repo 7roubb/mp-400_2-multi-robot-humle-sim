@@ -1,0 +1,1 @@
+/home/super/neobotix_workspace/build/neo_srvs2/rosidl_generator_py/neo_srvs2/_neo_srvs2_s.ep.rosidl_typesupport_introspection_c.c

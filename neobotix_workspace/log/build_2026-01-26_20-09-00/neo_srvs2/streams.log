@@ -1,0 +1,566 @@
+[0.019s] Invoking command in '/home/super/neobotix_workspace/build/neo_srvs2': CMAKE_PREFIX_PATH=/home/super/neobotix_workspace/install/neo_msgs2:/home/super/neobotix_workspace/install/neo_srvs2:/home/super/neobotix_workspace/install/neo_simulation2:/home/super/neobotix_workspace/install/neo_nav2_bringup:/home/super/neobotix_workspace/install/neo_localization2:/home/super/neobotix_workspace/install/neo_local_planner2:/home/super/neobotix_workspace/install/neo_common2:/opt/ros/humble LD_LIBRARY_PATH=/home/super/neobotix_workspace/install/neo_msgs2/lib:/home/super/neobotix_workspace/install/neo_srvs2/lib:/home/super/neobotix_workspace/install/neo_localization2/lib:/home/super/neobotix_workspace/install/neo_local_planner2/lib:/usr/lib/x86_64-linux-gnu/gazebo-11/plugins:/opt/ros/humble/opt/rviz_ogre_vendor/lib:/opt/ros/humble/lib/x86_64-linux-gnu:/opt/ros/humble/opt/libphidget22/lib:/opt/ros/humble/lib /usr/bin/cmake /home/super/neobotix_workspace/src/neo_srvs2 -DAMENT_CMAKE_SYMLINK_INSTALL=1 -DCMAKE_INSTALL_PREFIX=/home/super/neobotix_workspace/install/neo_srvs2
+[0.126s] -- The C compiler identification is GNU 11.4.0
+[0.230s] -- The CXX compiler identification is GNU 11.4.0
+[0.242s] -- Detecting C compiler ABI info
+[0.375s] -- Detecting C compiler ABI info - done
+[0.395s] -- Check for working C compiler: /usr/bin/cc - skipped
+[0.396s] -- Detecting C compile features
+[0.397s] -- Detecting C compile features - done
+[0.404s] -- Detecting CXX compiler ABI info
+[0.557s] -- Detecting CXX compiler ABI info - done
+[0.577s] -- Check for working CXX compiler: /usr/bin/c++ - skipped
+[0.577s] -- Detecting CXX compile features
+[0.578s] -- Detecting CXX compile features - done
+[0.585s] -- Found rosidl_default_generators: 1.2.0 (/opt/ros/humble/share/rosidl_default_generators/cmake)
+[0.589s] -- Found ament_cmake_core: 1.3.12 (/opt/ros/humble/share/ament_cmake_core/cmake)
+[0.833s] -- Found Python3: /usr/bin/python3 (found version "3.10.12") found components: Interpreter 
+[0.971s] -- Override CMake install command with custom implementation using symlinks instead of copying resources
+[0.981s] -- Using all available rosidl_typesupport_c: rosidl_typesupport_fastrtps_c;rosidl_typesupport_introspection_c
+[1.002s] -- Found rosidl_adapter: 3.1.7 (/opt/ros/humble/share/rosidl_adapter/cmake)
+[1.160s] -- Using all available rosidl_typesupport_cpp: rosidl_typesupport_fastrtps_cpp;rosidl_typesupport_introspection_cpp
+[1.246s] -- Found geometry_msgs: 4.9.0 (/opt/ros/humble/share/geometry_msgs/cmake)
+[1.333s] -- Found neo_msgs2: 0.1.0 (/home/super/neobotix_workspace/install/neo_msgs2/share/neo_msgs2/cmake)
+[2.238s] -- Found ament_cmake_ros: 0.10.0 (/opt/ros/humble/share/ament_cmake_ros/cmake)
+[2.802s] -- Using all available rosidl_typesupport_c: rosidl_typesupport_fastrtps_c;rosidl_typesupport_introspection_c
+[3.514s] -- Using all available rosidl_typesupport_cpp: rosidl_typesupport_fastrtps_cpp;rosidl_typesupport_introspection_cpp
+[3.550s] -- Found PythonInterp: /usr/bin/python3 (found suitable version "3.10.12", minimum required is "3.6") 
+[3.554s] -- Found python_cmake_module: 0.10.0 (/opt/ros/humble/share/python_cmake_module/cmake)
+[3.596s] -- Found PythonLibs: /usr/lib/x86_64-linux-gnu/libpython3.10.so (found suitable version "3.10.12", minimum required is "3.5") 
+[3.597s] -- Using PYTHON_EXECUTABLE: /usr/bin/python3
+[3.597s] -- Using PYTHON_INCLUDE_DIRS: /usr/include/python3.10
+[3.597s] -- Using PYTHON_LIBRARIES: /usr/lib/x86_64-linux-gnu/libpython3.10.so
+[3.630s] -- Found PythonExtra: .so  
+[3.808s] -- Configuring done
+[3.937s] -- Generating done
+[3.969s] -- Build files have been written to: /home/super/neobotix_workspace/build/neo_srvs2
+[3.987s] Invoked command in '/home/super/neobotix_workspace/build/neo_srvs2' returned '0': CMAKE_PREFIX_PATH=/home/super/neobotix_workspace/install/neo_msgs2:/home/super/neobotix_workspace/install/neo_srvs2:/home/super/neobotix_workspace/install/neo_simulation2:/home/super/neobotix_workspace/install/neo_nav2_bringup:/home/super/neobotix_workspace/install/neo_localization2:/home/super/neobotix_workspace/install/neo_local_planner2:/home/super/neobotix_workspace/install/neo_common2:/opt/ros/humble LD_LIBRARY_PATH=/home/super/neobotix_workspace/install/neo_msgs2/lib:/home/super/neobotix_workspace/install/neo_srvs2/lib:/home/super/neobotix_workspace/install/neo_localization2/lib:/home/super/neobotix_workspace/install/neo_local_planner2/lib:/usr/lib/x86_64-linux-gnu/gazebo-11/plugins:/opt/ros/humble/opt/rviz_ogre_vendor/lib:/opt/ros/humble/lib/x86_64-linux-gnu:/opt/ros/humble/opt/libphidget22/lib:/opt/ros/humble/lib /usr/bin/cmake /home/super/neobotix_workspace/src/neo_srvs2 -DAMENT_CMAKE_SYMLINK_INSTALL=1 -DCMAKE_INSTALL_PREFIX=/home/super/neobotix_workspace/install/neo_srvs2
+[3.990s] Invoking command in '/home/super/neobotix_workspace/build/neo_srvs2': CMAKE_PREFIX_PATH=/home/super/neobotix_workspace/install/neo_msgs2:/home/super/neobotix_workspace/install/neo_srvs2:/home/super/neobotix_workspace/install/neo_simulation2:/home/super/neobotix_workspace/install/neo_nav2_bringup:/home/super/neobotix_workspace/install/neo_localization2:/home/super/neobotix_workspace/install/neo_local_planner2:/home/super/neobotix_workspace/install/neo_common2:/opt/ros/humble LD_LIBRARY_PATH=/home/super/neobotix_workspace/install/neo_msgs2/lib:/home/super/neobotix_workspace/install/neo_srvs2/lib:/home/super/neobotix_workspace/install/neo_localization2/lib:/home/super/neobotix_workspace/install/neo_local_planner2/lib:/usr/lib/x86_64-linux-gnu/gazebo-11/plugins:/opt/ros/humble/opt/rviz_ogre_vendor/lib:/opt/ros/humble/lib/x86_64-linux-gnu:/opt/ros/humble/opt/libphidget22/lib:/opt/ros/humble/lib /usr/bin/cmake --build /home/super/neobotix_workspace/build/neo_srvs2 -- -j8 -l8
+[4.079s] [  1%] [34m[1mGenerating C code for ROS interfaces[0m
+[4.098s] [  1%] [34m[1mGenerating C++ code for ROS interfaces[0m
+[7.818s] [  1%] [32mBuilding C object CMakeFiles/neo_srvs2__rosidl_generator_c.dir/rosidl_generator_c/neo_srvs2/srv/detail/relay_board_set_relay__functions.c.o[0m
+[7.818s] [  2%] [32mBuilding C object CMakeFiles/neo_srvs2__rosidl_generator_c.dir/rosidl_generator_c/neo_srvs2/srv/detail/io_board_set_dig_out__functions.c.o[0m
+[7.837s] [  2%] Built target neo_srvs2__cpp
+[7.902s] [  2%] Built target ament_cmake_python_symlink_neo_srvs2
+[7.946s] [  3%] [32mBuilding C object CMakeFiles/neo_srvs2__rosidl_generator_c.dir/rosidl_generator_c/neo_srvs2/srv/detail/relay_board_set_safety_mode__functions.c.o[0m
+[7.946s] [  4%] [34m[1mGenerating C++ type support dispatch for ROS interfaces[0m
+[7.947s] [  5%] [32mBuilding C object CMakeFiles/neo_srvs2__rosidl_generator_c.dir/rosidl_generator_c/neo_srvs2/srv/detail/relay_board_set_em_stop__functions.c.o[0m
+[8.080s] [  6%] [32mBuilding C object CMakeFiles/neo_srvs2__rosidl_generator_c.dir/rosidl_generator_c/neo_srvs2/srv/detail/reset_omni_wheels__functions.c.o[0m
+[8.080s] [  6%] [32mBuilding C object CMakeFiles/neo_srvs2__rosidl_generator_c.dir/rosidl_generator_c/neo_srvs2/srv/detail/unlock_platform__functions.c.o[0m
+[8.218s] [  7%] [32mBuilding C object CMakeFiles/neo_srvs2__rosidl_generator_c.dir/rosidl_generator_c/neo_srvs2/srv/detail/lock_platform__functions.c.o[0m
+[8.220s] [  7%] [32mBuilding C object CMakeFiles/neo_srvs2__rosidl_generator_c.dir/rosidl_generator_c/neo_srvs2/srv/detail/relay_board_un_set_em_stop__functions.c.o[0m
+[8.346s] [  8%] [32mBuilding C object CMakeFiles/neo_srvs2__rosidl_generator_c.dir/rosidl_generator_c/neo_srvs2/srv/detail/relay_board_set_led__functions.c.o[0m
+[8.362s] [  9%] [32mBuilding C object CMakeFiles/neo_srvs2__rosidl_generator_c.dir/rosidl_generator_c/neo_srvs2/srv/detail/us_board_toggle_sensor__functions.c.o[0m
+[8.484s] [ 10%] [32mBuilding C object CMakeFiles/neo_srvs2__rosidl_generator_c.dir/rosidl_generator_c/neo_srvs2/srv/detail/optimizer__functions.c.o[0m
+[8.490s] [ 10%] [32mBuilding C object CMakeFiles/neo_srvs2__rosidl_generator_c.dir/rosidl_generator_c/neo_srvs2/srv/detail/initialize_contour_matching__functions.c.o[0m
+[8.616s] [ 11%] [32mBuilding C object CMakeFiles/neo_srvs2__rosidl_generator_c.dir/rosidl_generator_c/neo_srvs2/srv/detail/set_safety_field__functions.c.o[0m
+[8.631s] [ 12%] [32mBuilding C object CMakeFiles/neo_srvs2__rosidl_generator_c.dir/rosidl_generator_c/neo_srvs2/srv/detail/relay_board_set_lcd_msg__functions.c.o[0m
+[8.763s] [ 13%] [32m[1mLinking C shared library libneo_srvs2__rosidl_generator_c.so[0m
+[8.854s] [ 13%] Built target neo_srvs2__rosidl_generator_c
+[9.369s] running egg_info
+[9.370s] creating neo_srvs2.egg-info
+[9.371s] writing neo_srvs2.egg-info/PKG-INFO
+[9.371s] writing dependency_links to neo_srvs2.egg-info/dependency_links.txt
+[9.372s] writing top-level names to neo_srvs2.egg-info/top_level.txt
+[9.373s] writing manifest file 'neo_srvs2.egg-info/SOURCES.txt'
+[9.377s] reading manifest file 'neo_srvs2.egg-info/SOURCES.txt'
+[9.378s] writing manifest file 'neo_srvs2.egg-info/SOURCES.txt'
+[9.430s] [ 13%] Built target ament_cmake_python_build_neo_srvs2_egg
+[9.451s] [ 14%] [34m[1mGenerating C type support dispatch for ROS interfaces[0m
+[9.596s] [ 15%] [32mBuilding CXX object CMakeFiles/neo_srvs2__rosidl_typesupport_cpp.dir/rosidl_typesupport_cpp/neo_srvs2/srv/relay_board_set_relay__type_support.cpp.o[0m
+[9.597s] [ 16%] [32mBuilding CXX object CMakeFiles/neo_srvs2__rosidl_typesupport_cpp.dir/rosidl_typesupport_cpp/neo_srvs2/srv/io_board_set_dig_out__type_support.cpp.o[0m
+[10.183s] [ 16%] [32mBuilding CXX object CMakeFiles/neo_srvs2__rosidl_typesupport_cpp.dir/rosidl_typesupport_cpp/neo_srvs2/srv/relay_board_set_lcd_msg__type_support.cpp.o[0m
+[10.214s] [ 17%] [32mBuilding CXX object CMakeFiles/neo_srvs2__rosidl_typesupport_cpp.dir/rosidl_typesupport_cpp/neo_srvs2/srv/lock_platform__type_support.cpp.o[0m
+[10.778s] [ 18%] [32mBuilding CXX object CMakeFiles/neo_srvs2__rosidl_typesupport_cpp.dir/rosidl_typesupport_cpp/neo_srvs2/srv/unlock_platform__type_support.cpp.o[0m
+[10.815s] [ 18%] [32mBuilding CXX object CMakeFiles/neo_srvs2__rosidl_typesupport_cpp.dir/rosidl_typesupport_cpp/neo_srvs2/srv/reset_omni_wheels__type_support.cpp.o[0m
+[11.191s] [ 18%] [32mBuilding CXX object CMakeFiles/neo_srvs2__rosidl_typesupport_c.dir/rosidl_typesupport_c/neo_srvs2/srv/relay_board_set_relay__type_support.cpp.o[0m
+[11.269s] [ 19%] [32mBuilding CXX object CMakeFiles/neo_srvs2__rosidl_typesupport_c.dir/rosidl_typesupport_c/neo_srvs2/srv/io_board_set_dig_out__type_support.cpp.o[0m
+[11.341s] [ 20%] [32mBuilding CXX object CMakeFiles/neo_srvs2__rosidl_typesupport_c.dir/rosidl_typesupport_c/neo_srvs2/srv/relay_board_set_lcd_msg__type_support.cpp.o[0m
+[11.417s] [ 21%] [32mBuilding CXX object CMakeFiles/neo_srvs2__rosidl_typesupport_cpp.dir/rosidl_typesupport_cpp/neo_srvs2/srv/relay_board_set_em_stop__type_support.cpp.o[0m
+[11.418s] [ 22%] [32mBuilding CXX object CMakeFiles/neo_srvs2__rosidl_typesupport_c.dir/rosidl_typesupport_c/neo_srvs2/srv/lock_platform__type_support.cpp.o[0m
+[11.453s] [ 23%] [32mBuilding CXX object CMakeFiles/neo_srvs2__rosidl_typesupport_cpp.dir/rosidl_typesupport_cpp/neo_srvs2/srv/relay_board_set_safety_mode__type_support.cpp.o[0m
+[11.496s] [ 23%] [32mBuilding CXX object CMakeFiles/neo_srvs2__rosidl_typesupport_c.dir/rosidl_typesupport_c/neo_srvs2/srv/unlock_platform__type_support.cpp.o[0m
+[11.496s] [ 24%] [32mBuilding CXX object CMakeFiles/neo_srvs2__rosidl_typesupport_cpp.dir/rosidl_typesupport_cpp/neo_srvs2/srv/relay_board_un_set_em_stop__type_support.cpp.o[0m
+[11.577s] [ 25%] [32mBuilding CXX object CMakeFiles/neo_srvs2__rosidl_typesupport_c.dir/rosidl_typesupport_c/neo_srvs2/srv/reset_omni_wheels__type_support.cpp.o[0m
+[11.655s] [ 26%] [32mBuilding CXX object CMakeFiles/neo_srvs2__rosidl_typesupport_c.dir/rosidl_typesupport_c/neo_srvs2/srv/relay_board_set_em_stop__type_support.cpp.o[0m
+[11.744s] [ 27%] [32mBuilding CXX object CMakeFiles/neo_srvs2__rosidl_typesupport_c.dir/rosidl_typesupport_c/neo_srvs2/srv/relay_board_set_safety_mode__type_support.cpp.o[0m
+[11.833s] [ 27%] [32mBuilding CXX object CMakeFiles/neo_srvs2__rosidl_typesupport_c.dir/rosidl_typesupport_c/neo_srvs2/srv/relay_board_un_set_em_stop__type_support.cpp.o[0m
+[11.910s] [ 28%] [32mBuilding CXX object CMakeFiles/neo_srvs2__rosidl_typesupport_c.dir/rosidl_typesupport_c/neo_srvs2/srv/relay_board_set_led__type_support.cpp.o[0m
+[11.985s] [ 29%] [32mBuilding CXX object CMakeFiles/neo_srvs2__rosidl_typesupport_c.dir/rosidl_typesupport_c/neo_srvs2/srv/us_board_toggle_sensor__type_support.cpp.o[0m
+[12.059s] [ 30%] [32mBuilding CXX object CMakeFiles/neo_srvs2__rosidl_typesupport_c.dir/rosidl_typesupport_c/neo_srvs2/srv/optimizer__type_support.cpp.o[0m
+[12.074s] [ 30%] [32mBuilding CXX object CMakeFiles/neo_srvs2__rosidl_typesupport_cpp.dir/rosidl_typesupport_cpp/neo_srvs2/srv/relay_board_set_led__type_support.cpp.o[0m
+[12.118s] [ 31%] [32mBuilding CXX object CMakeFiles/neo_srvs2__rosidl_typesupport_cpp.dir/rosidl_typesupport_cpp/neo_srvs2/srv/optimizer__type_support.cpp.o[0m
+[12.124s] [ 32%] [32mBuilding CXX object CMakeFiles/neo_srvs2__rosidl_typesupport_cpp.dir/rosidl_typesupport_cpp/neo_srvs2/srv/us_board_toggle_sensor__type_support.cpp.o[0m
+[12.139s] [ 32%] [32mBuilding CXX object CMakeFiles/neo_srvs2__rosidl_typesupport_c.dir/rosidl_typesupport_c/neo_srvs2/srv/initialize_contour_matching__type_support.cpp.o[0m
+[12.227s] [ 33%] [32mBuilding CXX object CMakeFiles/neo_srvs2__rosidl_typesupport_c.dir/rosidl_typesupport_c/neo_srvs2/srv/set_safety_field__type_support.cpp.o[0m
+[12.316s] [ 34%] [32m[1mLinking CXX shared library libneo_srvs2__rosidl_typesupport_c.so[0m
+[12.446s] [ 34%] Built target neo_srvs2__rosidl_typesupport_c
+[12.474s] [ 35%] [34m[1mGenerating C introspection for ROS interfaces[0m
+[12.749s] [ 36%] [32mBuilding CXX object CMakeFiles/neo_srvs2__rosidl_typesupport_cpp.dir/rosidl_typesupport_cpp/neo_srvs2/srv/initialize_contour_matching__type_support.cpp.o[0m
+[12.807s] [ 36%] [32mBuilding CXX object CMakeFiles/neo_srvs2__rosidl_typesupport_cpp.dir/rosidl_typesupport_cpp/neo_srvs2/srv/set_safety_field__type_support.cpp.o[0m
+[13.412s] [ 37%] [32m[1mLinking CXX shared library libneo_srvs2__rosidl_typesupport_cpp.so[0m
+[13.507s] [ 37%] Built target neo_srvs2__rosidl_typesupport_cpp
+[13.532s] [ 38%] [34m[1mGenerating C type support for eProsima Fast-RTPS[0m
+[14.780s] [ 40%] [32mBuilding C object CMakeFiles/neo_srvs2__rosidl_typesupport_introspection_c.dir/rosidl_typesupport_introspection_c/neo_srvs2/srv/detail/io_board_set_dig_out__type_support.c.o[0m
+[14.780s] [ 40%] [32mBuilding C object CMakeFiles/neo_srvs2__rosidl_typesupport_introspection_c.dir/rosidl_typesupport_introspection_c/neo_srvs2/srv/detail/relay_board_set_relay__type_support.c.o[0m
+[14.853s] [ 42%] [32mBuilding C object CMakeFiles/neo_srvs2__rosidl_typesupport_introspection_c.dir/rosidl_typesupport_introspection_c/neo_srvs2/srv/detail/unlock_platform__type_support.c.o[0m
+[14.853s] [ 42%] [32mBuilding C object CMakeFiles/neo_srvs2__rosidl_typesupport_introspection_c.dir/rosidl_typesupport_introspection_c/neo_srvs2/srv/detail/lock_platform__type_support.c.o[0m
+[14.921s] [ 42%] [32mBuilding C object CMakeFiles/neo_srvs2__rosidl_typesupport_introspection_c.dir/rosidl_typesupport_introspection_c/neo_srvs2/srv/detail/relay_board_set_em_stop__type_support.c.o[0m
+[14.925s] [ 43%] [32mBuilding C object CMakeFiles/neo_srvs2__rosidl_typesupport_introspection_c.dir/rosidl_typesupport_introspection_c/neo_srvs2/srv/detail/relay_board_set_safety_mode__type_support.c.o[0m
+[14.991s] [ 44%] [32mBuilding C object CMakeFiles/neo_srvs2__rosidl_typesupport_introspection_c.dir/rosidl_typesupport_introspection_c/neo_srvs2/srv/detail/relay_board_un_set_em_stop__type_support.c.o[0m
+[15.002s] [ 44%] [32mBuilding C object CMakeFiles/neo_srvs2__rosidl_typesupport_introspection_c.dir/rosidl_typesupport_introspection_c/neo_srvs2/srv/detail/relay_board_set_led__type_support.c.o[0m
+[15.066s] [ 45%] [32mBuilding C object CMakeFiles/neo_srvs2__rosidl_typesupport_introspection_c.dir/rosidl_typesupport_introspection_c/neo_srvs2/srv/detail/us_board_toggle_sensor__type_support.c.o[0m
+[15.076s] [ 46%] [32mBuilding C object CMakeFiles/neo_srvs2__rosidl_typesupport_introspection_c.dir/rosidl_typesupport_introspection_c/neo_srvs2/srv/detail/optimizer__type_support.c.o[0m
+[15.141s] [ 47%] [32mBuilding C object CMakeFiles/neo_srvs2__rosidl_typesupport_introspection_c.dir/rosidl_typesupport_introspection_c/neo_srvs2/srv/detail/initialize_contour_matching__type_support.c.o[0m
+[15.154s] [ 47%] [32mBuilding C object CMakeFiles/neo_srvs2__rosidl_typesupport_introspection_c.dir/rosidl_typesupport_introspection_c/neo_srvs2/srv/detail/set_safety_field__type_support.c.o[0m
+[15.212s] [ 48%] [32mBuilding C object CMakeFiles/neo_srvs2__rosidl_typesupport_introspection_c.dir/rosidl_typesupport_introspection_c/neo_srvs2/srv/detail/reset_omni_wheels__type_support.c.o[0m
+[15.225s] [ 48%] [32mBuilding C object CMakeFiles/neo_srvs2__rosidl_typesupport_introspection_c.dir/rosidl_typesupport_introspection_c/neo_srvs2/srv/detail/relay_board_set_lcd_msg__type_support.c.o[0m
+[15.296s] [ 49%] [32m[1mLinking C shared library libneo_srvs2__rosidl_typesupport_introspection_c.so[0m
+[15.362s] [ 49%] Built target neo_srvs2__rosidl_typesupport_introspection_c
+[15.382s] [ 49%] [34m[1mGenerating C++ introspection for ROS interfaces[0m
+[15.767s] [ 49%] [32mBuilding CXX object CMakeFiles/neo_srvs2__rosidl_typesupport_fastrtps_c.dir/rosidl_typesupport_fastrtps_c/neo_srvs2/srv/detail/io_board_set_dig_out__type_support_c.cpp.o[0m
+[15.767s] [ 50%] [32mBuilding CXX object CMakeFiles/neo_srvs2__rosidl_typesupport_fastrtps_c.dir/rosidl_typesupport_fastrtps_c/neo_srvs2/srv/detail/relay_board_set_relay__type_support_c.cpp.o[0m
+[16.431s] [ 50%] [32mBuilding CXX object CMakeFiles/neo_srvs2__rosidl_typesupport_fastrtps_c.dir/rosidl_typesupport_fastrtps_c/neo_srvs2/srv/detail/reset_omni_wheels__type_support_c.cpp.o[0m
+[16.436s] [ 51%] [32mBuilding CXX object CMakeFiles/neo_srvs2__rosidl_typesupport_fastrtps_c.dir/rosidl_typesupport_fastrtps_c/neo_srvs2/srv/detail/relay_board_set_em_stop__type_support_c.cpp.o[0m
+[17.106s] [ 52%] [32mBuilding CXX object CMakeFiles/neo_srvs2__rosidl_typesupport_fastrtps_c.dir/rosidl_typesupport_fastrtps_c/neo_srvs2/srv/detail/relay_board_set_safety_mode__type_support_c.cpp.o[0m
+[17.166s] [ 53%] [32mBuilding CXX object CMakeFiles/neo_srvs2__rosidl_typesupport_fastrtps_c.dir/rosidl_typesupport_fastrtps_c/neo_srvs2/srv/detail/relay_board_un_set_em_stop__type_support_c.cpp.o[0m
+[17.522s] [ 54%] [32mBuilding CXX object CMakeFiles/neo_srvs2__rosidl_typesupport_introspection_cpp.dir/rosidl_typesupport_introspection_cpp/neo_srvs2/srv/detail/relay_board_set_relay__type_support.cpp.o[0m
+[17.855s] [ 54%] [32mBuilding CXX object CMakeFiles/neo_srvs2__rosidl_typesupport_fastrtps_c.dir/rosidl_typesupport_fastrtps_c/neo_srvs2/srv/detail/relay_board_set_led__type_support_c.cpp.o[0m
+[17.857s] [ 55%] [32mBuilding CXX object CMakeFiles/neo_srvs2__rosidl_typesupport_fastrtps_c.dir/rosidl_typesupport_fastrtps_c/neo_srvs2/srv/detail/unlock_platform__type_support_c.cpp.o[0m
+[17.859s] [ 56%] [32mBuilding CXX object CMakeFiles/neo_srvs2__rosidl_typesupport_introspection_cpp.dir/rosidl_typesupport_introspection_cpp/neo_srvs2/srv/detail/io_board_set_dig_out__type_support.cpp.o[0m
+[18.571s] [ 57%] [32mBuilding CXX object CMakeFiles/neo_srvs2__rosidl_typesupport_fastrtps_c.dir/rosidl_typesupport_fastrtps_c/neo_srvs2/srv/detail/optimizer__type_support_c.cpp.o[0m
+[18.687s] [ 57%] [32mBuilding CXX object CMakeFiles/neo_srvs2__rosidl_typesupport_introspection_cpp.dir/rosidl_typesupport_introspection_cpp/neo_srvs2/srv/detail/lock_platform__type_support.cpp.o[0m
+[19.225s] [ 58%] [32mBuilding CXX object CMakeFiles/neo_srvs2__rosidl_typesupport_fastrtps_c.dir/rosidl_typesupport_fastrtps_c/neo_srvs2/srv/detail/initialize_contour_matching__type_support_c.cpp.o[0m
+[19.401s] [ 59%] [32mBuilding CXX object CMakeFiles/neo_srvs2__rosidl_typesupport_introspection_cpp.dir/rosidl_typesupport_introspection_cpp/neo_srvs2/srv/detail/unlock_platform__type_support.cpp.o[0m
+[19.865s] [ 59%] [32mBuilding CXX object CMakeFiles/neo_srvs2__rosidl_typesupport_fastrtps_c.dir/rosidl_typesupport_fastrtps_c/neo_srvs2/srv/detail/set_safety_field__type_support_c.cpp.o[0m
+[20.148s] [ 60%] [32mBuilding CXX object CMakeFiles/neo_srvs2__rosidl_typesupport_introspection_cpp.dir/rosidl_typesupport_introspection_cpp/neo_srvs2/srv/detail/reset_omni_wheels__type_support.cpp.o[0m
+[20.536s] [ 61%] [32mBuilding CXX object CMakeFiles/neo_srvs2__rosidl_typesupport_fastrtps_c.dir/rosidl_typesupport_fastrtps_c/neo_srvs2/srv/detail/us_board_toggle_sensor__type_support_c.cpp.o[0m
+[20.913s] [ 61%] [32mBuilding CXX object CMakeFiles/neo_srvs2__rosidl_typesupport_introspection_cpp.dir/rosidl_typesupport_introspection_cpp/neo_srvs2/srv/detail/relay_board_set_safety_mode__type_support.cpp.o[0m
+[21.194s] [ 62%] [32mBuilding CXX object CMakeFiles/neo_srvs2__rosidl_typesupport_fastrtps_c.dir/rosidl_typesupport_fastrtps_c/neo_srvs2/srv/detail/lock_platform__type_support_c.cpp.o[0m
+[21.641s] [ 63%] [32mBuilding CXX object CMakeFiles/neo_srvs2__rosidl_typesupport_introspection_cpp.dir/rosidl_typesupport_introspection_cpp/neo_srvs2/srv/detail/relay_board_set_led__type_support.cpp.o[0m
+[21.865s] [ 64%] [32mBuilding CXX object CMakeFiles/neo_srvs2__rosidl_typesupport_fastrtps_c.dir/rosidl_typesupport_fastrtps_c/neo_srvs2/srv/detail/relay_board_set_lcd_msg__type_support_c.cpp.o[0m
+[22.347s] [ 64%] [32mBuilding CXX object CMakeFiles/neo_srvs2__rosidl_typesupport_introspection_cpp.dir/rosidl_typesupport_introspection_cpp/neo_srvs2/srv/detail/optimizer__type_support.cpp.o[0m
+[22.511s] [ 65%] [32m[1mLinking CXX shared library libneo_srvs2__rosidl_typesupport_fastrtps_c.so[0m
+[22.680s] [ 65%] Built target neo_srvs2__rosidl_typesupport_fastrtps_c
+[23.072s] [ 66%] [32mBuilding CXX object CMakeFiles/neo_srvs2__rosidl_typesupport_introspection_cpp.dir/rosidl_typesupport_introspection_cpp/neo_srvs2/srv/detail/set_safety_field__type_support.cpp.o[0m
+[23.763s] [ 68%] [32mBuilding CXX object CMakeFiles/neo_srvs2__rosidl_typesupport_introspection_cpp.dir/rosidl_typesupport_introspection_cpp/neo_srvs2/srv/detail/initialize_contour_matching__type_support.cpp.o[0m
+[23.763s] [ 68%] [32mBuilding CXX object CMakeFiles/neo_srvs2__rosidl_typesupport_introspection_cpp.dir/rosidl_typesupport_introspection_cpp/neo_srvs2/srv/detail/us_board_toggle_sensor__type_support.cpp.o[0m
+[24.491s] [ 69%] [32mBuilding CXX object CMakeFiles/neo_srvs2__rosidl_typesupport_introspection_cpp.dir/rosidl_typesupport_introspection_cpp/neo_srvs2/srv/detail/relay_board_un_set_em_stop__type_support.cpp.o[0m
+[24.498s] [ 70%] [32mBuilding CXX object CMakeFiles/neo_srvs2__rosidl_typesupport_introspection_cpp.dir/rosidl_typesupport_introspection_cpp/neo_srvs2/srv/detail/relay_board_set_em_stop__type_support.cpp.o[0m
+[25.184s] [ 71%] [32mBuilding CXX object CMakeFiles/neo_srvs2__rosidl_typesupport_introspection_cpp.dir/rosidl_typesupport_introspection_cpp/neo_srvs2/srv/detail/relay_board_set_lcd_msg__type_support.cpp.o[0m
+[25.911s] [ 72%] [32m[1mLinking CXX shared library libneo_srvs2__rosidl_typesupport_introspection_cpp.so[0m
+[26.072s] [ 72%] Built target neo_srvs2__rosidl_typesupport_introspection_cpp
+[26.090s] [ 73%] [34m[1mGenerating C++ type support for eProsima Fast-RTPS[0m
+[28.227s] [ 74%] [32mBuilding CXX object CMakeFiles/neo_srvs2__rosidl_typesupport_fastrtps_cpp.dir/rosidl_typesupport_fastrtps_cpp/neo_srvs2/srv/detail/dds_fastrtps/relay_board_set_relay__type_support.cpp.o[0m
+[28.229s] [ 75%] [32mBuilding CXX object CMakeFiles/neo_srvs2__rosidl_typesupport_fastrtps_cpp.dir/rosidl_typesupport_fastrtps_cpp/neo_srvs2/srv/detail/dds_fastrtps/io_board_set_dig_out__type_support.cpp.o[0m
+[28.230s] [ 75%] [32mBuilding CXX object CMakeFiles/neo_srvs2__rosidl_typesupport_fastrtps_cpp.dir/rosidl_typesupport_fastrtps_cpp/neo_srvs2/srv/detail/dds_fastrtps/relay_board_set_lcd_msg__type_support.cpp.o[0m
+[28.980s] [ 76%] [32mBuilding CXX object CMakeFiles/neo_srvs2__rosidl_typesupport_fastrtps_cpp.dir/rosidl_typesupport_fastrtps_cpp/neo_srvs2/srv/detail/dds_fastrtps/relay_board_set_safety_mode__type_support.cpp.o[0m
+[28.981s] [ 76%] [32mBuilding CXX object CMakeFiles/neo_srvs2__rosidl_typesupport_fastrtps_cpp.dir/rosidl_typesupport_fastrtps_cpp/neo_srvs2/srv/detail/dds_fastrtps/relay_board_set_em_stop__type_support.cpp.o[0m
+[29.017s] [ 77%] [32mBuilding CXX object CMakeFiles/neo_srvs2__rosidl_typesupport_fastrtps_cpp.dir/rosidl_typesupport_fastrtps_cpp/neo_srvs2/srv/detail/dds_fastrtps/relay_board_un_set_em_stop__type_support.cpp.o[0m
+[29.025s] [ 78%] [32mBuilding CXX object CMakeFiles/neo_srvs2__rosidl_typesupport_fastrtps_cpp.dir/rosidl_typesupport_fastrtps_cpp/neo_srvs2/srv/detail/dds_fastrtps/relay_board_set_led__type_support.cpp.o[0m
+[29.857s] [ 78%] [32mBuilding CXX object CMakeFiles/neo_srvs2__rosidl_typesupport_fastrtps_cpp.dir/rosidl_typesupport_fastrtps_cpp/neo_srvs2/srv/detail/dds_fastrtps/us_board_toggle_sensor__type_support.cpp.o[0m
+[29.861s] [ 79%] [32mBuilding CXX object CMakeFiles/neo_srvs2__rosidl_typesupport_fastrtps_cpp.dir/rosidl_typesupport_fastrtps_cpp/neo_srvs2/srv/detail/dds_fastrtps/reset_omni_wheels__type_support.cpp.o[0m
+[29.867s] [ 80%] [32mBuilding CXX object CMakeFiles/neo_srvs2__rosidl_typesupport_fastrtps_cpp.dir/rosidl_typesupport_fastrtps_cpp/neo_srvs2/srv/detail/dds_fastrtps/unlock_platform__type_support.cpp.o[0m
+[29.884s] [ 81%] [32mBuilding CXX object CMakeFiles/neo_srvs2__rosidl_typesupport_fastrtps_cpp.dir/rosidl_typesupport_fastrtps_cpp/neo_srvs2/srv/detail/dds_fastrtps/initialize_contour_matching__type_support.cpp.o[0m
+[29.902s] [ 82%] [32mBuilding CXX object CMakeFiles/neo_srvs2__rosidl_typesupport_fastrtps_cpp.dir/rosidl_typesupport_fastrtps_cpp/neo_srvs2/srv/detail/dds_fastrtps/set_safety_field__type_support.cpp.o[0m
+[30.796s] [ 83%] [32mBuilding CXX object CMakeFiles/neo_srvs2__rosidl_typesupport_fastrtps_cpp.dir/rosidl_typesupport_fastrtps_cpp/neo_srvs2/srv/detail/dds_fastrtps/optimizer__type_support.cpp.o[0m
+[30.801s] [ 84%] [32mBuilding CXX object CMakeFiles/neo_srvs2__rosidl_typesupport_fastrtps_cpp.dir/rosidl_typesupport_fastrtps_cpp/neo_srvs2/srv/detail/dds_fastrtps/lock_platform__type_support.cpp.o[0m
+[31.632s] [ 84%] [32m[1mLinking CXX shared library libneo_srvs2__rosidl_typesupport_fastrtps_cpp.so[0m
+[31.849s] [ 84%] Built target neo_srvs2__rosidl_typesupport_fastrtps_cpp
+[31.890s] [ 84%] Built target neo_srvs2
+[31.928s] [ 85%] [34m[1mGenerating Python code for ROS interfaces[0m
+[36.305s] [ 85%] Built target neo_srvs2__py
+[36.342s] [ 86%] [32mBuilding C object CMakeFiles/neo_srvs2__rosidl_generator_py.dir/rosidl_generator_py/neo_srvs2/srv/_relay_board_set_relay_s.c.o[0m
+[36.342s] [ 86%] [32mBuilding C object CMakeFiles/neo_srvs2__rosidl_generator_py.dir/rosidl_generator_py/neo_srvs2/srv/_io_board_set_dig_out_s.c.o[0m
+[36.342s] [ 87%] [32mBuilding C object CMakeFiles/neo_srvs2__rosidl_generator_py.dir/rosidl_generator_py/neo_srvs2/srv/_relay_board_set_lcd_msg_s.c.o[0m
+[36.545s] [ 89%] [32mBuilding C object CMakeFiles/neo_srvs2__rosidl_generator_py.dir/rosidl_generator_py/neo_srvs2/srv/_relay_board_set_safety_mode_s.c.o[0m
+[36.545s] [ 89%] [32mBuilding C object CMakeFiles/neo_srvs2__rosidl_generator_py.dir/rosidl_generator_py/neo_srvs2/srv/_relay_board_set_em_stop_s.c.o[0m
+[36.550s] [ 89%] [32mBuilding C object CMakeFiles/neo_srvs2__rosidl_generator_py.dir/rosidl_generator_py/neo_srvs2/srv/_reset_omni_wheels_s.c.o[0m
+[36.555s] [ 89%] [32mBuilding C object CMakeFiles/neo_srvs2__rosidl_generator_py.dir/rosidl_generator_py/neo_srvs2/srv/_relay_board_set_led_s.c.o[0m
+[36.780s] [ 90%] [32mBuilding C object CMakeFiles/neo_srvs2__rosidl_generator_py.dir/rosidl_generator_py/neo_srvs2/srv/_relay_board_un_set_em_stop_s.c.o[0m
+[36.781s] [ 91%] [32mBuilding C object CMakeFiles/neo_srvs2__rosidl_generator_py.dir/rosidl_generator_py/neo_srvs2/srv/_us_board_toggle_sensor_s.c.o[0m
+[36.781s] [ 91%] [32mBuilding C object CMakeFiles/neo_srvs2__rosidl_generator_py.dir/rosidl_generator_py/neo_srvs2/srv/_initialize_contour_matching_s.c.o[0m
+[36.789s] [ 92%] [32mBuilding C object CMakeFiles/neo_srvs2__rosidl_generator_py.dir/rosidl_generator_py/neo_srvs2/srv/_set_safety_field_s.c.o[0m
+[36.993s] [ 93%] [32mBuilding C object CMakeFiles/neo_srvs2__rosidl_generator_py.dir/rosidl_generator_py/neo_srvs2/srv/_unlock_platform_s.c.o[0m
+[36.994s] [ 94%] [32mBuilding C object CMakeFiles/neo_srvs2__rosidl_generator_py.dir/rosidl_generator_py/neo_srvs2/srv/_optimizer_s.c.o[0m
+[37.021s] [ 95%] [32mBuilding C object CMakeFiles/neo_srvs2__rosidl_generator_py.dir/rosidl_generator_py/neo_srvs2/srv/_lock_platform_s.c.o[0m
+[37.254s] [ 96%] [32m[1mLinking C shared library rosidl_generator_py/neo_srvs2/libneo_srvs2__rosidl_generator_py.so[0m
+[37.341s] [ 96%] Built target neo_srvs2__rosidl_generator_py
+[37.387s] [ 97%] [32mBuilding C object CMakeFiles/neo_srvs2__rosidl_typesupport_c__pyext.dir/rosidl_generator_py/neo_srvs2/_neo_srvs2_s.ep.rosidl_typesupport_c.c.o[0m
+[37.387s] [ 99%] [32mBuilding C object CMakeFiles/neo_srvs2__rosidl_typesupport_introspection_c__pyext.dir/rosidl_generator_py/neo_srvs2/_neo_srvs2_s.ep.rosidl_typesupport_introspection_c.c.o[0m
+[37.387s] [ 99%] [32mBuilding C object CMakeFiles/neo_srvs2__rosidl_typesupport_fastrtps_c__pyext.dir/rosidl_generator_py/neo_srvs2/_neo_srvs2_s.ep.rosidl_typesupport_fastrtps_c.c.o[0m
+[37.755s] [100%] [32m[1mLinking C shared library rosidl_generator_py/neo_srvs2/neo_srvs2_s__rosidl_typesupport_introspection_c.cpython-310-x86_64-linux-gnu.so[0m
+[37.828s] [100%] [32m[1mLinking C shared library rosidl_generator_py/neo_srvs2/neo_srvs2_s__rosidl_typesupport_fastrtps_c.cpython-310-x86_64-linux-gnu.so[0m
+[37.828s] [100%] [32m[1mLinking C shared library rosidl_generator_py/neo_srvs2/neo_srvs2_s__rosidl_typesupport_c.cpython-310-x86_64-linux-gnu.so[0m
+[37.854s] [100%] Built target neo_srvs2__rosidl_typesupport_introspection_c__pyext
+[37.916s] [100%] Built target neo_srvs2__rosidl_typesupport_c__pyext
+[37.916s] [100%] Built target neo_srvs2__rosidl_typesupport_fastrtps_c__pyext
+[37.940s] Invoked command in '/home/super/neobotix_workspace/build/neo_srvs2' returned '0': CMAKE_PREFIX_PATH=/home/super/neobotix_workspace/install/neo_msgs2:/home/super/neobotix_workspace/install/neo_srvs2:/home/super/neobotix_workspace/install/neo_simulation2:/home/super/neobotix_workspace/install/neo_nav2_bringup:/home/super/neobotix_workspace/install/neo_localization2:/home/super/neobotix_workspace/install/neo_local_planner2:/home/super/neobotix_workspace/install/neo_common2:/opt/ros/humble LD_LIBRARY_PATH=/home/super/neobotix_workspace/install/neo_msgs2/lib:/home/super/neobotix_workspace/install/neo_srvs2/lib:/home/super/neobotix_workspace/install/neo_localization2/lib:/home/super/neobotix_workspace/install/neo_local_planner2/lib:/usr/lib/x86_64-linux-gnu/gazebo-11/plugins:/opt/ros/humble/opt/rviz_ogre_vendor/lib:/opt/ros/humble/lib/x86_64-linux-gnu:/opt/ros/humble/opt/libphidget22/lib:/opt/ros/humble/lib /usr/bin/cmake --build /home/super/neobotix_workspace/build/neo_srvs2 -- -j8 -l8
+[37.941s] Invoking command in '/home/super/neobotix_workspace/build/neo_srvs2': CMAKE_PREFIX_PATH=/home/super/neobotix_workspace/install/neo_msgs2:/home/super/neobotix_workspace/install/neo_srvs2:/home/super/neobotix_workspace/install/neo_simulation2:/home/super/neobotix_workspace/install/neo_nav2_bringup:/home/super/neobotix_workspace/install/neo_localization2:/home/super/neobotix_workspace/install/neo_local_planner2:/home/super/neobotix_workspace/install/neo_common2:/opt/ros/humble LD_LIBRARY_PATH=/home/super/neobotix_workspace/install/neo_msgs2/lib:/home/super/neobotix_workspace/install/neo_srvs2/lib:/home/super/neobotix_workspace/install/neo_localization2/lib:/home/super/neobotix_workspace/install/neo_local_planner2/lib:/usr/lib/x86_64-linux-gnu/gazebo-11/plugins:/opt/ros/humble/opt/rviz_ogre_vendor/lib:/opt/ros/humble/lib/x86_64-linux-gnu:/opt/ros/humble/opt/libphidget22/lib:/opt/ros/humble/lib /usr/bin/cmake --install /home/super/neobotix_workspace/build/neo_srvs2
+[37.955s] -- Install configuration: ""
+[37.956s] -- Execute custom install script
+[37.957s] -- Symlinking: /home/super/neobotix_workspace/install/neo_srvs2/share/ament_index/resource_index/rosidl_interfaces/neo_srvs2
+[37.975s] -- Symlinking: /home/super/neobotix_workspace/install/neo_srvs2/include/neo_srvs2/neo_srvs2/msg/rosidl_generator_c__visibility_control.h
+[37.991s] -- Symlinking: /home/super/neobotix_workspace/install/neo_srvs2/include/neo_srvs2/neo_srvs2/srv/detail/initialize_contour_matching__functions.h
+[38.007s] -- Symlinking: /home/super/neobotix_workspace/install/neo_srvs2/include/neo_srvs2/neo_srvs2/srv/detail/initialize_contour_matching__struct.h
+[38.024s] -- Symlinking: /home/super/neobotix_workspace/install/neo_srvs2/include/neo_srvs2/neo_srvs2/srv/detail/initialize_contour_matching__type_support.h
+[38.039s] -- Symlinking: /home/super/neobotix_workspace/install/neo_srvs2/include/neo_srvs2/neo_srvs2/srv/detail/io_board_set_dig_out__functions.h
+[38.054s] -- Symlinking: /home/super/neobotix_workspace/install/neo_srvs2/include/neo_srvs2/neo_srvs2/srv/detail/io_board_set_dig_out__struct.h
+[38.069s] -- Symlinking: /home/super/neobotix_workspace/install/neo_srvs2/include/neo_srvs2/neo_srvs2/srv/detail/io_board_set_dig_out__type_support.h
+[38.083s] -- Symlinking: /home/super/neobotix_workspace/install/neo_srvs2/include/neo_srvs2/neo_srvs2/srv/detail/lock_platform__functions.h
+[38.098s] -- Symlinking: /home/super/neobotix_workspace/install/neo_srvs2/include/neo_srvs2/neo_srvs2/srv/detail/lock_platform__struct.h
+[38.113s] -- Symlinking: /home/super/neobotix_workspace/install/neo_srvs2/include/neo_srvs2/neo_srvs2/srv/detail/lock_platform__type_support.h
+[38.130s] -- Symlinking: /home/super/neobotix_workspace/install/neo_srvs2/include/neo_srvs2/neo_srvs2/srv/detail/optimizer__functions.h
+[38.145s] -- Symlinking: /home/super/neobotix_workspace/install/neo_srvs2/include/neo_srvs2/neo_srvs2/srv/detail/optimizer__struct.h
+[38.161s] -- Symlinking: /home/super/neobotix_workspace/install/neo_srvs2/include/neo_srvs2/neo_srvs2/srv/detail/optimizer__type_support.h
+[38.177s] -- Symlinking: /home/super/neobotix_workspace/install/neo_srvs2/include/neo_srvs2/neo_srvs2/srv/detail/relay_board_set_em_stop__functions.h
+[38.192s] -- Symlinking: /home/super/neobotix_workspace/install/neo_srvs2/include/neo_srvs2/neo_srvs2/srv/detail/relay_board_set_em_stop__struct.h
+[38.208s] -- Symlinking: /home/super/neobotix_workspace/install/neo_srvs2/include/neo_srvs2/neo_srvs2/srv/detail/relay_board_set_em_stop__type_support.h
+[38.224s] -- Symlinking: /home/super/neobotix_workspace/install/neo_srvs2/include/neo_srvs2/neo_srvs2/srv/detail/relay_board_set_lcd_msg__functions.h
+[38.241s] -- Symlinking: /home/super/neobotix_workspace/install/neo_srvs2/include/neo_srvs2/neo_srvs2/srv/detail/relay_board_set_lcd_msg__struct.h
+[38.257s] -- Symlinking: /home/super/neobotix_workspace/install/neo_srvs2/include/neo_srvs2/neo_srvs2/srv/detail/relay_board_set_lcd_msg__type_support.h
+[38.274s] -- Symlinking: /home/super/neobotix_workspace/install/neo_srvs2/include/neo_srvs2/neo_srvs2/srv/detail/relay_board_set_led__functions.h
+[38.290s] -- Symlinking: /home/super/neobotix_workspace/install/neo_srvs2/include/neo_srvs2/neo_srvs2/srv/detail/relay_board_set_led__struct.h
+[38.306s] -- Symlinking: /home/super/neobotix_workspace/install/neo_srvs2/include/neo_srvs2/neo_srvs2/srv/detail/relay_board_set_led__type_support.h
+[38.322s] -- Symlinking: /home/super/neobotix_workspace/install/neo_srvs2/include/neo_srvs2/neo_srvs2/srv/detail/relay_board_set_relay__functions.h
+[38.336s] -- Symlinking: /home/super/neobotix_workspace/install/neo_srvs2/include/neo_srvs2/neo_srvs2/srv/detail/relay_board_set_relay__struct.h
+[38.350s] -- Symlinking: /home/super/neobotix_workspace/install/neo_srvs2/include/neo_srvs2/neo_srvs2/srv/detail/relay_board_set_relay__type_support.h
+[38.365s] -- Symlinking: /home/super/neobotix_workspace/install/neo_srvs2/include/neo_srvs2/neo_srvs2/srv/detail/relay_board_set_safety_mode__functions.h
+[38.379s] -- Symlinking: /home/super/neobotix_workspace/install/neo_srvs2/include/neo_srvs2/neo_srvs2/srv/detail/relay_board_set_safety_mode__struct.h
+[38.394s] -- Symlinking: /home/super/neobotix_workspace/install/neo_srvs2/include/neo_srvs2/neo_srvs2/srv/detail/relay_board_set_safety_mode__type_support.h
+[38.410s] -- Symlinking: /home/super/neobotix_workspace/install/neo_srvs2/include/neo_srvs2/neo_srvs2/srv/detail/relay_board_un_set_em_stop__functions.h
+[38.426s] -- Symlinking: /home/super/neobotix_workspace/install/neo_srvs2/include/neo_srvs2/neo_srvs2/srv/detail/relay_board_un_set_em_stop__struct.h
+[38.442s] -- Symlinking: /home/super/neobotix_workspace/install/neo_srvs2/include/neo_srvs2/neo_srvs2/srv/detail/relay_board_un_set_em_stop__type_support.h
+[38.458s] -- Symlinking: /home/super/neobotix_workspace/install/neo_srvs2/include/neo_srvs2/neo_srvs2/srv/detail/reset_omni_wheels__functions.h
+[38.473s] -- Symlinking: /home/super/neobotix_workspace/install/neo_srvs2/include/neo_srvs2/neo_srvs2/srv/detail/reset_omni_wheels__struct.h
+[38.488s] -- Symlinking: /home/super/neobotix_workspace/install/neo_srvs2/include/neo_srvs2/neo_srvs2/srv/detail/reset_omni_wheels__type_support.h
+[38.504s] -- Symlinking: /home/super/neobotix_workspace/install/neo_srvs2/include/neo_srvs2/neo_srvs2/srv/detail/set_safety_field__functions.h
+[38.519s] -- Symlinking: /home/super/neobotix_workspace/install/neo_srvs2/include/neo_srvs2/neo_srvs2/srv/detail/set_safety_field__struct.h
+[38.534s] -- Symlinking: /home/super/neobotix_workspace/install/neo_srvs2/include/neo_srvs2/neo_srvs2/srv/detail/set_safety_field__type_support.h
+[38.549s] -- Symlinking: /home/super/neobotix_workspace/install/neo_srvs2/include/neo_srvs2/neo_srvs2/srv/detail/unlock_platform__functions.h
+[38.567s] -- Symlinking: /home/super/neobotix_workspace/install/neo_srvs2/include/neo_srvs2/neo_srvs2/srv/detail/unlock_platform__struct.h
+[38.582s] -- Symlinking: /home/super/neobotix_workspace/install/neo_srvs2/include/neo_srvs2/neo_srvs2/srv/detail/unlock_platform__type_support.h
+[38.598s] -- Symlinking: /home/super/neobotix_workspace/install/neo_srvs2/include/neo_srvs2/neo_srvs2/srv/detail/us_board_toggle_sensor__functions.h
+[38.614s] -- Symlinking: /home/super/neobotix_workspace/install/neo_srvs2/include/neo_srvs2/neo_srvs2/srv/detail/us_board_toggle_sensor__struct.h
+[38.630s] -- Symlinking: /home/super/neobotix_workspace/install/neo_srvs2/include/neo_srvs2/neo_srvs2/srv/detail/us_board_toggle_sensor__type_support.h
+[38.645s] -- Symlinking: /home/super/neobotix_workspace/install/neo_srvs2/include/neo_srvs2/neo_srvs2/srv/initialize_contour_matching.h
+[38.661s] -- Symlinking: /home/super/neobotix_workspace/install/neo_srvs2/include/neo_srvs2/neo_srvs2/srv/io_board_set_dig_out.h
+[38.676s] -- Symlinking: /home/super/neobotix_workspace/install/neo_srvs2/include/neo_srvs2/neo_srvs2/srv/lock_platform.h
+[38.693s] -- Symlinking: /home/super/neobotix_workspace/install/neo_srvs2/include/neo_srvs2/neo_srvs2/srv/optimizer.h
+[38.707s] -- Symlinking: /home/super/neobotix_workspace/install/neo_srvs2/include/neo_srvs2/neo_srvs2/srv/relay_board_set_em_stop.h
+[38.722s] -- Symlinking: /home/super/neobotix_workspace/install/neo_srvs2/include/neo_srvs2/neo_srvs2/srv/relay_board_set_lcd_msg.h
+[38.737s] -- Symlinking: /home/super/neobotix_workspace/install/neo_srvs2/include/neo_srvs2/neo_srvs2/srv/relay_board_set_led.h
+[38.752s] -- Symlinking: /home/super/neobotix_workspace/install/neo_srvs2/include/neo_srvs2/neo_srvs2/srv/relay_board_set_relay.h
+[38.767s] -- Symlinking: /home/super/neobotix_workspace/install/neo_srvs2/include/neo_srvs2/neo_srvs2/srv/relay_board_set_safety_mode.h
+[38.782s] -- Symlinking: /home/super/neobotix_workspace/install/neo_srvs2/include/neo_srvs2/neo_srvs2/srv/relay_board_un_set_em_stop.h
+[38.797s] -- Symlinking: /home/super/neobotix_workspace/install/neo_srvs2/include/neo_srvs2/neo_srvs2/srv/reset_omni_wheels.h
+[38.813s] -- Symlinking: /home/super/neobotix_workspace/install/neo_srvs2/include/neo_srvs2/neo_srvs2/srv/set_safety_field.h
+[38.829s] -- Symlinking: /home/super/neobotix_workspace/install/neo_srvs2/include/neo_srvs2/neo_srvs2/srv/unlock_platform.h
+[38.844s] -- Symlinking: /home/super/neobotix_workspace/install/neo_srvs2/include/neo_srvs2/neo_srvs2/srv/us_board_toggle_sensor.h
+[38.860s] -- Symlinking: /home/super/neobotix_workspace/install/neo_srvs2/share/neo_srvs2/environment/library_path.sh
+[38.875s] -- Symlinking: /home/super/neobotix_workspace/install/neo_srvs2/share/neo_srvs2/environment/library_path.dsv
+[38.891s] -- Symlinking: /home/super/neobotix_workspace/install/neo_srvs2/include/neo_srvs2/neo_srvs2/msg/rosidl_typesupport_fastrtps_c__visibility_control.h
+[38.907s] -- Symlinking: /home/super/neobotix_workspace/install/neo_srvs2/include/neo_srvs2/neo_srvs2/srv/detail/initialize_contour_matching__rosidl_typesupport_fastrtps_c.h
+[38.924s] -- Symlinking: /home/super/neobotix_workspace/install/neo_srvs2/include/neo_srvs2/neo_srvs2/srv/detail/io_board_set_dig_out__rosidl_typesupport_fastrtps_c.h
+[38.938s] -- Symlinking: /home/super/neobotix_workspace/install/neo_srvs2/include/neo_srvs2/neo_srvs2/srv/detail/lock_platform__rosidl_typesupport_fastrtps_c.h
+[38.953s] -- Symlinking: /home/super/neobotix_workspace/install/neo_srvs2/include/neo_srvs2/neo_srvs2/srv/detail/optimizer__rosidl_typesupport_fastrtps_c.h
+[38.968s] -- Symlinking: /home/super/neobotix_workspace/install/neo_srvs2/include/neo_srvs2/neo_srvs2/srv/detail/relay_board_set_em_stop__rosidl_typesupport_fastrtps_c.h
+[38.983s] -- Symlinking: /home/super/neobotix_workspace/install/neo_srvs2/include/neo_srvs2/neo_srvs2/srv/detail/relay_board_set_lcd_msg__rosidl_typesupport_fastrtps_c.h
+[38.998s] -- Symlinking: /home/super/neobotix_workspace/install/neo_srvs2/include/neo_srvs2/neo_srvs2/srv/detail/relay_board_set_led__rosidl_typesupport_fastrtps_c.h
+[39.013s] -- Symlinking: /home/super/neobotix_workspace/install/neo_srvs2/include/neo_srvs2/neo_srvs2/srv/detail/relay_board_set_relay__rosidl_typesupport_fastrtps_c.h
+[39.030s] -- Symlinking: /home/super/neobotix_workspace/install/neo_srvs2/include/neo_srvs2/neo_srvs2/srv/detail/relay_board_set_safety_mode__rosidl_typesupport_fastrtps_c.h
+[39.044s] -- Symlinking: /home/super/neobotix_workspace/install/neo_srvs2/include/neo_srvs2/neo_srvs2/srv/detail/relay_board_un_set_em_stop__rosidl_typesupport_fastrtps_c.h
+[39.059s] -- Symlinking: /home/super/neobotix_workspace/install/neo_srvs2/include/neo_srvs2/neo_srvs2/srv/detail/reset_omni_wheels__rosidl_typesupport_fastrtps_c.h
+[39.075s] -- Symlinking: /home/super/neobotix_workspace/install/neo_srvs2/include/neo_srvs2/neo_srvs2/srv/detail/set_safety_field__rosidl_typesupport_fastrtps_c.h
+[39.093s] -- Symlinking: /home/super/neobotix_workspace/install/neo_srvs2/include/neo_srvs2/neo_srvs2/srv/detail/unlock_platform__rosidl_typesupport_fastrtps_c.h
+[39.110s] -- Symlinking: /home/super/neobotix_workspace/install/neo_srvs2/include/neo_srvs2/neo_srvs2/srv/detail/us_board_toggle_sensor__rosidl_typesupport_fastrtps_c.h
+[39.127s] -- Symlinking: /home/super/neobotix_workspace/install/neo_srvs2/include/neo_srvs2/neo_srvs2/msg/rosidl_typesupport_introspection_c__visibility_control.h
+[39.141s] -- Symlinking: /home/super/neobotix_workspace/install/neo_srvs2/include/neo_srvs2/neo_srvs2/srv/detail/initialize_contour_matching__rosidl_typesupport_introspection_c.h
+[39.157s] -- Symlinking: /home/super/neobotix_workspace/install/neo_srvs2/include/neo_srvs2/neo_srvs2/srv/detail/io_board_set_dig_out__rosidl_typesupport_introspection_c.h
+[39.172s] -- Symlinking: /home/super/neobotix_workspace/install/neo_srvs2/include/neo_srvs2/neo_srvs2/srv/detail/lock_platform__rosidl_typesupport_introspection_c.h
+[39.188s] -- Symlinking: /home/super/neobotix_workspace/install/neo_srvs2/include/neo_srvs2/neo_srvs2/srv/detail/optimizer__rosidl_typesupport_introspection_c.h
+[39.203s] -- Symlinking: /home/super/neobotix_workspace/install/neo_srvs2/include/neo_srvs2/neo_srvs2/srv/detail/relay_board_set_em_stop__rosidl_typesupport_introspection_c.h
+[39.220s] -- Symlinking: /home/super/neobotix_workspace/install/neo_srvs2/include/neo_srvs2/neo_srvs2/srv/detail/relay_board_set_lcd_msg__rosidl_typesupport_introspection_c.h
+[39.235s] -- Symlinking: /home/super/neobotix_workspace/install/neo_srvs2/include/neo_srvs2/neo_srvs2/srv/detail/relay_board_set_led__rosidl_typesupport_introspection_c.h
+[39.249s] -- Symlinking: /home/super/neobotix_workspace/install/neo_srvs2/include/neo_srvs2/neo_srvs2/srv/detail/relay_board_set_relay__rosidl_typesupport_introspection_c.h
+[39.264s] -- Symlinking: /home/super/neobotix_workspace/install/neo_srvs2/include/neo_srvs2/neo_srvs2/srv/detail/relay_board_set_safety_mode__rosidl_typesupport_introspection_c.h
+[39.279s] -- Symlinking: /home/super/neobotix_workspace/install/neo_srvs2/include/neo_srvs2/neo_srvs2/srv/detail/relay_board_un_set_em_stop__rosidl_typesupport_introspection_c.h
+[39.293s] -- Symlinking: /home/super/neobotix_workspace/install/neo_srvs2/include/neo_srvs2/neo_srvs2/srv/detail/reset_omni_wheels__rosidl_typesupport_introspection_c.h
+[39.308s] -- Symlinking: /home/super/neobotix_workspace/install/neo_srvs2/include/neo_srvs2/neo_srvs2/srv/detail/set_safety_field__rosidl_typesupport_introspection_c.h
+[39.323s] -- Symlinking: /home/super/neobotix_workspace/install/neo_srvs2/include/neo_srvs2/neo_srvs2/srv/detail/unlock_platform__rosidl_typesupport_introspection_c.h
+[39.337s] -- Symlinking: /home/super/neobotix_workspace/install/neo_srvs2/include/neo_srvs2/neo_srvs2/srv/detail/us_board_toggle_sensor__rosidl_typesupport_introspection_c.h
+[39.351s] -- Symlinking: /home/super/neobotix_workspace/install/neo_srvs2/include/neo_srvs2/neo_srvs2/msg/rosidl_generator_cpp__visibility_control.hpp
+[39.368s] -- Symlinking: /home/super/neobotix_workspace/install/neo_srvs2/include/neo_srvs2/neo_srvs2/srv/detail/initialize_contour_matching__builder.hpp
+[39.381s] -- Symlinking: /home/super/neobotix_workspace/install/neo_srvs2/include/neo_srvs2/neo_srvs2/srv/detail/initialize_contour_matching__struct.hpp
+[39.396s] -- Symlinking: /home/super/neobotix_workspace/install/neo_srvs2/include/neo_srvs2/neo_srvs2/srv/detail/initialize_contour_matching__traits.hpp
+[39.409s] -- Symlinking: /home/super/neobotix_workspace/install/neo_srvs2/include/neo_srvs2/neo_srvs2/srv/detail/initialize_contour_matching__type_support.hpp
+[39.425s] -- Symlinking: /home/super/neobotix_workspace/install/neo_srvs2/include/neo_srvs2/neo_srvs2/srv/detail/io_board_set_dig_out__builder.hpp
+[39.443s] -- Symlinking: /home/super/neobotix_workspace/install/neo_srvs2/include/neo_srvs2/neo_srvs2/srv/detail/io_board_set_dig_out__struct.hpp
+[39.458s] -- Symlinking: /home/super/neobotix_workspace/install/neo_srvs2/include/neo_srvs2/neo_srvs2/srv/detail/io_board_set_dig_out__traits.hpp
+[39.473s] -- Symlinking: /home/super/neobotix_workspace/install/neo_srvs2/include/neo_srvs2/neo_srvs2/srv/detail/io_board_set_dig_out__type_support.hpp
+[39.489s] -- Symlinking: /home/super/neobotix_workspace/install/neo_srvs2/include/neo_srvs2/neo_srvs2/srv/detail/lock_platform__builder.hpp
+[39.505s] -- Symlinking: /home/super/neobotix_workspace/install/neo_srvs2/include/neo_srvs2/neo_srvs2/srv/detail/lock_platform__struct.hpp
+[39.522s] -- Symlinking: /home/super/neobotix_workspace/install/neo_srvs2/include/neo_srvs2/neo_srvs2/srv/detail/lock_platform__traits.hpp
+[39.538s] -- Symlinking: /home/super/neobotix_workspace/install/neo_srvs2/include/neo_srvs2/neo_srvs2/srv/detail/lock_platform__type_support.hpp
+[39.552s] -- Symlinking: /home/super/neobotix_workspace/install/neo_srvs2/include/neo_srvs2/neo_srvs2/srv/detail/optimizer__builder.hpp
+[39.566s] -- Symlinking: /home/super/neobotix_workspace/install/neo_srvs2/include/neo_srvs2/neo_srvs2/srv/detail/optimizer__struct.hpp
+[39.580s] -- Symlinking: /home/super/neobotix_workspace/install/neo_srvs2/include/neo_srvs2/neo_srvs2/srv/detail/optimizer__traits.hpp
+[39.596s] -- Symlinking: /home/super/neobotix_workspace/install/neo_srvs2/include/neo_srvs2/neo_srvs2/srv/detail/optimizer__type_support.hpp
+[39.612s] -- Symlinking: /home/super/neobotix_workspace/install/neo_srvs2/include/neo_srvs2/neo_srvs2/srv/detail/relay_board_set_em_stop__builder.hpp
+[39.626s] -- Symlinking: /home/super/neobotix_workspace/install/neo_srvs2/include/neo_srvs2/neo_srvs2/srv/detail/relay_board_set_em_stop__struct.hpp
+[39.641s] -- Symlinking: /home/super/neobotix_workspace/install/neo_srvs2/include/neo_srvs2/neo_srvs2/srv/detail/relay_board_set_em_stop__traits.hpp
+[39.658s] -- Symlinking: /home/super/neobotix_workspace/install/neo_srvs2/include/neo_srvs2/neo_srvs2/srv/detail/relay_board_set_em_stop__type_support.hpp
+[39.673s] -- Symlinking: /home/super/neobotix_workspace/install/neo_srvs2/include/neo_srvs2/neo_srvs2/srv/detail/relay_board_set_lcd_msg__builder.hpp
+[39.688s] -- Symlinking: /home/super/neobotix_workspace/install/neo_srvs2/include/neo_srvs2/neo_srvs2/srv/detail/relay_board_set_lcd_msg__struct.hpp
+[39.704s] -- Symlinking: /home/super/neobotix_workspace/install/neo_srvs2/include/neo_srvs2/neo_srvs2/srv/detail/relay_board_set_lcd_msg__traits.hpp
+[39.719s] -- Symlinking: /home/super/neobotix_workspace/install/neo_srvs2/include/neo_srvs2/neo_srvs2/srv/detail/relay_board_set_lcd_msg__type_support.hpp
+[39.735s] -- Symlinking: /home/super/neobotix_workspace/install/neo_srvs2/include/neo_srvs2/neo_srvs2/srv/detail/relay_board_set_led__builder.hpp
+[39.750s] -- Symlinking: /home/super/neobotix_workspace/install/neo_srvs2/include/neo_srvs2/neo_srvs2/srv/detail/relay_board_set_led__struct.hpp
+[39.764s] -- Symlinking: /home/super/neobotix_workspace/install/neo_srvs2/include/neo_srvs2/neo_srvs2/srv/detail/relay_board_set_led__traits.hpp
+[39.778s] -- Symlinking: /home/super/neobotix_workspace/install/neo_srvs2/include/neo_srvs2/neo_srvs2/srv/detail/relay_board_set_led__type_support.hpp
+[39.794s] -- Symlinking: /home/super/neobotix_workspace/install/neo_srvs2/include/neo_srvs2/neo_srvs2/srv/detail/relay_board_set_relay__builder.hpp
+[39.809s] -- Symlinking: /home/super/neobotix_workspace/install/neo_srvs2/include/neo_srvs2/neo_srvs2/srv/detail/relay_board_set_relay__struct.hpp
+[39.824s] -- Symlinking: /home/super/neobotix_workspace/install/neo_srvs2/include/neo_srvs2/neo_srvs2/srv/detail/relay_board_set_relay__traits.hpp
+[39.839s] -- Symlinking: /home/super/neobotix_workspace/install/neo_srvs2/include/neo_srvs2/neo_srvs2/srv/detail/relay_board_set_relay__type_support.hpp
+[39.855s] -- Symlinking: /home/super/neobotix_workspace/install/neo_srvs2/include/neo_srvs2/neo_srvs2/srv/detail/relay_board_set_safety_mode__builder.hpp
+[39.871s] -- Symlinking: /home/super/neobotix_workspace/install/neo_srvs2/include/neo_srvs2/neo_srvs2/srv/detail/relay_board_set_safety_mode__struct.hpp
+[39.887s] -- Symlinking: /home/super/neobotix_workspace/install/neo_srvs2/include/neo_srvs2/neo_srvs2/srv/detail/relay_board_set_safety_mode__traits.hpp
+[39.903s] -- Symlinking: /home/super/neobotix_workspace/install/neo_srvs2/include/neo_srvs2/neo_srvs2/srv/detail/relay_board_set_safety_mode__type_support.hpp
+[39.919s] -- Symlinking: /home/super/neobotix_workspace/install/neo_srvs2/include/neo_srvs2/neo_srvs2/srv/detail/relay_board_un_set_em_stop__builder.hpp
+[39.933s] -- Symlinking: /home/super/neobotix_workspace/install/neo_srvs2/include/neo_srvs2/neo_srvs2/srv/detail/relay_board_un_set_em_stop__struct.hpp
+[39.950s] -- Symlinking: /home/super/neobotix_workspace/install/neo_srvs2/include/neo_srvs2/neo_srvs2/srv/detail/relay_board_un_set_em_stop__traits.hpp
+[39.964s] -- Symlinking: /home/super/neobotix_workspace/install/neo_srvs2/include/neo_srvs2/neo_srvs2/srv/detail/relay_board_un_set_em_stop__type_support.hpp
+[39.980s] -- Symlinking: /home/super/neobotix_workspace/install/neo_srvs2/include/neo_srvs2/neo_srvs2/srv/detail/reset_omni_wheels__builder.hpp
+[39.996s] -- Symlinking: /home/super/neobotix_workspace/install/neo_srvs2/include/neo_srvs2/neo_srvs2/srv/detail/reset_omni_wheels__struct.hpp
+[40.012s] -- Symlinking: /home/super/neobotix_workspace/install/neo_srvs2/include/neo_srvs2/neo_srvs2/srv/detail/reset_omni_wheels__traits.hpp
+[40.028s] -- Symlinking: /home/super/neobotix_workspace/install/neo_srvs2/include/neo_srvs2/neo_srvs2/srv/detail/reset_omni_wheels__type_support.hpp
+[40.044s] -- Symlinking: /home/super/neobotix_workspace/install/neo_srvs2/include/neo_srvs2/neo_srvs2/srv/detail/set_safety_field__builder.hpp
+[40.058s] -- Symlinking: /home/super/neobotix_workspace/install/neo_srvs2/include/neo_srvs2/neo_srvs2/srv/detail/set_safety_field__struct.hpp
+[40.072s] -- Symlinking: /home/super/neobotix_workspace/install/neo_srvs2/include/neo_srvs2/neo_srvs2/srv/detail/set_safety_field__traits.hpp
+[40.089s] -- Symlinking: /home/super/neobotix_workspace/install/neo_srvs2/include/neo_srvs2/neo_srvs2/srv/detail/set_safety_field__type_support.hpp
+[40.104s] -- Symlinking: /home/super/neobotix_workspace/install/neo_srvs2/include/neo_srvs2/neo_srvs2/srv/detail/unlock_platform__builder.hpp
+[40.119s] -- Symlinking: /home/super/neobotix_workspace/install/neo_srvs2/include/neo_srvs2/neo_srvs2/srv/detail/unlock_platform__struct.hpp
+[40.134s] -- Symlinking: /home/super/neobotix_workspace/install/neo_srvs2/include/neo_srvs2/neo_srvs2/srv/detail/unlock_platform__traits.hpp
+[40.148s] -- Symlinking: /home/super/neobotix_workspace/install/neo_srvs2/include/neo_srvs2/neo_srvs2/srv/detail/unlock_platform__type_support.hpp
+[40.164s] -- Symlinking: /home/super/neobotix_workspace/install/neo_srvs2/include/neo_srvs2/neo_srvs2/srv/detail/us_board_toggle_sensor__builder.hpp
+[40.181s] -- Symlinking: /home/super/neobotix_workspace/install/neo_srvs2/include/neo_srvs2/neo_srvs2/srv/detail/us_board_toggle_sensor__struct.hpp
+[40.195s] -- Symlinking: /home/super/neobotix_workspace/install/neo_srvs2/include/neo_srvs2/neo_srvs2/srv/detail/us_board_toggle_sensor__traits.hpp
+[40.210s] -- Symlinking: /home/super/neobotix_workspace/install/neo_srvs2/include/neo_srvs2/neo_srvs2/srv/detail/us_board_toggle_sensor__type_support.hpp
+[40.226s] -- Symlinking: /home/super/neobotix_workspace/install/neo_srvs2/include/neo_srvs2/neo_srvs2/srv/initialize_contour_matching.hpp
+[40.240s] -- Symlinking: /home/super/neobotix_workspace/install/neo_srvs2/include/neo_srvs2/neo_srvs2/srv/io_board_set_dig_out.hpp
+[40.256s] -- Symlinking: /home/super/neobotix_workspace/install/neo_srvs2/include/neo_srvs2/neo_srvs2/srv/lock_platform.hpp
+[40.270s] -- Symlinking: /home/super/neobotix_workspace/install/neo_srvs2/include/neo_srvs2/neo_srvs2/srv/optimizer.hpp
+[40.286s] -- Symlinking: /home/super/neobotix_workspace/install/neo_srvs2/include/neo_srvs2/neo_srvs2/srv/relay_board_set_em_stop.hpp
+[40.301s] -- Symlinking: /home/super/neobotix_workspace/install/neo_srvs2/include/neo_srvs2/neo_srvs2/srv/relay_board_set_lcd_msg.hpp
+[40.318s] -- Symlinking: /home/super/neobotix_workspace/install/neo_srvs2/include/neo_srvs2/neo_srvs2/srv/relay_board_set_led.hpp
+[40.332s] -- Symlinking: /home/super/neobotix_workspace/install/neo_srvs2/include/neo_srvs2/neo_srvs2/srv/relay_board_set_relay.hpp
+[40.348s] -- Symlinking: /home/super/neobotix_workspace/install/neo_srvs2/include/neo_srvs2/neo_srvs2/srv/relay_board_set_safety_mode.hpp
+[40.362s] -- Symlinking: /home/super/neobotix_workspace/install/neo_srvs2/include/neo_srvs2/neo_srvs2/srv/relay_board_un_set_em_stop.hpp
+[40.376s] -- Symlinking: /home/super/neobotix_workspace/install/neo_srvs2/include/neo_srvs2/neo_srvs2/srv/reset_omni_wheels.hpp
+[40.392s] -- Symlinking: /home/super/neobotix_workspace/install/neo_srvs2/include/neo_srvs2/neo_srvs2/srv/set_safety_field.hpp
+[40.408s] -- Symlinking: /home/super/neobotix_workspace/install/neo_srvs2/include/neo_srvs2/neo_srvs2/srv/unlock_platform.hpp
+[40.422s] -- Symlinking: /home/super/neobotix_workspace/install/neo_srvs2/include/neo_srvs2/neo_srvs2/srv/us_board_toggle_sensor.hpp
+[40.438s] -- Symlinking: /home/super/neobotix_workspace/install/neo_srvs2/include/neo_srvs2/neo_srvs2/msg/rosidl_typesupport_fastrtps_cpp__visibility_control.h
+[40.454s] -- Symlinking: /home/super/neobotix_workspace/install/neo_srvs2/include/neo_srvs2/neo_srvs2/srv/detail/initialize_contour_matching__rosidl_typesupport_fastrtps_cpp.hpp
+[40.471s] -- Symlinking: /home/super/neobotix_workspace/install/neo_srvs2/include/neo_srvs2/neo_srvs2/srv/detail/io_board_set_dig_out__rosidl_typesupport_fastrtps_cpp.hpp
+[40.484s] -- Symlinking: /home/super/neobotix_workspace/install/neo_srvs2/include/neo_srvs2/neo_srvs2/srv/detail/lock_platform__rosidl_typesupport_fastrtps_cpp.hpp
+[40.499s] -- Symlinking: /home/super/neobotix_workspace/install/neo_srvs2/include/neo_srvs2/neo_srvs2/srv/detail/optimizer__rosidl_typesupport_fastrtps_cpp.hpp
+[40.513s] -- Symlinking: /home/super/neobotix_workspace/install/neo_srvs2/include/neo_srvs2/neo_srvs2/srv/detail/relay_board_set_em_stop__rosidl_typesupport_fastrtps_cpp.hpp
+[40.529s] -- Symlinking: /home/super/neobotix_workspace/install/neo_srvs2/include/neo_srvs2/neo_srvs2/srv/detail/relay_board_set_lcd_msg__rosidl_typesupport_fastrtps_cpp.hpp
+[40.543s] -- Symlinking: /home/super/neobotix_workspace/install/neo_srvs2/include/neo_srvs2/neo_srvs2/srv/detail/relay_board_set_led__rosidl_typesupport_fastrtps_cpp.hpp
+[40.560s] -- Symlinking: /home/super/neobotix_workspace/install/neo_srvs2/include/neo_srvs2/neo_srvs2/srv/detail/relay_board_set_relay__rosidl_typesupport_fastrtps_cpp.hpp
+[40.574s] -- Symlinking: /home/super/neobotix_workspace/install/neo_srvs2/include/neo_srvs2/neo_srvs2/srv/detail/relay_board_set_safety_mode__rosidl_typesupport_fastrtps_cpp.hpp
+[40.590s] -- Symlinking: /home/super/neobotix_workspace/install/neo_srvs2/include/neo_srvs2/neo_srvs2/srv/detail/relay_board_un_set_em_stop__rosidl_typesupport_fastrtps_cpp.hpp
+[40.605s] -- Symlinking: /home/super/neobotix_workspace/install/neo_srvs2/include/neo_srvs2/neo_srvs2/srv/detail/reset_omni_wheels__rosidl_typesupport_fastrtps_cpp.hpp
+[40.621s] -- Symlinking: /home/super/neobotix_workspace/install/neo_srvs2/include/neo_srvs2/neo_srvs2/srv/detail/set_safety_field__rosidl_typesupport_fastrtps_cpp.hpp
+[40.635s] -- Symlinking: /home/super/neobotix_workspace/install/neo_srvs2/include/neo_srvs2/neo_srvs2/srv/detail/unlock_platform__rosidl_typesupport_fastrtps_cpp.hpp
+[40.649s] -- Symlinking: /home/super/neobotix_workspace/install/neo_srvs2/include/neo_srvs2/neo_srvs2/srv/detail/us_board_toggle_sensor__rosidl_typesupport_fastrtps_cpp.hpp
+[40.667s] -- Symlinking: /home/super/neobotix_workspace/install/neo_srvs2/include/neo_srvs2/neo_srvs2/srv/detail/initialize_contour_matching__rosidl_typesupport_introspection_cpp.hpp
+[40.681s] -- Symlinking: /home/super/neobotix_workspace/install/neo_srvs2/include/neo_srvs2/neo_srvs2/srv/detail/io_board_set_dig_out__rosidl_typesupport_introspection_cpp.hpp
+[40.696s] -- Symlinking: /home/super/neobotix_workspace/install/neo_srvs2/include/neo_srvs2/neo_srvs2/srv/detail/lock_platform__rosidl_typesupport_introspection_cpp.hpp
+[40.713s] -- Symlinking: /home/super/neobotix_workspace/install/neo_srvs2/include/neo_srvs2/neo_srvs2/srv/detail/optimizer__rosidl_typesupport_introspection_cpp.hpp
+[40.727s] -- Symlinking: /home/super/neobotix_workspace/install/neo_srvs2/include/neo_srvs2/neo_srvs2/srv/detail/relay_board_set_em_stop__rosidl_typesupport_introspection_cpp.hpp
+[40.741s] -- Symlinking: /home/super/neobotix_workspace/install/neo_srvs2/include/neo_srvs2/neo_srvs2/srv/detail/relay_board_set_lcd_msg__rosidl_typesupport_introspection_cpp.hpp
+[40.756s] -- Symlinking: /home/super/neobotix_workspace/install/neo_srvs2/include/neo_srvs2/neo_srvs2/srv/detail/relay_board_set_led__rosidl_typesupport_introspection_cpp.hpp
+[40.771s] -- Symlinking: /home/super/neobotix_workspace/install/neo_srvs2/include/neo_srvs2/neo_srvs2/srv/detail/relay_board_set_relay__rosidl_typesupport_introspection_cpp.hpp
+[40.789s] -- Symlinking: /home/super/neobotix_workspace/install/neo_srvs2/include/neo_srvs2/neo_srvs2/srv/detail/relay_board_set_safety_mode__rosidl_typesupport_introspection_cpp.hpp
+[40.804s] -- Symlinking: /home/super/neobotix_workspace/install/neo_srvs2/include/neo_srvs2/neo_srvs2/srv/detail/relay_board_un_set_em_stop__rosidl_typesupport_introspection_cpp.hpp
+[40.820s] -- Symlinking: /home/super/neobotix_workspace/install/neo_srvs2/include/neo_srvs2/neo_srvs2/srv/detail/reset_omni_wheels__rosidl_typesupport_introspection_cpp.hpp
+[40.835s] -- Symlinking: /home/super/neobotix_workspace/install/neo_srvs2/include/neo_srvs2/neo_srvs2/srv/detail/set_safety_field__rosidl_typesupport_introspection_cpp.hpp
+[40.851s] -- Symlinking: /home/super/neobotix_workspace/install/neo_srvs2/include/neo_srvs2/neo_srvs2/srv/detail/unlock_platform__rosidl_typesupport_introspection_cpp.hpp
+[40.865s] -- Symlinking: /home/super/neobotix_workspace/install/neo_srvs2/include/neo_srvs2/neo_srvs2/srv/detail/us_board_toggle_sensor__rosidl_typesupport_introspection_cpp.hpp
+[40.880s] -- Symlinking: /home/super/neobotix_workspace/install/neo_srvs2/share/neo_srvs2/environment/pythonpath.sh
+[40.894s] -- Symlinking: /home/super/neobotix_workspace/install/neo_srvs2/share/neo_srvs2/environment/pythonpath.dsv
+[40.912s] -- Symlinking: /home/super/neobotix_workspace/install/neo_srvs2/local/lib/python3.10/dist-packages/neo_srvs2-0.1.0-py3.10.egg-info/PKG-INFO
+[40.929s] -- Symlinking: /home/super/neobotix_workspace/install/neo_srvs2/local/lib/python3.10/dist-packages/neo_srvs2-0.1.0-py3.10.egg-info/SOURCES.txt
+[40.943s] -- Symlinking: /home/super/neobotix_workspace/install/neo_srvs2/local/lib/python3.10/dist-packages/neo_srvs2-0.1.0-py3.10.egg-info/dependency_links.txt
+[40.958s] -- Symlinking: /home/super/neobotix_workspace/install/neo_srvs2/local/lib/python3.10/dist-packages/neo_srvs2-0.1.0-py3.10.egg-info/top_level.txt
+[40.977s] -- Symlinking: /home/super/neobotix_workspace/install/neo_srvs2/local/lib/python3.10/dist-packages/neo_srvs2/__init__.py
+[40.993s] -- Symlinking: /home/super/neobotix_workspace/install/neo_srvs2/local/lib/python3.10/dist-packages/neo_srvs2/_neo_srvs2_s.ep.rosidl_typesupport_c.c
+[41.007s] -- Symlinking: /home/super/neobotix_workspace/install/neo_srvs2/local/lib/python3.10/dist-packages/neo_srvs2/_neo_srvs2_s.ep.rosidl_typesupport_fastrtps_c.c
+[41.024s] -- Symlinking: /home/super/neobotix_workspace/install/neo_srvs2/local/lib/python3.10/dist-packages/neo_srvs2/_neo_srvs2_s.ep.rosidl_typesupport_introspection_c.c
+[41.039s] -- Symlinking: /home/super/neobotix_workspace/install/neo_srvs2/local/lib/python3.10/dist-packages/neo_srvs2/libneo_srvs2__rosidl_generator_py.so
+[41.056s] -- Symlinking: /home/super/neobotix_workspace/install/neo_srvs2/local/lib/python3.10/dist-packages/neo_srvs2/neo_srvs2_s__rosidl_typesupport_c.cpython-310-x86_64-linux-gnu.so
+[41.071s] -- Symlinking: /home/super/neobotix_workspace/install/neo_srvs2/local/lib/python3.10/dist-packages/neo_srvs2/neo_srvs2_s__rosidl_typesupport_fastrtps_c.cpython-310-x86_64-linux-gnu.so
+[41.086s] -- Symlinking: /home/super/neobotix_workspace/install/neo_srvs2/local/lib/python3.10/dist-packages/neo_srvs2/neo_srvs2_s__rosidl_typesupport_introspection_c.cpython-310-x86_64-linux-gnu.so
+[41.101s] -- Symlinking: /home/super/neobotix_workspace/install/neo_srvs2/local/lib/python3.10/dist-packages/neo_srvs2/srv/__init__.py
+[41.117s] -- Symlinking: /home/super/neobotix_workspace/install/neo_srvs2/local/lib/python3.10/dist-packages/neo_srvs2/srv/_initialize_contour_matching.py
+[41.133s] -- Symlinking: /home/super/neobotix_workspace/install/neo_srvs2/local/lib/python3.10/dist-packages/neo_srvs2/srv/_initialize_contour_matching_s.c
+[41.148s] -- Symlinking: /home/super/neobotix_workspace/install/neo_srvs2/local/lib/python3.10/dist-packages/neo_srvs2/srv/_io_board_set_dig_out.py
+[41.163s] -- Symlinking: /home/super/neobotix_workspace/install/neo_srvs2/local/lib/python3.10/dist-packages/neo_srvs2/srv/_io_board_set_dig_out_s.c
+[41.177s] -- Symlinking: /home/super/neobotix_workspace/install/neo_srvs2/local/lib/python3.10/dist-packages/neo_srvs2/srv/_lock_platform.py
+[41.192s] -- Symlinking: /home/super/neobotix_workspace/install/neo_srvs2/local/lib/python3.10/dist-packages/neo_srvs2/srv/_lock_platform_s.c
+[41.208s] -- Symlinking: /home/super/neobotix_workspace/install/neo_srvs2/local/lib/python3.10/dist-packages/neo_srvs2/srv/_optimizer.py
+[41.223s] -- Symlinking: /home/super/neobotix_workspace/install/neo_srvs2/local/lib/python3.10/dist-packages/neo_srvs2/srv/_optimizer_s.c
+[41.239s] -- Symlinking: /home/super/neobotix_workspace/install/neo_srvs2/local/lib/python3.10/dist-packages/neo_srvs2/srv/_relay_board_set_em_stop.py
+[41.255s] -- Symlinking: /home/super/neobotix_workspace/install/neo_srvs2/local/lib/python3.10/dist-packages/neo_srvs2/srv/_relay_board_set_em_stop_s.c
+[41.271s] -- Symlinking: /home/super/neobotix_workspace/install/neo_srvs2/local/lib/python3.10/dist-packages/neo_srvs2/srv/_relay_board_set_lcd_msg.py
+[41.288s] -- Symlinking: /home/super/neobotix_workspace/install/neo_srvs2/local/lib/python3.10/dist-packages/neo_srvs2/srv/_relay_board_set_lcd_msg_s.c
+[41.305s] -- Symlinking: /home/super/neobotix_workspace/install/neo_srvs2/local/lib/python3.10/dist-packages/neo_srvs2/srv/_relay_board_set_led.py
+[41.321s] -- Symlinking: /home/super/neobotix_workspace/install/neo_srvs2/local/lib/python3.10/dist-packages/neo_srvs2/srv/_relay_board_set_led_s.c
+[41.338s] -- Symlinking: /home/super/neobotix_workspace/install/neo_srvs2/local/lib/python3.10/dist-packages/neo_srvs2/srv/_relay_board_set_relay.py
+[41.355s] -- Symlinking: /home/super/neobotix_workspace/install/neo_srvs2/local/lib/python3.10/dist-packages/neo_srvs2/srv/_relay_board_set_relay_s.c
+[41.370s] -- Symlinking: /home/super/neobotix_workspace/install/neo_srvs2/local/lib/python3.10/dist-packages/neo_srvs2/srv/_relay_board_set_safety_mode.py
+[41.386s] -- Symlinking: /home/super/neobotix_workspace/install/neo_srvs2/local/lib/python3.10/dist-packages/neo_srvs2/srv/_relay_board_set_safety_mode_s.c
+[41.401s] -- Symlinking: /home/super/neobotix_workspace/install/neo_srvs2/local/lib/python3.10/dist-packages/neo_srvs2/srv/_relay_board_un_set_em_stop.py
+[41.418s] -- Symlinking: /home/super/neobotix_workspace/install/neo_srvs2/local/lib/python3.10/dist-packages/neo_srvs2/srv/_relay_board_un_set_em_stop_s.c
+[41.433s] -- Symlinking: /home/super/neobotix_workspace/install/neo_srvs2/local/lib/python3.10/dist-packages/neo_srvs2/srv/_reset_omni_wheels.py
+[41.449s] -- Symlinking: /home/super/neobotix_workspace/install/neo_srvs2/local/lib/python3.10/dist-packages/neo_srvs2/srv/_reset_omni_wheels_s.c
+[41.464s] -- Symlinking: /home/super/neobotix_workspace/install/neo_srvs2/local/lib/python3.10/dist-packages/neo_srvs2/srv/_set_safety_field.py
+[41.478s] -- Symlinking: /home/super/neobotix_workspace/install/neo_srvs2/local/lib/python3.10/dist-packages/neo_srvs2/srv/_set_safety_field_s.c
+[41.492s] -- Symlinking: /home/super/neobotix_workspace/install/neo_srvs2/local/lib/python3.10/dist-packages/neo_srvs2/srv/_unlock_platform.py
+[41.509s] -- Symlinking: /home/super/neobotix_workspace/install/neo_srvs2/local/lib/python3.10/dist-packages/neo_srvs2/srv/_unlock_platform_s.c
+[41.525s] -- Symlinking: /home/super/neobotix_workspace/install/neo_srvs2/local/lib/python3.10/dist-packages/neo_srvs2/srv/_us_board_toggle_sensor.py
+[41.540s] -- Symlinking: /home/super/neobotix_workspace/install/neo_srvs2/local/lib/python3.10/dist-packages/neo_srvs2/srv/_us_board_toggle_sensor_s.c
+[41.556s] -- Up-to-date symlink: /home/super/neobotix_workspace/install/neo_srvs2/local/lib/python3.10/dist-packages/neo_srvs2/neo_srvs2_s__rosidl_typesupport_fastrtps_c.cpython-310-x86_64-linux-gnu.so
+[41.557s] -- Up-to-date symlink: /home/super/neobotix_workspace/install/neo_srvs2/local/lib/python3.10/dist-packages/neo_srvs2/neo_srvs2_s__rosidl_typesupport_introspection_c.cpython-310-x86_64-linux-gnu.so
+[41.557s] -- Up-to-date symlink: /home/super/neobotix_workspace/install/neo_srvs2/local/lib/python3.10/dist-packages/neo_srvs2/neo_srvs2_s__rosidl_typesupport_c.cpython-310-x86_64-linux-gnu.so
+[41.557s] -- Symlinking: /home/super/neobotix_workspace/install/neo_srvs2/share/neo_srvs2/srv/RelayBoardSetRelay.idl
+[41.572s] -- Symlinking: /home/super/neobotix_workspace/install/neo_srvs2/share/neo_srvs2/srv/IOBoardSetDigOut.idl
+[41.588s] -- Symlinking: /home/super/neobotix_workspace/install/neo_srvs2/share/neo_srvs2/srv/RelayBoardSetLCDMsg.idl
+[41.602s] -- Symlinking: /home/super/neobotix_workspace/install/neo_srvs2/share/neo_srvs2/srv/LockPlatform.idl
+[41.620s] -- Symlinking: /home/super/neobotix_workspace/install/neo_srvs2/share/neo_srvs2/srv/UnlockPlatform.idl
+[41.634s] -- Symlinking: /home/super/neobotix_workspace/install/neo_srvs2/share/neo_srvs2/srv/ResetOmniWheels.idl
+[41.650s] -- Symlinking: /home/super/neobotix_workspace/install/neo_srvs2/share/neo_srvs2/srv/RelayBoardSetEMStop.idl
+[41.666s] -- Symlinking: /home/super/neobotix_workspace/install/neo_srvs2/share/neo_srvs2/srv/RelayBoardSetSafetyMode.idl
+[41.682s] -- Symlinking: /home/super/neobotix_workspace/install/neo_srvs2/share/neo_srvs2/srv/RelayBoardUnSetEMStop.idl
+[41.697s] -- Symlinking: /home/super/neobotix_workspace/install/neo_srvs2/share/neo_srvs2/srv/RelayBoardSetLED.idl
+[41.713s] -- Symlinking: /home/super/neobotix_workspace/install/neo_srvs2/share/neo_srvs2/srv/USBoardToggleSensor.idl
+[41.727s] -- Symlinking: /home/super/neobotix_workspace/install/neo_srvs2/share/neo_srvs2/srv/Optimizer.idl
+[41.742s] -- Symlinking: /home/super/neobotix_workspace/install/neo_srvs2/share/neo_srvs2/srv/InitializeContourMatching.idl
+[41.757s] -- Symlinking: /home/super/neobotix_workspace/install/neo_srvs2/share/neo_srvs2/srv/SetSafetyField.idl
+[41.771s] -- Symlinking: /home/super/neobotix_workspace/install/neo_srvs2/share/neo_srvs2/srv/RelayBoardSetRelay.srv
+[41.786s] -- Symlinking: /home/super/neobotix_workspace/install/neo_srvs2/share/neo_srvs2/srv/RelayBoardSetRelay_Request.msg
+[41.802s] -- Symlinking: /home/super/neobotix_workspace/install/neo_srvs2/share/neo_srvs2/srv/RelayBoardSetRelay_Response.msg
+[41.819s] -- Symlinking: /home/super/neobotix_workspace/install/neo_srvs2/share/neo_srvs2/srv/IOBoardSetDigOut.srv
+[41.833s] -- Symlinking: /home/super/neobotix_workspace/install/neo_srvs2/share/neo_srvs2/srv/IOBoardSetDigOut_Request.msg
+[41.848s] -- Symlinking: /home/super/neobotix_workspace/install/neo_srvs2/share/neo_srvs2/srv/IOBoardSetDigOut_Response.msg
+[41.862s] -- Symlinking: /home/super/neobotix_workspace/install/neo_srvs2/share/neo_srvs2/srv/RelayBoardSetLCDMsg.srv
+[41.879s] -- Symlinking: /home/super/neobotix_workspace/install/neo_srvs2/share/neo_srvs2/srv/RelayBoardSetLCDMsg_Request.msg
+[41.894s] -- Symlinking: /home/super/neobotix_workspace/install/neo_srvs2/share/neo_srvs2/srv/RelayBoardSetLCDMsg_Response.msg
+[41.912s] -- Symlinking: /home/super/neobotix_workspace/install/neo_srvs2/share/neo_srvs2/srv/LockPlatform.srv
+[41.928s] -- Symlinking: /home/super/neobotix_workspace/install/neo_srvs2/share/neo_srvs2/srv/LockPlatform_Request.msg
+[41.944s] -- Symlinking: /home/super/neobotix_workspace/install/neo_srvs2/share/neo_srvs2/srv/LockPlatform_Response.msg
+[41.959s] -- Symlinking: /home/super/neobotix_workspace/install/neo_srvs2/share/neo_srvs2/srv/UnlockPlatform.srv
+[41.975s] -- Symlinking: /home/super/neobotix_workspace/install/neo_srvs2/share/neo_srvs2/srv/UnlockPlatform_Request.msg
+[41.991s] -- Symlinking: /home/super/neobotix_workspace/install/neo_srvs2/share/neo_srvs2/srv/UnlockPlatform_Response.msg
+[42.007s] -- Symlinking: /home/super/neobotix_workspace/install/neo_srvs2/share/neo_srvs2/srv/ResetOmniWheels.srv
+[42.022s] -- Symlinking: /home/super/neobotix_workspace/install/neo_srvs2/share/neo_srvs2/srv/ResetOmniWheels_Request.msg
+[42.037s] -- Symlinking: /home/super/neobotix_workspace/install/neo_srvs2/share/neo_srvs2/srv/ResetOmniWheels_Response.msg
+[42.052s] -- Symlinking: /home/super/neobotix_workspace/install/neo_srvs2/share/neo_srvs2/srv/RelayBoardSetEMStop.srv
+[42.066s] -- Symlinking: /home/super/neobotix_workspace/install/neo_srvs2/share/neo_srvs2/srv/RelayBoardSetEMStop_Request.msg
+[42.080s] -- Symlinking: /home/super/neobotix_workspace/install/neo_srvs2/share/neo_srvs2/srv/RelayBoardSetEMStop_Response.msg
+[42.095s] -- Symlinking: /home/super/neobotix_workspace/install/neo_srvs2/share/neo_srvs2/srv/RelayBoardSetSafetyMode.srv
+[42.111s] -- Symlinking: /home/super/neobotix_workspace/install/neo_srvs2/share/neo_srvs2/srv/RelayBoardSetSafetyMode_Request.msg
+[42.126s] -- Symlinking: /home/super/neobotix_workspace/install/neo_srvs2/share/neo_srvs2/srv/RelayBoardSetSafetyMode_Response.msg
+[42.142s] -- Symlinking: /home/super/neobotix_workspace/install/neo_srvs2/share/neo_srvs2/srv/RelayBoardUnSetEMStop.srv
+[42.158s] -- Symlinking: /home/super/neobotix_workspace/install/neo_srvs2/share/neo_srvs2/srv/RelayBoardUnSetEMStop_Request.msg
+[42.173s] -- Symlinking: /home/super/neobotix_workspace/install/neo_srvs2/share/neo_srvs2/srv/RelayBoardUnSetEMStop_Response.msg
+[42.189s] -- Symlinking: /home/super/neobotix_workspace/install/neo_srvs2/share/neo_srvs2/srv/RelayBoardSetLED.srv
+[42.206s] -- Symlinking: /home/super/neobotix_workspace/install/neo_srvs2/share/neo_srvs2/srv/RelayBoardSetLED_Request.msg
+[42.221s] -- Symlinking: /home/super/neobotix_workspace/install/neo_srvs2/share/neo_srvs2/srv/RelayBoardSetLED_Response.msg
+[42.238s] -- Symlinking: /home/super/neobotix_workspace/install/neo_srvs2/share/neo_srvs2/srv/USBoardToggleSensor.srv
+[42.255s] -- Symlinking: /home/super/neobotix_workspace/install/neo_srvs2/share/neo_srvs2/srv/USBoardToggleSensor_Request.msg
+[42.271s] -- Symlinking: /home/super/neobotix_workspace/install/neo_srvs2/share/neo_srvs2/srv/USBoardToggleSensor_Response.msg
+[42.286s] -- Symlinking: /home/super/neobotix_workspace/install/neo_srvs2/share/neo_srvs2/srv/Optimizer.srv
+[42.302s] -- Symlinking: /home/super/neobotix_workspace/install/neo_srvs2/share/neo_srvs2/srv/Optimizer_Request.msg
+[42.317s] -- Symlinking: /home/super/neobotix_workspace/install/neo_srvs2/share/neo_srvs2/srv/Optimizer_Response.msg
+[42.332s] -- Symlinking: /home/super/neobotix_workspace/install/neo_srvs2/share/neo_srvs2/srv/InitializeContourMatching.srv
+[42.346s] -- Symlinking: /home/super/neobotix_workspace/install/neo_srvs2/share/neo_srvs2/srv/InitializeContourMatching_Request.msg
+[42.364s] -- Symlinking: /home/super/neobotix_workspace/install/neo_srvs2/share/neo_srvs2/srv/InitializeContourMatching_Response.msg
+[42.380s] -- Symlinking: /home/super/neobotix_workspace/install/neo_srvs2/share/neo_srvs2/srv/SetSafetyField.srv
+[42.395s] -- Symlinking: /home/super/neobotix_workspace/install/neo_srvs2/share/neo_srvs2/srv/SetSafetyField_Request.msg
+[42.412s] -- Symlinking: /home/super/neobotix_workspace/install/neo_srvs2/share/neo_srvs2/srv/SetSafetyField_Response.msg
+[42.428s] -- Symlinking: /home/super/neobotix_workspace/install/neo_srvs2/share/ament_index/resource_index/package_run_dependencies/neo_srvs2
+[42.444s] -- Symlinking: /home/super/neobotix_workspace/install/neo_srvs2/share/ament_index/resource_index/parent_prefix_path/neo_srvs2
+[42.457s] -- Symlinking: /home/super/neobotix_workspace/install/neo_srvs2/share/neo_srvs2/environment/ament_prefix_path.sh
+[42.472s] -- Symlinking: /home/super/neobotix_workspace/install/neo_srvs2/share/neo_srvs2/environment/ament_prefix_path.dsv
+[42.489s] -- Symlinking: /home/super/neobotix_workspace/install/neo_srvs2/share/neo_srvs2/environment/path.sh
+[42.504s] -- Symlinking: /home/super/neobotix_workspace/install/neo_srvs2/share/neo_srvs2/environment/path.dsv
+[42.520s] -- Symlinking: /home/super/neobotix_workspace/install/neo_srvs2/share/neo_srvs2/local_setup.bash
+[42.535s] -- Symlinking: /home/super/neobotix_workspace/install/neo_srvs2/share/neo_srvs2/local_setup.sh
+[42.553s] -- Symlinking: /home/super/neobotix_workspace/install/neo_srvs2/share/neo_srvs2/local_setup.zsh
+[42.568s] -- Symlinking: /home/super/neobotix_workspace/install/neo_srvs2/share/neo_srvs2/local_setup.dsv
+[42.584s] -- Symlinking: /home/super/neobotix_workspace/install/neo_srvs2/share/neo_srvs2/package.dsv
+[42.600s] -- Symlinking: /home/super/neobotix_workspace/install/neo_srvs2/share/ament_index/resource_index/packages/neo_srvs2
+[42.617s] -- Symlinking: /home/super/neobotix_workspace/install/neo_srvs2/share/neo_srvs2/cmake/rosidl_cmake-extras.cmake
+[42.632s] -- Symlinking: /home/super/neobotix_workspace/install/neo_srvs2/share/neo_srvs2/cmake/ament_cmake_export_dependencies-extras.cmake
+[42.649s] -- Symlinking: /home/super/neobotix_workspace/install/neo_srvs2/share/neo_srvs2/cmake/ament_cmake_export_include_directories-extras.cmake
+[42.664s] -- Symlinking: /home/super/neobotix_workspace/install/neo_srvs2/share/neo_srvs2/cmake/ament_cmake_export_libraries-extras.cmake
+[42.684s] -- Symlinking: /home/super/neobotix_workspace/install/neo_srvs2/share/neo_srvs2/cmake/ament_cmake_export_targets-extras.cmake
+[42.699s] -- Symlinking: /home/super/neobotix_workspace/install/neo_srvs2/share/neo_srvs2/cmake/rosidl_cmake_export_typesupport_targets-extras.cmake
+[42.717s] -- Symlinking: /home/super/neobotix_workspace/install/neo_srvs2/share/neo_srvs2/cmake/rosidl_cmake_export_typesupport_libraries-extras.cmake
+[42.732s] -- Symlinking: /home/super/neobotix_workspace/install/neo_srvs2/share/neo_srvs2/cmake/neo_srvs2Config.cmake
+[42.746s] -- Symlinking: /home/super/neobotix_workspace/install/neo_srvs2/share/neo_srvs2/cmake/neo_srvs2Config-version.cmake
+[42.761s] -- Symlinking: /home/super/neobotix_workspace/install/neo_srvs2/share/neo_srvs2/package.xml
+[42.776s] -- Installing: /home/super/neobotix_workspace/install/neo_srvs2/lib/libneo_srvs2__rosidl_generator_c.so
+[42.777s] -- Set runtime path of "/home/super/neobotix_workspace/install/neo_srvs2/lib/libneo_srvs2__rosidl_generator_c.so" to ""
+[42.777s] -- Installing: /home/super/neobotix_workspace/install/neo_srvs2/lib/libneo_srvs2__rosidl_typesupport_fastrtps_c.so
+[42.778s] -- Set runtime path of "/home/super/neobotix_workspace/install/neo_srvs2/lib/libneo_srvs2__rosidl_typesupport_fastrtps_c.so" to ""
+[42.779s] -- Installing: /home/super/neobotix_workspace/install/neo_srvs2/lib/libneo_srvs2__rosidl_typesupport_introspection_c.so
+[42.779s] -- Set runtime path of "/home/super/neobotix_workspace/install/neo_srvs2/lib/libneo_srvs2__rosidl_typesupport_introspection_c.so" to ""
+[42.780s] -- Installing: /home/super/neobotix_workspace/install/neo_srvs2/lib/libneo_srvs2__rosidl_typesupport_c.so
+[42.780s] -- Set runtime path of "/home/super/neobotix_workspace/install/neo_srvs2/lib/libneo_srvs2__rosidl_typesupport_c.so" to ""
+[42.780s] -- Installing: /home/super/neobotix_workspace/install/neo_srvs2/lib/libneo_srvs2__rosidl_typesupport_fastrtps_cpp.so
+[42.782s] -- Set runtime path of "/home/super/neobotix_workspace/install/neo_srvs2/lib/libneo_srvs2__rosidl_typesupport_fastrtps_cpp.so" to ""
+[42.782s] -- Installing: /home/super/neobotix_workspace/install/neo_srvs2/lib/libneo_srvs2__rosidl_typesupport_introspection_cpp.so
+[42.783s] -- Set runtime path of "/home/super/neobotix_workspace/install/neo_srvs2/lib/libneo_srvs2__rosidl_typesupport_introspection_cpp.so" to ""
+[42.784s] -- Installing: /home/super/neobotix_workspace/install/neo_srvs2/lib/libneo_srvs2__rosidl_typesupport_cpp.so
+[42.784s] -- Set runtime path of "/home/super/neobotix_workspace/install/neo_srvs2/lib/libneo_srvs2__rosidl_typesupport_cpp.so" to ""
+[42.886s] Listing '/home/super/neobotix_workspace/install/neo_srvs2/local/lib/python3.10/dist-packages/neo_srvs2'...
+[42.886s] Compiling '/home/super/neobotix_workspace/install/neo_srvs2/local/lib/python3.10/dist-packages/neo_srvs2/__init__.py'...
+[42.886s] Listing '/home/super/neobotix_workspace/install/neo_srvs2/local/lib/python3.10/dist-packages/neo_srvs2/srv'...
+[42.887s] Compiling '/home/super/neobotix_workspace/install/neo_srvs2/local/lib/python3.10/dist-packages/neo_srvs2/srv/__init__.py'...
+[42.887s] Compiling '/home/super/neobotix_workspace/install/neo_srvs2/local/lib/python3.10/dist-packages/neo_srvs2/srv/_initialize_contour_matching.py'...
+[42.887s] Compiling '/home/super/neobotix_workspace/install/neo_srvs2/local/lib/python3.10/dist-packages/neo_srvs2/srv/_io_board_set_dig_out.py'...
+[42.887s] Compiling '/home/super/neobotix_workspace/install/neo_srvs2/local/lib/python3.10/dist-packages/neo_srvs2/srv/_lock_platform.py'...
+[42.887s] Compiling '/home/super/neobotix_workspace/install/neo_srvs2/local/lib/python3.10/dist-packages/neo_srvs2/srv/_optimizer.py'...
+[42.887s] Compiling '/home/super/neobotix_workspace/install/neo_srvs2/local/lib/python3.10/dist-packages/neo_srvs2/srv/_relay_board_set_em_stop.py'...
+[42.887s] Compiling '/home/super/neobotix_workspace/install/neo_srvs2/local/lib/python3.10/dist-packages/neo_srvs2/srv/_relay_board_set_lcd_msg.py'...
+[42.887s] Compiling '/home/super/neobotix_workspace/install/neo_srvs2/local/lib/python3.10/dist-packages/neo_srvs2/srv/_relay_board_set_led.py'...
+[42.887s] Compiling '/home/super/neobotix_workspace/install/neo_srvs2/local/lib/python3.10/dist-packages/neo_srvs2/srv/_relay_board_set_relay.py'...
+[42.887s] Compiling '/home/super/neobotix_workspace/install/neo_srvs2/local/lib/python3.10/dist-packages/neo_srvs2/srv/_relay_board_set_safety_mode.py'...
+[42.887s] Compiling '/home/super/neobotix_workspace/install/neo_srvs2/local/lib/python3.10/dist-packages/neo_srvs2/srv/_relay_board_un_set_em_stop.py'...
+[42.887s] Compiling '/home/super/neobotix_workspace/install/neo_srvs2/local/lib/python3.10/dist-packages/neo_srvs2/srv/_reset_omni_wheels.py'...
+[42.887s] Compiling '/home/super/neobotix_workspace/install/neo_srvs2/local/lib/python3.10/dist-packages/neo_srvs2/srv/_set_safety_field.py'...
+[42.887s] Compiling '/home/super/neobotix_workspace/install/neo_srvs2/local/lib/python3.10/dist-packages/neo_srvs2/srv/_unlock_platform.py'...
+[42.888s] Compiling '/home/super/neobotix_workspace/install/neo_srvs2/local/lib/python3.10/dist-packages/neo_srvs2/srv/_us_board_toggle_sensor.py'...
+[42.897s] -- Installing: /home/super/neobotix_workspace/install/neo_srvs2/lib/libneo_srvs2__rosidl_generator_py.so
+[42.898s] -- Set runtime path of "/home/super/neobotix_workspace/install/neo_srvs2/lib/libneo_srvs2__rosidl_generator_py.so" to ""
+[42.898s] -- Installing: /home/super/neobotix_workspace/install/neo_srvs2/share/neo_srvs2/cmake/export_neo_srvs2__rosidl_generator_cExport.cmake
+[42.898s] -- Installing: /home/super/neobotix_workspace/install/neo_srvs2/share/neo_srvs2/cmake/export_neo_srvs2__rosidl_generator_cExport-noconfig.cmake
+[42.898s] -- Installing: /home/super/neobotix_workspace/install/neo_srvs2/share/neo_srvs2/cmake/export_neo_srvs2__rosidl_typesupport_fastrtps_cExport.cmake
+[42.898s] -- Installing: /home/super/neobotix_workspace/install/neo_srvs2/share/neo_srvs2/cmake/export_neo_srvs2__rosidl_typesupport_fastrtps_cExport-noconfig.cmake
+[42.899s] -- Installing: /home/super/neobotix_workspace/install/neo_srvs2/share/neo_srvs2/cmake/neo_srvs2__rosidl_typesupport_introspection_cExport.cmake
+[42.899s] -- Installing: /home/super/neobotix_workspace/install/neo_srvs2/share/neo_srvs2/cmake/neo_srvs2__rosidl_typesupport_introspection_cExport-noconfig.cmake
+[42.899s] -- Installing: /home/super/neobotix_workspace/install/neo_srvs2/share/neo_srvs2/cmake/neo_srvs2__rosidl_typesupport_cExport.cmake
+[42.900s] -- Installing: /home/super/neobotix_workspace/install/neo_srvs2/share/neo_srvs2/cmake/neo_srvs2__rosidl_typesupport_cExport-noconfig.cmake
+[42.900s] -- Installing: /home/super/neobotix_workspace/install/neo_srvs2/share/neo_srvs2/cmake/export_neo_srvs2__rosidl_generator_cppExport.cmake
+[42.900s] -- Installing: /home/super/neobotix_workspace/install/neo_srvs2/share/neo_srvs2/cmake/export_neo_srvs2__rosidl_typesupport_fastrtps_cppExport.cmake
+[42.901s] -- Installing: /home/super/neobotix_workspace/install/neo_srvs2/share/neo_srvs2/cmake/export_neo_srvs2__rosidl_typesupport_fastrtps_cppExport-noconfig.cmake
+[42.901s] -- Installing: /home/super/neobotix_workspace/install/neo_srvs2/share/neo_srvs2/cmake/neo_srvs2__rosidl_typesupport_introspection_cppExport.cmake
+[42.901s] -- Installing: /home/super/neobotix_workspace/install/neo_srvs2/share/neo_srvs2/cmake/neo_srvs2__rosidl_typesupport_introspection_cppExport-noconfig.cmake
+[42.902s] -- Installing: /home/super/neobotix_workspace/install/neo_srvs2/share/neo_srvs2/cmake/neo_srvs2__rosidl_typesupport_cppExport.cmake
+[42.902s] -- Installing: /home/super/neobotix_workspace/install/neo_srvs2/share/neo_srvs2/cmake/neo_srvs2__rosidl_typesupport_cppExport-noconfig.cmake
+[42.902s] -- Installing: /home/super/neobotix_workspace/install/neo_srvs2/share/neo_srvs2/cmake/export_neo_srvs2__rosidl_generator_pyExport.cmake
+[42.902s] -- Installing: /home/super/neobotix_workspace/install/neo_srvs2/share/neo_srvs2/cmake/export_neo_srvs2__rosidl_generator_pyExport-noconfig.cmake
+[42.907s] Invoked command in '/home/super/neobotix_workspace/build/neo_srvs2' returned '0': CMAKE_PREFIX_PATH=/home/super/neobotix_workspace/install/neo_msgs2:/home/super/neobotix_workspace/install/neo_srvs2:/home/super/neobotix_workspace/install/neo_simulation2:/home/super/neobotix_workspace/install/neo_nav2_bringup:/home/super/neobotix_workspace/install/neo_localization2:/home/super/neobotix_workspace/install/neo_local_planner2:/home/super/neobotix_workspace/install/neo_common2:/opt/ros/humble LD_LIBRARY_PATH=/home/super/neobotix_workspace/install/neo_msgs2/lib:/home/super/neobotix_workspace/install/neo_srvs2/lib:/home/super/neobotix_workspace/install/neo_localization2/lib:/home/super/neobotix_workspace/install/neo_local_planner2/lib:/usr/lib/x86_64-linux-gnu/gazebo-11/plugins:/opt/ros/humble/opt/rviz_ogre_vendor/lib:/opt/ros/humble/lib/x86_64-linux-gnu:/opt/ros/humble/opt/libphidget22/lib:/opt/ros/humble/lib /usr/bin/cmake --install /home/super/neobotix_workspace/build/neo_srvs2

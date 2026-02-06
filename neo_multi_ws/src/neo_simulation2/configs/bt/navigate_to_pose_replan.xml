@@ -1,0 +1,21 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<root BTCPP_format="4" main_tree_to_execute="MainTree">
+  <BehaviorTree ID="MainTree">
+    <RecoveryNode name="NavigateRecovery" number_of_retries="6">
+      <PipelineSequence name="NavigateWithReplanning">
+        <RateController hz="2.0">
+          <ComputePathToPose goal="{goal}" path="{path}" planner_id="GridBased"/>
+        </RateController>
+        <FollowPath path="{path}" controller_id="FollowPath" goal_checker_id="general_goal_checker"/>
+      </PipelineSequence>
+
+      <Sequence name="RecoveryActions">
+        <ClearEntireCostmap name="clear_local" service_name="local_costmap/clear_entirely_local_costmap"/>
+        <ClearEntireCostmap name="clear_global" service_name="global_costmap/clear_entirely_global_costmap"/>
+        <Spin name="spin" spin_dist="1.57"/>
+        <BackUp name="backup" backup_dist="0.35" backup_speed="0.15"/>
+        <Wait name="wait" wait_duration="1.0"/>
+      </Sequence>
+    </RecoveryNode>
+  </BehaviorTree>
+</root>

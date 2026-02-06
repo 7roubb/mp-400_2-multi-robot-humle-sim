@@ -1,0 +1,37 @@
+running develop
+Removing /home/super/neo_multi_ws/install/neo_fleet_safety/lib/python3.10/site-packages/neo-fleet-safety.egg-link (link to .)
+running egg_info
+writing ../../build/neo_fleet_safety/neo_fleet_safety.egg-info/PKG-INFO
+writing dependency_links to ../../build/neo_fleet_safety/neo_fleet_safety.egg-info/dependency_links.txt
+writing entry points to ../../build/neo_fleet_safety/neo_fleet_safety.egg-info/entry_points.txt
+writing requirements to ../../build/neo_fleet_safety/neo_fleet_safety.egg-info/requires.txt
+writing top-level names to ../../build/neo_fleet_safety/neo_fleet_safety.egg-info/top_level.txt
+reading manifest file '../../build/neo_fleet_safety/neo_fleet_safety.egg-info/SOURCES.txt'
+writing manifest file '../../build/neo_fleet_safety/neo_fleet_safety.egg-info/SOURCES.txt'
+running build
+running build_py
+running install
+running install_lib
+creating /home/super/neo_multi_ws/install/neo_fleet_safety/lib/python3.10/site-packages/neo_fleet_safety
+copying /home/super/neo_multi_ws/build/neo_fleet_safety/build/lib/neo_fleet_safety/yield_manager.py -> /home/super/neo_multi_ws/install/neo_fleet_safety/lib/python3.10/site-packages/neo_fleet_safety
+copying /home/super/neo_multi_ws/build/neo_fleet_safety/build/lib/neo_fleet_safety/__init__.py -> /home/super/neo_multi_ws/install/neo_fleet_safety/lib/python3.10/site-packages/neo_fleet_safety
+copying /home/super/neo_multi_ws/build/neo_fleet_safety/build/lib/neo_fleet_safety/deadlock_breaker.py -> /home/super/neo_multi_ws/install/neo_fleet_safety/lib/python3.10/site-packages/neo_fleet_safety
+copying /home/super/neo_multi_ws/build/neo_fleet_safety/build/lib/neo_fleet_safety/multi_robot_awareness.py -> /home/super/neo_multi_ws/install/neo_fleet_safety/lib/python3.10/site-packages/neo_fleet_safety
+copying /home/super/neo_multi_ws/build/neo_fleet_safety/build/lib/neo_fleet_safety/fleet_speed_limit.py -> /home/super/neo_multi_ws/install/neo_fleet_safety/lib/python3.10/site-packages/neo_fleet_safety
+byte-compiling /home/super/neo_multi_ws/install/neo_fleet_safety/lib/python3.10/site-packages/neo_fleet_safety/yield_manager.py to yield_manager.cpython-310.pyc
+byte-compiling /home/super/neo_multi_ws/install/neo_fleet_safety/lib/python3.10/site-packages/neo_fleet_safety/__init__.py to __init__.cpython-310.pyc
+byte-compiling /home/super/neo_multi_ws/install/neo_fleet_safety/lib/python3.10/site-packages/neo_fleet_safety/deadlock_breaker.py to deadlock_breaker.cpython-310.pyc
+byte-compiling /home/super/neo_multi_ws/install/neo_fleet_safety/lib/python3.10/site-packages/neo_fleet_safety/multi_robot_awareness.py to multi_robot_awareness.cpython-310.pyc
+byte-compiling /home/super/neo_multi_ws/install/neo_fleet_safety/lib/python3.10/site-packages/neo_fleet_safety/fleet_speed_limit.py to fleet_speed_limit.cpython-310.pyc
+running install_data
+copying resource/neo_fleet_safety -> /home/super/neo_multi_ws/install/neo_fleet_safety/share/ament_index/resource_index/packages
+copying package.xml -> /home/super/neo_multi_ws/install/neo_fleet_safety/share/neo_fleet_safety
+copying launch/fleet_safety.launch.py -> /home/super/neo_multi_ws/install/neo_fleet_safety/share/neo_fleet_safety/launch
+running install_egg_info
+Copying ../../build/neo_fleet_safety/neo_fleet_safety.egg-info to /home/super/neo_multi_ws/install/neo_fleet_safety/lib/python3.10/site-packages/neo_fleet_safety-0.0.0-py3.10.egg-info
+running install_scripts
+Installing deadlock_breaker script to /home/super/neo_multi_ws/install/neo_fleet_safety/lib/neo_fleet_safety
+Installing fleet_speed_limit script to /home/super/neo_multi_ws/install/neo_fleet_safety/lib/neo_fleet_safety
+Installing multi_robot_awareness script to /home/super/neo_multi_ws/install/neo_fleet_safety/lib/neo_fleet_safety
+Installing yield_manager script to /home/super/neo_multi_ws/install/neo_fleet_safety/lib/neo_fleet_safety
+writing list of installed files to '/home/super/neo_multi_ws/build/neo_fleet_safety/install.log'

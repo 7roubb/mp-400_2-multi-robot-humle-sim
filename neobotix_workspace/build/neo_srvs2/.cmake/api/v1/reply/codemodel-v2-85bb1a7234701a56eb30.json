@@ -1,0 +1,233 @@
+{
+	"configurations" : 
+	[
+		{
+			"directories" : 
+			[
+				{
+					"build" : ".",
+					"childIndexes" : 
+					[
+						1
+					],
+					"hasInstallRule" : true,
+					"jsonFile" : "directory-.-5574468b70a0fac831cc.json",
+					"minimumCMakeVersion" : 
+					{
+						"string" : "3.12"
+					},
+					"projectIndex" : 0,
+					"source" : ".",
+					"targetIndexes" : 
+					[
+						0,
+						1,
+						2,
+						3,
+						5,
+						6,
+						7,
+						8,
+						9,
+						10,
+						11,
+						12,
+						13,
+						14,
+						15,
+						16,
+						17
+					]
+				},
+				{
+					"build" : "neo_srvs2__py",
+					"jsonFile" : "directory-neo_srvs2__py-1c7943b224ae84bb5890.json",
+					"minimumCMakeVersion" : 
+					{
+						"string" : "3.12"
+					},
+					"parentIndex" : 0,
+					"projectIndex" : 0,
+					"source" : "/home/super/neobotix_workspace/build/neo_srvs2/neo_srvs2__py",
+					"targetIndexes" : 
+					[
+						4
+					]
+				}
+			],
+			"name" : "",
+			"projects" : 
+			[
+				{
+					"directoryIndexes" : 
+					[
+						0,
+						1
+					],
+					"name" : "neo_srvs2",
+					"targetIndexes" : 
+					[
+						0,
+						1,
+						2,
+						3,
+						4,
+						5,
+						6,
+						7,
+						8,
+						9,
+						10,
+						11,
+						12,
+						13,
+						14,
+						15,
+						16,
+						17
+					]
+				}
+			],
+			"targets" : 
+			[
+				{
+					"directoryIndex" : 0,
+					"id" : "ament_cmake_python_build_neo_srvs2_egg::@6890427a1f51a3e7e1df",
+					"jsonFile" : "target-ament_cmake_python_build_neo_srvs2_egg-2083dc10d09a8fbf4f3a.json",
+					"name" : "ament_cmake_python_build_neo_srvs2_egg",
+					"projectIndex" : 0
+				},
+				{
+					"directoryIndex" : 0,
+					"id" : "ament_cmake_python_symlink_neo_srvs2::@6890427a1f51a3e7e1df",
+					"jsonFile" : "target-ament_cmake_python_symlink_neo_srvs2-0334beb93257f147b836.json",
+					"name" : "ament_cmake_python_symlink_neo_srvs2",
+					"projectIndex" : 0
+				},
+				{
+					"directoryIndex" : 0,
+					"id" : "neo_srvs2::@6890427a1f51a3e7e1df",
+					"jsonFile" : "target-neo_srvs2-5b889e003bf18e72953f.json",
+					"name" : "neo_srvs2",
+					"projectIndex" : 0
+				},
+				{
+					"directoryIndex" : 0,
+					"id" : "neo_srvs2__cpp::@6890427a1f51a3e7e1df",
+					"jsonFile" : "target-neo_srvs2__cpp-77622afc46ba0240cb13.json",
+					"name" : "neo_srvs2__cpp",
+					"projectIndex" : 0
+				},
+				{
+					"directoryIndex" : 1,
+					"id" : "neo_srvs2__py::@51c788822e2dfe23d984",
+					"jsonFile" : "target-neo_srvs2__py-40ef0a8f379d09654e49.json",
+					"name" : "neo_srvs2__py",
+					"projectIndex" : 0
+				},
+				{
+					"directoryIndex" : 0,
+					"id" : "neo_srvs2__rosidl_generator_c::@6890427a1f51a3e7e1df",
+					"jsonFile" : "target-neo_srvs2__rosidl_generator_c-9c1afc492a16b5c977ef.json",
+					"name" : "neo_srvs2__rosidl_generator_c",
+					"projectIndex" : 0
+				},
+				{
+					"directoryIndex" : 0,
+					"id" : "neo_srvs2__rosidl_generator_py::@6890427a1f51a3e7e1df",
+					"jsonFile" : "target-neo_srvs2__rosidl_generator_py-4f3c1f8f4043b5a4b09b.json",
+					"name" : "neo_srvs2__rosidl_generator_py",
+					"projectIndex" : 0
+				},
+				{
+					"directoryIndex" : 0,
+					"id" : "neo_srvs2__rosidl_typesupport_c::@6890427a1f51a3e7e1df",
+					"jsonFile" : "target-neo_srvs2__rosidl_typesupport_c-d7d78988c631ab5ea1f0.json",
+					"name" : "neo_srvs2__rosidl_typesupport_c",
+					"projectIndex" : 0
+				},
+				{
+					"directoryIndex" : 0,
+					"id" : "neo_srvs2__rosidl_typesupport_c__pyext::@6890427a1f51a3e7e1df",
+					"jsonFile" : "target-neo_srvs2__rosidl_typesupport_c__pyext-1eb3aac317b1ddcf978e.json",
+					"name" : "neo_srvs2__rosidl_typesupport_c__pyext",
+					"projectIndex" : 0
+				},
+				{
+					"directoryIndex" : 0,
+					"id" : "neo_srvs2__rosidl_typesupport_cpp::@6890427a1f51a3e7e1df",
+					"jsonFile" : "target-neo_srvs2__rosidl_typesupport_cpp-e1930bf1049cfa0193e0.json",
+					"name" : "neo_srvs2__rosidl_typesupport_cpp",
+					"projectIndex" : 0
+				},
+				{
+					"directoryIndex" : 0,
+					"id" : "neo_srvs2__rosidl_typesupport_fastrtps_c::@6890427a1f51a3e7e1df",
+					"jsonFile" : "target-neo_srvs2__rosidl_typesupport_fastrtps_c-9fc63ca9dd4dc2e2dfd1.json",
+					"name" : "neo_srvs2__rosidl_typesupport_fastrtps_c",
+					"projectIndex" : 0
+				},
+				{
+					"directoryIndex" : 0,
+					"id" : "neo_srvs2__rosidl_typesupport_fastrtps_c__pyext::@6890427a1f51a3e7e1df",
+					"jsonFile" : "target-neo_srvs2__rosidl_typesupport_fastrtps_c__pyext-a5590e2a71e12c0cfb48.json",
+					"name" : "neo_srvs2__rosidl_typesupport_fastrtps_c__pyext",
+					"projectIndex" : 0
+				},
+				{
+					"directoryIndex" : 0,
+					"id" : "neo_srvs2__rosidl_typesupport_fastrtps_cpp::@6890427a1f51a3e7e1df",
+					"jsonFile" : "target-neo_srvs2__rosidl_typesupport_fastrtps_cpp-d7fad40efe5e70f07fb8.json",
+					"name" : "neo_srvs2__rosidl_typesupport_fastrtps_cpp",
+					"projectIndex" : 0
+				},
+				{
+					"directoryIndex" : 0,
+					"id" : "neo_srvs2__rosidl_typesupport_introspection_c::@6890427a1f51a3e7e1df",
+					"jsonFile" : "target-neo_srvs2__rosidl_typesupport_introspection_c-b8f5668af3eaf7db57de.json",
+					"name" : "neo_srvs2__rosidl_typesupport_introspection_c",
+					"projectIndex" : 0
+				},
+				{
+					"directoryIndex" : 0,
+					"id" : "neo_srvs2__rosidl_typesupport_introspection_c__pyext::@6890427a1f51a3e7e1df",
+					"jsonFile" : "target-neo_srvs2__rosidl_typesupport_introspection_c__pyext-f58861204ccc84e62e66.json",
+					"name" : "neo_srvs2__rosidl_typesupport_introspection_c__pyext",
+					"projectIndex" : 0
+				},
+				{
+					"directoryIndex" : 0,
+					"id" : "neo_srvs2__rosidl_typesupport_introspection_cpp::@6890427a1f51a3e7e1df",
+					"jsonFile" : "target-neo_srvs2__rosidl_typesupport_introspection_cpp-95b0187e6df32a23096c.json",
+					"name" : "neo_srvs2__rosidl_typesupport_introspection_cpp",
+					"projectIndex" : 0
+				},
+				{
+					"directoryIndex" : 0,
+					"id" : "neo_srvs2_uninstall::@6890427a1f51a3e7e1df",
+					"jsonFile" : "target-neo_srvs2_uninstall-43781d00bc15c7f11cd5.json",
+					"name" : "neo_srvs2_uninstall",
+					"projectIndex" : 0
+				},
+				{
+					"directoryIndex" : 0,
+					"id" : "uninstall::@6890427a1f51a3e7e1df",
+					"jsonFile" : "target-uninstall-f4d6c66400d4c349ffa5.json",
+					"name" : "uninstall",
+					"projectIndex" : 0
+				}
+			]
+		}
+	],
+	"kind" : "codemodel",
+	"paths" : 
+	{
+		"build" : "/home/super/neobotix_workspace/build/neo_srvs2",
+		"source" : "/home/super/neobotix_workspace/src/neo_srvs2"
+	},
+	"version" : 
+	{
+		"major" : 2,
+		"minor" : 3
+	}
+}

@@ -1,0 +1,1 @@
+/home/super/neobotix_workspace/build/neo_msgs2/rosidl_typesupport_introspection_c/neo_msgs2/msg/detail/emergency_stop_state__rosidl_typesupport_introspection_c.h

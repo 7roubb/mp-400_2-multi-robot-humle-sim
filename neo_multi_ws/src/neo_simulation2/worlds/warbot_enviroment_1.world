@@ -1,0 +1,2692 @@
+<?xml version="1.0" ?>
+<sdf version="1.6">
+  <world name="warbot_enviroment">
+
+    <!-- PHYSICS SETTINGS (similar style to your working worlds) -->
+    <physics name="default_physics" default="0" type="ode">
+      <max_step_size>0.01</max_step_size>
+      <real_time_factor>1</real_time_factor>
+      <real_time_update_rate>100</real_time_update_rate>
+      <ode>
+        <solver>
+          <type>quick</type>
+          <iters>100</iters>
+          <sor>1.0</sor>
+        </solver>
+        <constraints>
+          <cfm>0</cfm>
+          <erp>0.5</erp>
+          <contact_max_correcting_vel>1000</contact_max_correcting_vel>
+          <contact_surface_layer>0</contact_surface_layer>
+        </constraints>
+      </ode>
+    </physics>
+
+    <!-- SCENE (clear + bright) -->
+    <scene>
+      <ambient>0.65 0.65 0.65 1</ambient>
+      <background>0.82 0.84 0.86 1</background>
+      <shadows>0</shadows>
+      <grid>false</grid>
+      <origin_visual>false</origin_visual>
+    </scene>
+
+    <!-- LIGHT -->
+    <include>
+      <uri>model://sun</uri>
+    </include>
+
+    <!-- GROUND PLANE -->
+    <model name="ground_plane">
+      <static>true</static>
+      <link name="link">
+        <collision name="collision">
+          <geometry>
+            <plane>
+              <normal>0 0 1</normal>
+              <size>80 80</size>
+            </plane>
+          </geometry>
+        </collision>
+        <visual name="visual">
+          <geometry>
+            <plane>
+              <normal>0 0 1</normal>
+              <size>80 80</size>
+            </plane>
+          </geometry>
+          <material>
+            <script>
+              <uri>file://media/materials/scripts/gazebo.material</uri>
+              <name>Gazebo/Grey</name>
+            </script>
+          </material>
+        </visual>
+      </link>
+    </model>
+
+    <!-- ==========================================================
+         OUTER WALLS (30m x 30m) - DUAL COLOR (like your good world)
+         inner at 14.9, outer at 15.1, height 4m
+         ========================================================== -->
+    <model name="wall_north_inner">
+      <static>true</static> <pose>0 14.9 2 0 0 0</pose>
+      <link name="link">
+        <collision name="c"><geometry><box><size>30 0.2 4</size></box></geometry></collision>
+        <visual name="v"><geometry><box><size>30 0.2 4</size></box></geometry>
+          <material><script><uri>file://media/materials/scripts/gazebo.material</uri><name>Gazebo/White</name></script></material>
+        </visual>
+      </link>
+    </model>
+    <model name="wall_north_outer">
+      <static>true</static> <pose>0 15.1 2 0 0 0</pose>
+      <link name="link">
+        <collision name="c"><geometry><box><size>30 0.2 4</size></box></geometry></collision>
+        <visual name="v"><geometry><box><size>30 0.2 4</size></box></geometry>
+          <material><script><uri>file://media/materials/scripts/gazebo.material</uri><name>Gazebo/Black</name></script></material>
+        </visual>
+      </link>
+    </model>
+
+    <model name="wall_south_inner">
+      <static>true</static> <pose>0 -14.9 2 0 0 0</pose>
+      <link name="link">
+        <collision name="c"><geometry><box><size>30 0.2 4</size></box></geometry></collision>
+        <visual name="v"><geometry><box><size>30 0.2 4</size></box></geometry>
+          <material><script><uri>file://media/materials/scripts/gazebo.material</uri><name>Gazebo/White</name></script></material>
+        </visual>
+      </link>
+    </model>
+    <model name="wall_south_outer">
+      <static>true</static> <pose>0 -15.1 2 0 0 0</pose>
+      <link name="link">
+        <collision name="c"><geometry><box><size>30 0.2 4</size></box></geometry></collision>
+        <visual name="v"><geometry><box><size>30 0.2 4</size></box></geometry>
+          <material><script><uri>file://media/materials/scripts/gazebo.material</uri><name>Gazebo/Black</name></script></material>
+        </visual>
+      </link>
+    </model>
+
+    <model name="wall_east_inner">
+      <static>true</static> <pose>14.9 0 2 0 0 0</pose>
+      <link name="link">
+        <collision name="c"><geometry><box><size>0.2 30 4</size></box></geometry></collision>
+        <visual name="v"><geometry><box><size>0.2 30 4</size></box></geometry>
+          <material><script><uri>file://media/materials/scripts/gazebo.material</uri><name>Gazebo/White</name></script></material>
+        </visual>
+      </link>
+    </model>
+    <model name="wall_east_outer">
+      <static>true</static> <pose>15.1 0 2 0 0 0</pose>
+      <link name="link">
+        <collision name="c"><geometry><box><size>0.2 30 4</size></box></geometry></collision>
+        <visual name="v"><geometry><box><size>0.2 30 4</size></box></geometry>
+          <material><script><uri>file://media/materials/scripts/gazebo.material</uri><name>Gazebo/Black</name></script></material>
+        </visual>
+      </link>
+    </model>
+
+    <model name="wall_west_inner">
+      <static>true</static> <pose>-14.9 0 2 0 0 0</pose>
+      <link name="link">
+        <collision name="c"><geometry><box><size>0.2 30 4</size></box></geometry></collision>
+        <visual name="v"><geometry><box><size>0.2 30 4</size></box></geometry>
+          <material><script><uri>file://media/materials/scripts/gazebo.material</uri><name>Gazebo/White</name></script></material>
+        </visual>
+      </link>
+    </model>
+    <model name="wall_west_outer">
+      <static>true</static> <pose>-15.1 0 2 0 0 0</pose>
+      <link name="link">
+        <collision name="c"><geometry><box><size>0.2 30 4</size></box></geometry></collision>
+        <visual name="v"><geometry><box><size>0.2 30 4</size></box></geometry>
+          <material><script><uri>file://media/materials/scripts/gazebo.material</uri><name>Gazebo/Black</name></script></material>
+        </visual>
+      </link>
+    </model>
+
+
+    <!-- WAREBOT painted sign on wall -->
+    <model name="warbot_on_wall_n">
+      <static>true</static>
+      <pose>0 14.78 1.0 0 0 0</pose>
+
+      <link name="s1">
+        <pose>-6.8 0 0.6 0 0 0</pose>
+        <visual name="v">
+          <geometry><box><size>0.2 0.010 1.2</size></box></geometry>
+          <material>
+            <script>
+              <uri>file://media/materials/scripts/gazebo.material</uri>
+              <name>Gazebo/Blue</name>
+            </script>
+          </material>
+        </visual>
+      </link>
+      <link name="s2">
+        <pose>-6.0 0 0.6 0 0 0</pose>
+        <visual name="v">
+          <geometry><box><size>0.2 0.010 1.2</size></box></geometry>
+          <material>
+            <script>
+              <uri>file://media/materials/scripts/gazebo.material</uri>
+              <name>Gazebo/Blue</name>
+            </script>
+          </material>
+        </visual>
+      </link>
+      <link name="s3">
+        <pose>-6.3999999999999995 0 0.1 0 0 0</pose>
+        <visual name="v">
+          <geometry><box><size>1.0 0.010 0.18</size></box></geometry>
+          <material>
+            <script>
+              <uri>file://media/materials/scripts/gazebo.material</uri>
+              <name>Gazebo/Blue</name>
+            </script>
+          </material>
+        </visual>
+      </link>
+      <link name="s4">
+        <pose>-5.1 0 0.6 0 0 0</pose>
+        <visual name="v">
+          <geometry><box><size>0.2 0.010 1.2</size></box></geometry>
+          <material>
+            <script>
+              <uri>file://media/materials/scripts/gazebo.material</uri>
+              <name>Gazebo/Blue</name>
+            </script>
+          </material>
+        </visual>
+      </link>
+      <link name="s5">
+        <pose>-4.3 0 0.6 0 0 0</pose>
+        <visual name="v">
+          <geometry><box><size>0.2 0.010 1.2</size></box></geometry>
+          <material>
+            <script>
+              <uri>file://media/materials/scripts/gazebo.material</uri>
+              <name>Gazebo/Blue</name>
+            </script>
+          </material>
+        </visual>
+      </link>
+      <link name="s6">
+        <pose>-4.699999999999999 0 1.05 0 0 0</pose>
+        <visual name="v">
+          <geometry><box><size>1.0 0.010 0.18</size></box></geometry>
+          <material>
+            <script>
+              <uri>file://media/materials/scripts/gazebo.material</uri>
+              <name>Gazebo/Blue</name>
+            </script>
+          </material>
+        </visual>
+      </link>
+      <link name="s7">
+        <pose>-4.699999999999999 0 0.6 0 0 0</pose>
+        <visual name="v">
+          <geometry><box><size>0.8 0.010 0.18</size></box></geometry>
+          <material>
+            <script>
+              <uri>file://media/materials/scripts/gazebo.material</uri>
+              <name>Gazebo/Blue</name>
+            </script>
+          </material>
+        </visual>
+      </link>
+      <link name="s8">
+        <pose>-3.4 0 0.6 0 0 0</pose>
+        <visual name="v">
+          <geometry><box><size>0.2 0.010 1.2</size></box></geometry>
+          <material>
+            <script>
+              <uri>file://media/materials/scripts/gazebo.material</uri>
+              <name>Gazebo/Blue</name>
+            </script>
+          </material>
+        </visual>
+      </link>
+      <link name="s9">
+        <pose>-3.0 0 1.05 0 0 0</pose>
+        <visual name="v">
+          <geometry><box><size>0.85 0.010 0.18</size></box></geometry>
+          <material>
+            <script>
+              <uri>file://media/materials/scripts/gazebo.material</uri>
+              <name>Gazebo/Blue</name>
+            </script>
+          </material>
+        </visual>
+      </link>
+      <link name="s10">
+        <pose>-2.5999999999999996 0 0.8 0 0 0</pose>
+        <visual name="v">
+          <geometry><box><size>0.2 0.010 0.65</size></box></geometry>
+          <material>
+            <script>
+              <uri>file://media/materials/scripts/gazebo.material</uri>
+              <name>Gazebo/Blue</name>
+            </script>
+          </material>
+        </visual>
+      </link>
+      <link name="s11">
+        <pose>-2.98 0 0.6 0 0 0</pose>
+        <visual name="v">
+          <geometry><box><size>0.8 0.010 0.18</size></box></geometry>
+          <material>
+            <script>
+              <uri>file://media/materials/scripts/gazebo.material</uri>
+              <name>Gazebo/Blue</name>
+            </script>
+          </material>
+        </visual>
+      </link>
+      <link name="s12">
+        <pose>-2.62 0 0.2 0 0 0</pose>
+        <visual name="v">
+          <geometry><box><size>0.2 0.010 0.7</size></box></geometry>
+          <material>
+            <script>
+              <uri>file://media/materials/scripts/gazebo.material</uri>
+              <name>Gazebo/Blue</name>
+            </script>
+          </material>
+        </visual>
+      </link>
+      <link name="s13">
+        <pose>-1.7000000000000002 0 0.6 0 0 0</pose>
+        <visual name="v">
+          <geometry><box><size>0.2 0.010 1.2</size></box></geometry>
+          <material>
+            <script>
+              <uri>file://media/materials/scripts/gazebo.material</uri>
+              <name>Gazebo/Blue</name>
+            </script>
+          </material>
+        </visual>
+      </link>
+      <link name="s14">
+        <pose>-1.2500000000000002 0 1.05 0 0 0</pose>
+        <visual name="v">
+          <geometry><box><size>1.0 0.010 0.18</size></box></geometry>
+          <material>
+            <script>
+              <uri>file://media/materials/scripts/gazebo.material</uri>
+              <name>Gazebo/Blue</name>
+            </script>
+          </material>
+        </visual>
+      </link>
+      <link name="s15">
+        <pose>-1.3000000000000003 0 0.6 0 0 0</pose>
+        <visual name="v">
+          <geometry><box><size>0.8 0.010 0.18</size></box></geometry>
+          <material>
+            <script>
+              <uri>file://media/materials/scripts/gazebo.material</uri>
+              <name>Gazebo/Blue</name>
+            </script>
+          </material>
+        </visual>
+      </link>
+      <link name="s16">
+        <pose>-1.2500000000000002 0 0.15 0 0 0</pose>
+        <visual name="v">
+          <geometry><box><size>1.0 0.010 0.18</size></box></geometry>
+          <material>
+            <script>
+              <uri>file://media/materials/scripts/gazebo.material</uri>
+              <name>Gazebo/Blue</name>
+            </script>
+          </material>
+        </visual>
+      </link>
+      <link name="s17">
+        <pose>0.0 0 0.6 0 0 0</pose>
+        <visual name="v">
+          <geometry><box><size>0.2 0.010 1.2</size></box></geometry>
+          <material>
+            <script>
+              <uri>file://media/materials/scripts/gazebo.material</uri>
+              <name>Gazebo/Blue</name>
+            </script>
+          </material>
+        </visual>
+      </link>
+      <link name="s18">
+        <pose>0.45 0 1.05 0 0 0</pose>
+        <visual name="v">
+          <geometry><box><size>0.8 0.010 0.18</size></box></geometry>
+          <material>
+            <script>
+              <uri>file://media/materials/scripts/gazebo.material</uri>
+              <name>Gazebo/Blue</name>
+            </script>
+          </material>
+        </visual>
+      </link>
+      <link name="s19">
+        <pose>0.45 0 0.6 0 0 0</pose>
+        <visual name="v">
+          <geometry><box><size>0.8 0.010 0.18</size></box></geometry>
+          <material>
+            <script>
+              <uri>file://media/materials/scripts/gazebo.material</uri>
+              <name>Gazebo/Blue</name>
+            </script>
+          </material>
+        </visual>
+      </link>
+      <link name="s20">
+        <pose>0.45 0 0.15 0 0 0</pose>
+        <visual name="v">
+          <geometry><box><size>0.8 0.010 0.18</size></box></geometry>
+          <material>
+            <script>
+              <uri>file://media/materials/scripts/gazebo.material</uri>
+              <name>Gazebo/Blue</name>
+            </script>
+          </material>
+        </visual>
+      </link>
+      <link name="s21">
+        <pose>0.8 0 0.8 0 0 0</pose>
+        <visual name="v">
+          <geometry><box><size>0.2 0.010 0.55</size></box></geometry>
+          <material>
+            <script>
+              <uri>file://media/materials/scripts/gazebo.material</uri>
+              <name>Gazebo/Blue</name>
+            </script>
+          </material>
+        </visual>
+      </link>
+      <link name="s22">
+        <pose>0.8 0 0.35 0 0 0</pose>
+        <visual name="v">
+          <geometry><box><size>0.2 0.010 0.55</size></box></geometry>
+          <material>
+            <script>
+              <uri>file://media/materials/scripts/gazebo.material</uri>
+              <name>Gazebo/Blue</name>
+            </script>
+          </material>
+        </visual>
+      </link>
+      <link name="s23">
+        <pose>1.7000000000000002 0 0.6 0 0 0</pose>
+        <visual name="v">
+          <geometry><box><size>0.2 0.010 1.2</size></box></geometry>
+          <material>
+            <script>
+              <uri>file://media/materials/scripts/gazebo.material</uri>
+              <name>Gazebo/Blue</name>
+            </script>
+          </material>
+        </visual>
+      </link>
+      <link name="s24">
+        <pose>2.5 0 0.6 0 0 0</pose>
+        <visual name="v">
+          <geometry><box><size>0.2 0.010 1.2</size></box></geometry>
+          <material>
+            <script>
+              <uri>file://media/materials/scripts/gazebo.material</uri>
+              <name>Gazebo/Blue</name>
+            </script>
+          </material>
+        </visual>
+      </link>
+      <link name="s25">
+        <pose>2.1 0 1.05 0 0 0</pose>
+        <visual name="v">
+          <geometry><box><size>0.8 0.010 0.18</size></box></geometry>
+          <material>
+            <script>
+              <uri>file://media/materials/scripts/gazebo.material</uri>
+              <name>Gazebo/Blue</name>
+            </script>
+          </material>
+        </visual>
+      </link>
+      <link name="s26">
+        <pose>2.1 0 0.15 0 0 0</pose>
+        <visual name="v">
+          <geometry><box><size>0.8 0.010 0.18</size></box></geometry>
+          <material>
+            <script>
+              <uri>file://media/materials/scripts/gazebo.material</uri>
+              <name>Gazebo/Blue</name>
+            </script>
+          </material>
+        </visual>
+      </link>
+      <link name="s27">
+        <pose>3.7999999999999994 0 1.05 0 0 0</pose>
+        <visual name="v">
+          <geometry><box><size>1.15 0.010 0.18</size></box></geometry>
+          <material>
+            <script>
+              <uri>file://media/materials/scripts/gazebo.material</uri>
+              <name>Gazebo/Blue</name>
+            </script>
+          </material>
+        </visual>
+      </link>
+      <link name="s28">
+        <pose>3.7999999999999994 0 0.6 0 0 0</pose>
+        <visual name="v">
+          <geometry><box><size>0.2 0.010 1.2</size></box></geometry>
+          <material>
+            <script>
+              <uri>file://media/materials/scripts/gazebo.material</uri>
+              <name>Gazebo/Blue</name>
+            </script>
+          </material>
+        </visual>
+      </link>
+    </model>
+
+
+    <!-- WAREBOT painted sign on wall -->
+    <model name="warbot_on_wall_s">
+      <static>true</static>
+      <pose>0 -14.78 1.0 0 0 0</pose>
+
+      <link name="s1">
+        <pose>-6.8 0 0.6 0 0 0</pose>
+        <visual name="v">
+          <geometry><box><size>0.2 0.010 1.2</size></box></geometry>
+          <material>
+            <script>
+              <uri>file://media/materials/scripts/gazebo.material</uri>
+              <name>Gazebo/Blue</name>
+            </script>
+          </material>
+        </visual>
+      </link>
+      <link name="s2">
+        <pose>-6.0 0 0.6 0 0 0</pose>
+        <visual name="v">
+          <geometry><box><size>0.2 0.010 1.2</size></box></geometry>
+          <material>
+            <script>
+              <uri>file://media/materials/scripts/gazebo.material</uri>
+              <name>Gazebo/Blue</name>
+            </script>
+          </material>
+        </visual>
+      </link>
+      <link name="s3">
+        <pose>-6.3999999999999995 0 0.1 0 0 0</pose>
+        <visual name="v">
+          <geometry><box><size>1.0 0.010 0.18</size></box></geometry>
+          <material>
+            <script>
+              <uri>file://media/materials/scripts/gazebo.material</uri>
+              <name>Gazebo/Blue</name>
+            </script>
+          </material>
+        </visual>
+      </link>
+      <link name="s4">
+        <pose>-5.1 0 0.6 0 0 0</pose>
+        <visual name="v">
+          <geometry><box><size>0.2 0.010 1.2</size></box></geometry>
+          <material>
+            <script>
+              <uri>file://media/materials/scripts/gazebo.material</uri>
+              <name>Gazebo/Blue</name>
+            </script>
+          </material>
+        </visual>
+      </link>
+      <link name="s5">
+        <pose>-4.3 0 0.6 0 0 0</pose>
+        <visual name="v">
+          <geometry><box><size>0.2 0.010 1.2</size></box></geometry>
+          <material>
+            <script>
+              <uri>file://media/materials/scripts/gazebo.material</uri>
+              <name>Gazebo/Blue</name>
+            </script>
+          </material>
+        </visual>
+      </link>
+      <link name="s6">
+        <pose>-4.699999999999999 0 1.05 0 0 0</pose>
+        <visual name="v">
+          <geometry><box><size>1.0 0.010 0.18</size></box></geometry>
+          <material>
+            <script>
+              <uri>file://media/materials/scripts/gazebo.material</uri>
+              <name>Gazebo/Blue</name>
+            </script>
+          </material>
+        </visual>
+      </link>
+      <link name="s7">
+        <pose>-4.699999999999999 0 0.6 0 0 0</pose>
+        <visual name="v">
+          <geometry><box><size>0.8 0.010 0.18</size></box></geometry>
+          <material>
+            <script>
+              <uri>file://media/materials/scripts/gazebo.material</uri>
+              <name>Gazebo/Blue</name>
+            </script>
+          </material>
+        </visual>
+      </link>
+      <link name="s8">
+        <pose>-3.4 0 0.6 0 0 0</pose>
+        <visual name="v">
+          <geometry><box><size>0.2 0.010 1.2</size></box></geometry>
+          <material>
+            <script>
+              <uri>file://media/materials/scripts/gazebo.material</uri>
+              <name>Gazebo/Blue</name>
+            </script>
+          </material>
+        </visual>
+      </link>
+      <link name="s9">
+        <pose>-3.0 0 1.05 0 0 0</pose>
+        <visual name="v">
+          <geometry><box><size>0.85 0.010 0.18</size></box></geometry>
+          <material>
+            <script>
+              <uri>file://media/materials/scripts/gazebo.material</uri>
+              <name>Gazebo/Blue</name>
+            </script>
+          </material>
+        </visual>
+      </link>
+      <link name="s10">
+        <pose>-2.5999999999999996 0 0.8 0 0 0</pose>
+        <visual name="v">
+          <geometry><box><size>0.2 0.010 0.65</size></box></geometry>
+          <material>
+            <script>
+              <uri>file://media/materials/scripts/gazebo.material</uri>
+              <name>Gazebo/Blue</name>
+            </script>
+          </material>
+        </visual>
+      </link>
+      <link name="s11">
+        <pose>-2.98 0 0.6 0 0 0</pose>
+        <visual name="v">
+          <geometry><box><size>0.8 0.010 0.18</size></box></geometry>
+          <material>
+            <script>
+              <uri>file://media/materials/scripts/gazebo.material</uri>
+              <name>Gazebo/Blue</name>
+            </script>
+          </material>
+        </visual>
+      </link>
+      <link name="s12">
+        <pose>-2.62 0 0.2 0 0 0</pose>
+        <visual name="v">
+          <geometry><box><size>0.2 0.010 0.7</size></box></geometry>
+          <material>
+            <script>
+              <uri>file://media/materials/scripts/gazebo.material</uri>
+              <name>Gazebo/Blue</name>
+            </script>
+          </material>
+        </visual>
+      </link>
+      <link name="s13">
+        <pose>-1.7000000000000002 0 0.6 0 0 0</pose>
+        <visual name="v">
+          <geometry><box><size>0.2 0.010 1.2</size></box></geometry>
+          <material>
+            <script>
+              <uri>file://media/materials/scripts/gazebo.material</uri>
+              <name>Gazebo/Blue</name>
+            </script>
+          </material>
+        </visual>
+      </link>
+      <link name="s14">
+        <pose>-1.2500000000000002 0 1.05 0 0 0</pose>
+        <visual name="v">
+          <geometry><box><size>1.0 0.010 0.18</size></box></geometry>
+          <material>
+            <script>
+              <uri>file://media/materials/scripts/gazebo.material</uri>
+              <name>Gazebo/Blue</name>
+            </script>
+          </material>
+        </visual>
+      </link>
+      <link name="s15">
+        <pose>-1.3000000000000003 0 0.6 0 0 0</pose>
+        <visual name="v">
+          <geometry><box><size>0.8 0.010 0.18</size></box></geometry>
+          <material>
+            <script>
+              <uri>file://media/materials/scripts/gazebo.material</uri>
+              <name>Gazebo/Blue</name>
+            </script>
+          </material>
+        </visual>
+      </link>
+      <link name="s16">
+        <pose>-1.2500000000000002 0 0.15 0 0 0</pose>
+        <visual name="v">
+          <geometry><box><size>1.0 0.010 0.18</size></box></geometry>
+          <material>
+            <script>
+              <uri>file://media/materials/scripts/gazebo.material</uri>
+              <name>Gazebo/Blue</name>
+            </script>
+          </material>
+        </visual>
+      </link>
+      <link name="s17">
+        <pose>0.0 0 0.6 0 0 0</pose>
+        <visual name="v">
+          <geometry><box><size>0.2 0.010 1.2</size></box></geometry>
+          <material>
+            <script>
+              <uri>file://media/materials/scripts/gazebo.material</uri>
+              <name>Gazebo/Blue</name>
+            </script>
+          </material>
+        </visual>
+      </link>
+      <link name="s18">
+        <pose>0.45 0 1.05 0 0 0</pose>
+        <visual name="v">
+          <geometry><box><size>0.8 0.010 0.18</size></box></geometry>
+          <material>
+            <script>
+              <uri>file://media/materials/scripts/gazebo.material</uri>
+              <name>Gazebo/Blue</name>
+            </script>
+          </material>
+        </visual>
+      </link>
+      <link name="s19">
+        <pose>0.45 0 0.6 0 0 0</pose>
+        <visual name="v">
+          <geometry><box><size>0.8 0.010 0.18</size></box></geometry>
+          <material>
+            <script>
+              <uri>file://media/materials/scripts/gazebo.material</uri>
+              <name>Gazebo/Blue</name>
+            </script>
+          </material>
+        </visual>
+      </link>
+      <link name="s20">
+        <pose>0.45 0 0.15 0 0 0</pose>
+        <visual name="v">
+          <geometry><box><size>0.8 0.010 0.18</size></box></geometry>
+          <material>
+            <script>
+              <uri>file://media/materials/scripts/gazebo.material</uri>
+              <name>Gazebo/Blue</name>
+            </script>
+          </material>
+        </visual>
+      </link>
+      <link name="s21">
+        <pose>0.8 0 0.8 0 0 0</pose>
+        <visual name="v">
+          <geometry><box><size>0.2 0.010 0.55</size></box></geometry>
+          <material>
+            <script>
+              <uri>file://media/materials/scripts/gazebo.material</uri>
+              <name>Gazebo/Blue</name>
+            </script>
+          </material>
+        </visual>
+      </link>
+      <link name="s22">
+        <pose>0.8 0 0.35 0 0 0</pose>
+        <visual name="v">
+          <geometry><box><size>0.2 0.010 0.55</size></box></geometry>
+          <material>
+            <script>
+              <uri>file://media/materials/scripts/gazebo.material</uri>
+              <name>Gazebo/Blue</name>
+            </script>
+          </material>
+        </visual>
+      </link>
+      <link name="s23">
+        <pose>1.7000000000000002 0 0.6 0 0 0</pose>
+        <visual name="v">
+          <geometry><box><size>0.2 0.010 1.2</size></box></geometry>
+          <material>
+            <script>
+              <uri>file://media/materials/scripts/gazebo.material</uri>
+              <name>Gazebo/Blue</name>
+            </script>
+          </material>
+        </visual>
+      </link>
+      <link name="s24">
+        <pose>2.5 0 0.6 0 0 0</pose>
+        <visual name="v">
+          <geometry><box><size>0.2 0.010 1.2</size></box></geometry>
+          <material>
+            <script>
+              <uri>file://media/materials/scripts/gazebo.material</uri>
+              <name>Gazebo/Blue</name>
+            </script>
+          </material>
+        </visual>
+      </link>
+      <link name="s25">
+        <pose>2.1 0 1.05 0 0 0</pose>
+        <visual name="v">
+          <geometry><box><size>0.8 0.010 0.18</size></box></geometry>
+          <material>
+            <script>
+              <uri>file://media/materials/scripts/gazebo.material</uri>
+              <name>Gazebo/Blue</name>
+            </script>
+          </material>
+        </visual>
+      </link>
+      <link name="s26">
+        <pose>2.1 0 0.15 0 0 0</pose>
+        <visual name="v">
+          <geometry><box><size>0.8 0.010 0.18</size></box></geometry>
+          <material>
+            <script>
+              <uri>file://media/materials/scripts/gazebo.material</uri>
+              <name>Gazebo/Blue</name>
+            </script>
+          </material>
+        </visual>
+      </link>
+      <link name="s27">
+        <pose>3.7999999999999994 0 1.05 0 0 0</pose>
+        <visual name="v">
+          <geometry><box><size>1.15 0.010 0.18</size></box></geometry>
+          <material>
+            <script>
+              <uri>file://media/materials/scripts/gazebo.material</uri>
+              <name>Gazebo/Blue</name>
+            </script>
+          </material>
+        </visual>
+      </link>
+      <link name="s28">
+        <pose>3.7999999999999994 0 0.6 0 0 0</pose>
+        <visual name="v">
+          <geometry><box><size>0.2 0.010 1.2</size></box></geometry>
+          <material>
+            <script>
+              <uri>file://media/materials/scripts/gazebo.material</uri>
+              <name>Gazebo/Blue</name>
+            </script>
+          </material>
+        </visual>
+      </link>
+    </model>
+
+
+    <!-- WAREBOT painted sign on wall -->
+    <model name="warbot_on_wall_e">
+      <static>true</static>
+      <pose>14.78 0 1.0 0 0 1.5708</pose>
+
+      <link name="s1">
+        <pose>-6.8 0 0.6 0 0 0</pose>
+        <visual name="v">
+          <geometry><box><size>0.2 0.010 1.2</size></box></geometry>
+          <material>
+            <script>
+              <uri>file://media/materials/scripts/gazebo.material</uri>
+              <name>Gazebo/Blue</name>
+            </script>
+          </material>
+        </visual>
+      </link>
+      <link name="s2">
+        <pose>-6.0 0 0.6 0 0 0</pose>
+        <visual name="v">
+          <geometry><box><size>0.2 0.010 1.2</size></box></geometry>
+          <material>
+            <script>
+              <uri>file://media/materials/scripts/gazebo.material</uri>
+              <name>Gazebo/Blue</name>
+            </script>
+          </material>
+        </visual>
+      </link>
+      <link name="s3">
+        <pose>-6.3999999999999995 0 0.1 0 0 0</pose>
+        <visual name="v">
+          <geometry><box><size>1.0 0.010 0.18</size></box></geometry>
+          <material>
+            <script>
+              <uri>file://media/materials/scripts/gazebo.material</uri>
+              <name>Gazebo/Blue</name>
+            </script>
+          </material>
+        </visual>
+      </link>
+      <link name="s4">
+        <pose>-5.1 0 0.6 0 0 0</pose>
+        <visual name="v">
+          <geometry><box><size>0.2 0.010 1.2</size></box></geometry>
+          <material>
+            <script>
+              <uri>file://media/materials/scripts/gazebo.material</uri>
+              <name>Gazebo/Blue</name>
+            </script>
+          </material>
+        </visual>
+      </link>
+      <link name="s5">
+        <pose>-4.3 0 0.6 0 0 0</pose>
+        <visual name="v">
+          <geometry><box><size>0.2 0.010 1.2</size></box></geometry>
+          <material>
+            <script>
+              <uri>file://media/materials/scripts/gazebo.material</uri>
+              <name>Gazebo/Blue</name>
+            </script>
+          </material>
+        </visual>
+      </link>
+      <link name="s6">
+        <pose>-4.699999999999999 0 1.05 0 0 0</pose>
+        <visual name="v">
+          <geometry><box><size>1.0 0.010 0.18</size></box></geometry>
+          <material>
+            <script>
+              <uri>file://media/materials/scripts/gazebo.material</uri>
+              <name>Gazebo/Blue</name>
+            </script>
+          </material>
+        </visual>
+      </link>
+      <link name="s7">
+        <pose>-4.699999999999999 0 0.6 0 0 0</pose>
+        <visual name="v">
+          <geometry><box><size>0.8 0.010 0.18</size></box></geometry>
+          <material>
+            <script>
+              <uri>file://media/materials/scripts/gazebo.material</uri>
+              <name>Gazebo/Blue</name>
+            </script>
+          </material>
+        </visual>
+      </link>
+      <link name="s8">
+        <pose>-3.4 0 0.6 0 0 0</pose>
+        <visual name="v">
+          <geometry><box><size>0.2 0.010 1.2</size></box></geometry>
+          <material>
+            <script>
+              <uri>file://media/materials/scripts/gazebo.material</uri>
+              <name>Gazebo/Blue</name>
+            </script>
+          </material>
+        </visual>
+      </link>
+      <link name="s9">
+        <pose>-3.0 0 1.05 0 0 0</pose>
+        <visual name="v">
+          <geometry><box><size>0.85 0.010 0.18</size></box></geometry>
+          <material>
+            <script>
+              <uri>file://media/materials/scripts/gazebo.material</uri>
+              <name>Gazebo/Blue</name>
+            </script>
+          </material>
+        </visual>
+      </link>
+      <link name="s10">
+        <pose>-2.5999999999999996 0 0.8 0 0 0</pose>
+        <visual name="v">
+          <geometry><box><size>0.2 0.010 0.65</size></box></geometry>
+          <material>
+            <script>
+              <uri>file://media/materials/scripts/gazebo.material</uri>
+              <name>Gazebo/Blue</name>
+            </script>
+          </material>
+        </visual>
+      </link>
+      <link name="s11">
+        <pose>-2.98 0 0.6 0 0 0</pose>
+        <visual name="v">
+          <geometry><box><size>0.8 0.010 0.18</size></box></geometry>
+          <material>
+            <script>
+              <uri>file://media/materials/scripts/gazebo.material</uri>
+              <name>Gazebo/Blue</name>
+            </script>
+          </material>
+        </visual>
+      </link>
+      <link name="s12">
+        <pose>-2.62 0 0.2 0 0 0</pose>
+        <visual name="v">
+          <geometry><box><size>0.2 0.010 0.7</size></box></geometry>
+          <material>
+            <script>
+              <uri>file://media/materials/scripts/gazebo.material</uri>
+              <name>Gazebo/Blue</name>
+            </script>
+          </material>
+        </visual>
+      </link>
+      <link name="s13">
+        <pose>-1.7000000000000002 0 0.6 0 0 0</pose>
+        <visual name="v">
+          <geometry><box><size>0.2 0.010 1.2</size></box></geometry>
+          <material>
+            <script>
+              <uri>file://media/materials/scripts/gazebo.material</uri>
+              <name>Gazebo/Blue</name>
+            </script>
+          </material>
+        </visual>
+      </link>
+      <link name="s14">
+        <pose>-1.2500000000000002 0 1.05 0 0 0</pose>
+        <visual name="v">
+          <geometry><box><size>1.0 0.010 0.18</size></box></geometry>
+          <material>
+            <script>
+              <uri>file://media/materials/scripts/gazebo.material</uri>
+              <name>Gazebo/Blue</name>
+            </script>
+          </material>
+        </visual>
+      </link>
+      <link name="s15">
+        <pose>-1.3000000000000003 0 0.6 0 0 0</pose>
+        <visual name="v">
+          <geometry><box><size>0.8 0.010 0.18</size></box></geometry>
+          <material>
+            <script>
+              <uri>file://media/materials/scripts/gazebo.material</uri>
+              <name>Gazebo/Blue</name>
+            </script>
+          </material>
+        </visual>
+      </link>
+      <link name="s16">
+        <pose>-1.2500000000000002 0 0.15 0 0 0</pose>
+        <visual name="v">
+          <geometry><box><size>1.0 0.010 0.18</size></box></geometry>
+          <material>
+            <script>
+              <uri>file://media/materials/scripts/gazebo.material</uri>
+              <name>Gazebo/Blue</name>
+            </script>
+          </material>
+        </visual>
+      </link>
+      <link name="s17">
+        <pose>0.0 0 0.6 0 0 0</pose>
+        <visual name="v">
+          <geometry><box><size>0.2 0.010 1.2</size></box></geometry>
+          <material>
+            <script>
+              <uri>file://media/materials/scripts/gazebo.material</uri>
+              <name>Gazebo/Blue</name>
+            </script>
+          </material>
+        </visual>
+      </link>
+      <link name="s18">
+        <pose>0.45 0 1.05 0 0 0</pose>
+        <visual name="v">
+          <geometry><box><size>0.8 0.010 0.18</size></box></geometry>
+          <material>
+            <script>
+              <uri>file://media/materials/scripts/gazebo.material</uri>
+              <name>Gazebo/Blue</name>
+            </script>
+          </material>
+        </visual>
+      </link>
+      <link name="s19">
+        <pose>0.45 0 0.6 0 0 0</pose>
+        <visual name="v">
+          <geometry><box><size>0.8 0.010 0.18</size></box></geometry>
+          <material>
+            <script>
+              <uri>file://media/materials/scripts/gazebo.material</uri>
+              <name>Gazebo/Blue</name>
+            </script>
+          </material>
+        </visual>
+      </link>
+      <link name="s20">
+        <pose>0.45 0 0.15 0 0 0</pose>
+        <visual name="v">
+          <geometry><box><size>0.8 0.010 0.18</size></box></geometry>
+          <material>
+            <script>
+              <uri>file://media/materials/scripts/gazebo.material</uri>
+              <name>Gazebo/Blue</name>
+            </script>
+          </material>
+        </visual>
+      </link>
+      <link name="s21">
+        <pose>0.8 0 0.8 0 0 0</pose>
+        <visual name="v">
+          <geometry><box><size>0.2 0.010 0.55</size></box></geometry>
+          <material>
+            <script>
+              <uri>file://media/materials/scripts/gazebo.material</uri>
+              <name>Gazebo/Blue</name>
+            </script>
+          </material>
+        </visual>
+      </link>
+      <link name="s22">
+        <pose>0.8 0 0.35 0 0 0</pose>
+        <visual name="v">
+          <geometry><box><size>0.2 0.010 0.55</size></box></geometry>
+          <material>
+            <script>
+              <uri>file://media/materials/scripts/gazebo.material</uri>
+              <name>Gazebo/Blue</name>
+            </script>
+          </material>
+        </visual>
+      </link>
+      <link name="s23">
+        <pose>1.7000000000000002 0 0.6 0 0 0</pose>
+        <visual name="v">
+          <geometry><box><size>0.2 0.010 1.2</size></box></geometry>
+          <material>
+            <script>
+              <uri>file://media/materials/scripts/gazebo.material</uri>
+              <name>Gazebo/Blue</name>
+            </script>
+          </material>
+        </visual>
+      </link>
+      <link name="s24">
+        <pose>2.5 0 0.6 0 0 0</pose>
+        <visual name="v">
+          <geometry><box><size>0.2 0.010 1.2</size></box></geometry>
+          <material>
+            <script>
+              <uri>file://media/materials/scripts/gazebo.material</uri>
+              <name>Gazebo/Blue</name>
+            </script>
+          </material>
+        </visual>
+      </link>
+      <link name="s25">
+        <pose>2.1 0 1.05 0 0 0</pose>
+        <visual name="v">
+          <geometry><box><size>0.8 0.010 0.18</size></box></geometry>
+          <material>
+            <script>
+              <uri>file://media/materials/scripts/gazebo.material</uri>
+              <name>Gazebo/Blue</name>
+            </script>
+          </material>
+        </visual>
+      </link>
+      <link name="s26">
+        <pose>2.1 0 0.15 0 0 0</pose>
+        <visual name="v">
+          <geometry><box><size>0.8 0.010 0.18</size></box></geometry>
+          <material>
+            <script>
+              <uri>file://media/materials/scripts/gazebo.material</uri>
+              <name>Gazebo/Blue</name>
+            </script>
+          </material>
+        </visual>
+      </link>
+      <link name="s27">
+        <pose>3.7999999999999994 0 1.05 0 0 0</pose>
+        <visual name="v">
+          <geometry><box><size>1.15 0.010 0.18</size></box></geometry>
+          <material>
+            <script>
+              <uri>file://media/materials/scripts/gazebo.material</uri>
+              <name>Gazebo/Blue</name>
+            </script>
+          </material>
+        </visual>
+      </link>
+      <link name="s28">
+        <pose>3.7999999999999994 0 0.6 0 0 0</pose>
+        <visual name="v">
+          <geometry><box><size>0.2 0.010 1.2</size></box></geometry>
+          <material>
+            <script>
+              <uri>file://media/materials/scripts/gazebo.material</uri>
+              <name>Gazebo/Blue</name>
+            </script>
+          </material>
+        </visual>
+      </link>
+    </model>
+
+
+    <!-- WAREBOT painted sign on wall -->
+    <model name="warbot_on_wall_w">
+      <static>true</static>
+      <pose>-14.78 0 1.0 0 0 1.5708</pose>
+
+      <link name="s1">
+        <pose>-6.8 0 0.6 0 0 0</pose>
+        <visual name="v">
+          <geometry><box><size>0.2 0.010 1.2</size></box></geometry>
+          <material>
+            <script>
+              <uri>file://media/materials/scripts/gazebo.material</uri>
+              <name>Gazebo/Blue</name>
+            </script>
+          </material>
+        </visual>
+      </link>
+      <link name="s2">
+        <pose>-6.0 0 0.6 0 0 0</pose>
+        <visual name="v">
+          <geometry><box><size>0.2 0.010 1.2</size></box></geometry>
+          <material>
+            <script>
+              <uri>file://media/materials/scripts/gazebo.material</uri>
+              <name>Gazebo/Blue</name>
+            </script>
+          </material>
+        </visual>
+      </link>
+      <link name="s3">
+        <pose>-6.3999999999999995 0 0.1 0 0 0</pose>
+        <visual name="v">
+          <geometry><box><size>1.0 0.010 0.18</size></box></geometry>
+          <material>
+            <script>
+              <uri>file://media/materials/scripts/gazebo.material</uri>
+              <name>Gazebo/Blue</name>
+            </script>
+          </material>
+        </visual>
+      </link>
+      <link name="s4">
+        <pose>-5.1 0 0.6 0 0 0</pose>
+        <visual name="v">
+          <geometry><box><size>0.2 0.010 1.2</size></box></geometry>
+          <material>
+            <script>
+              <uri>file://media/materials/scripts/gazebo.material</uri>
+              <name>Gazebo/Blue</name>
+            </script>
+          </material>
+        </visual>
+      </link>
+      <link name="s5">
+        <pose>-4.3 0 0.6 0 0 0</pose>
+        <visual name="v">
+          <geometry><box><size>0.2 0.010 1.2</size></box></geometry>
+          <material>
+            <script>
+              <uri>file://media/materials/scripts/gazebo.material</uri>
+              <name>Gazebo/Blue</name>
+            </script>
+          </material>
+        </visual>
+      </link>
+      <link name="s6">
+        <pose>-4.699999999999999 0 1.05 0 0 0</pose>
+        <visual name="v">
+          <geometry><box><size>1.0 0.010 0.18</size></box></geometry>
+          <material>
+            <script>
+              <uri>file://media/materials/scripts/gazebo.material</uri>
+              <name>Gazebo/Blue</name>
+            </script>
+          </material>
+        </visual>
+      </link>
+      <link name="s7">
+        <pose>-4.699999999999999 0 0.6 0 0 0</pose>
+        <visual name="v">
+          <geometry><box><size>0.8 0.010 0.18</size></box></geometry>
+          <material>
+            <script>
+              <uri>file://media/materials/scripts/gazebo.material</uri>
+              <name>Gazebo/Blue</name>
+            </script>
+          </material>
+        </visual>
+      </link>
+      <link name="s8">
+        <pose>-3.4 0 0.6 0 0 0</pose>
+        <visual name="v">
+          <geometry><box><size>0.2 0.010 1.2</size></box></geometry>
+          <material>
+            <script>
+              <uri>file://media/materials/scripts/gazebo.material</uri>
+              <name>Gazebo/Blue</name>
+            </script>
+          </material>
+        </visual>
+      </link>
+      <link name="s9">
+        <pose>-3.0 0 1.05 0 0 0</pose>
+        <visual name="v">
+          <geometry><box><size>0.85 0.010 0.18</size></box></geometry>
+          <material>
+            <script>
+              <uri>file://media/materials/scripts/gazebo.material</uri>
+              <name>Gazebo/Blue</name>
+            </script>
+          </material>
+        </visual>
+      </link>
+      <link name="s10">
+        <pose>-2.5999999999999996 0 0.8 0 0 0</pose>
+        <visual name="v">
+          <geometry><box><size>0.2 0.010 0.65</size></box></geometry>
+          <material>
+            <script>
+              <uri>file://media/materials/scripts/gazebo.material</uri>
+              <name>Gazebo/Blue</name>
+            </script>
+          </material>
+        </visual>
+      </link>
+      <link name="s11">
+        <pose>-2.98 0 0.6 0 0 0</pose>
+        <visual name="v">
+          <geometry><box><size>0.8 0.010 0.18</size></box></geometry>
+          <material>
+            <script>
+              <uri>file://media/materials/scripts/gazebo.material</uri>
+              <name>Gazebo/Blue</name>
+            </script>
+          </material>
+        </visual>
+      </link>
+      <link name="s12">
+        <pose>-2.62 0 0.2 0 0 0</pose>
+        <visual name="v">
+          <geometry><box><size>0.2 0.010 0.7</size></box></geometry>
+          <material>
+            <script>
+              <uri>file://media/materials/scripts/gazebo.material</uri>
+              <name>Gazebo/Blue</name>
+            </script>
+          </material>
+        </visual>
+      </link>
+      <link name="s13">
+        <pose>-1.7000000000000002 0 0.6 0 0 0</pose>
+        <visual name="v">
+          <geometry><box><size>0.2 0.010 1.2</size></box></geometry>
+          <material>
+            <script>
+              <uri>file://media/materials/scripts/gazebo.material</uri>
+              <name>Gazebo/Blue</name>
+            </script>
+          </material>
+        </visual>
+      </link>
+      <link name="s14">
+        <pose>-1.2500000000000002 0 1.05 0 0 0</pose>
+        <visual name="v">
+          <geometry><box><size>1.0 0.010 0.18</size></box></geometry>
+          <material>
+            <script>
+              <uri>file://media/materials/scripts/gazebo.material</uri>
+              <name>Gazebo/Blue</name>
+            </script>
+          </material>
+        </visual>
+      </link>
+      <link name="s15">
+        <pose>-1.3000000000000003 0 0.6 0 0 0</pose>
+        <visual name="v">
+          <geometry><box><size>0.8 0.010 0.18</size></box></geometry>
+          <material>
+            <script>
+              <uri>file://media/materials/scripts/gazebo.material</uri>
+              <name>Gazebo/Blue</name>
+            </script>
+          </material>
+        </visual>
+      </link>
+      <link name="s16">
+        <pose>-1.2500000000000002 0 0.15 0 0 0</pose>
+        <visual name="v">
+          <geometry><box><size>1.0 0.010 0.18</size></box></geometry>
+          <material>
+            <script>
+              <uri>file://media/materials/scripts/gazebo.material</uri>
+              <name>Gazebo/Blue</name>
+            </script>
+          </material>
+        </visual>
+      </link>
+      <link name="s17">
+        <pose>0.0 0 0.6 0 0 0</pose>
+        <visual name="v">
+          <geometry><box><size>0.2 0.010 1.2</size></box></geometry>
+          <material>
+            <script>
+              <uri>file://media/materials/scripts/gazebo.material</uri>
+              <name>Gazebo/Blue</name>
+            </script>
+          </material>
+        </visual>
+      </link>
+      <link name="s18">
+        <pose>0.45 0 1.05 0 0 0</pose>
+        <visual name="v">
+          <geometry><box><size>0.8 0.010 0.18</size></box></geometry>
+          <material>
+            <script>
+              <uri>file://media/materials/scripts/gazebo.material</uri>
+              <name>Gazebo/Blue</name>
+            </script>
+          </material>
+        </visual>
+      </link>
+      <link name="s19">
+        <pose>0.45 0 0.6 0 0 0</pose>
+        <visual name="v">
+          <geometry><box><size>0.8 0.010 0.18</size></box></geometry>
+          <material>
+            <script>
+              <uri>file://media/materials/scripts/gazebo.material</uri>
+              <name>Gazebo/Blue</name>
+            </script>
+          </material>
+        </visual>
+      </link>
+      <link name="s20">
+        <pose>0.45 0 0.15 0 0 0</pose>
+        <visual name="v">
+          <geometry><box><size>0.8 0.010 0.18</size></box></geometry>
+          <material>
+            <script>
+              <uri>file://media/materials/scripts/gazebo.material</uri>
+              <name>Gazebo/Blue</name>
+            </script>
+          </material>
+        </visual>
+      </link>
+      <link name="s21">
+        <pose>0.8 0 0.8 0 0 0</pose>
+        <visual name="v">
+          <geometry><box><size>0.2 0.010 0.55</size></box></geometry>
+          <material>
+            <script>
+              <uri>file://media/materials/scripts/gazebo.material</uri>
+              <name>Gazebo/Blue</name>
+            </script>
+          </material>
+        </visual>
+      </link>
+      <link name="s22">
+        <pose>0.8 0 0.35 0 0 0</pose>
+        <visual name="v">
+          <geometry><box><size>0.2 0.010 0.55</size></box></geometry>
+          <material>
+            <script>
+              <uri>file://media/materials/scripts/gazebo.material</uri>
+              <name>Gazebo/Blue</name>
+            </script>
+          </material>
+        </visual>
+      </link>
+      <link name="s23">
+        <pose>1.7000000000000002 0 0.6 0 0 0</pose>
+        <visual name="v">
+          <geometry><box><size>0.2 0.010 1.2</size></box></geometry>
+          <material>
+            <script>
+              <uri>file://media/materials/scripts/gazebo.material</uri>
+              <name>Gazebo/Blue</name>
+            </script>
+          </material>
+        </visual>
+      </link>
+      <link name="s24">
+        <pose>2.5 0 0.6 0 0 0</pose>
+        <visual name="v">
+          <geometry><box><size>0.2 0.010 1.2</size></box></geometry>
+          <material>
+            <script>
+              <uri>file://media/materials/scripts/gazebo.material</uri>
+              <name>Gazebo/Blue</name>
+            </script>
+          </material>
+        </visual>
+      </link>
+      <link name="s25">
+        <pose>2.1 0 1.05 0 0 0</pose>
+        <visual name="v">
+          <geometry><box><size>0.8 0.010 0.18</size></box></geometry>
+          <material>
+            <script>
+              <uri>file://media/materials/scripts/gazebo.material</uri>
+              <name>Gazebo/Blue</name>
+            </script>
+          </material>
+        </visual>
+      </link>
+      <link name="s26">
+        <pose>2.1 0 0.15 0 0 0</pose>
+        <visual name="v">
+          <geometry><box><size>0.8 0.010 0.18</size></box></geometry>
+          <material>
+            <script>
+              <uri>file://media/materials/scripts/gazebo.material</uri>
+              <name>Gazebo/Blue</name>
+            </script>
+          </material>
+        </visual>
+      </link>
+      <link name="s27">
+        <pose>3.7999999999999994 0 1.05 0 0 0</pose>
+        <visual name="v">
+          <geometry><box><size>1.15 0.010 0.18</size></box></geometry>
+          <material>
+            <script>
+              <uri>file://media/materials/scripts/gazebo.material</uri>
+              <name>Gazebo/Blue</name>
+            </script>
+          </material>
+        </visual>
+      </link>
+      <link name="s28">
+        <pose>3.7999999999999994 0 0.6 0 0 0</pose>
+        <visual name="v">
+          <geometry><box><size>0.2 0.010 1.2</size></box></geometry>
+          <material>
+            <script>
+              <uri>file://media/materials/scripts/gazebo.material</uri>
+              <name>Gazebo/Blue</name>
+            </script>
+          </material>
+        </visual>
+      </link>
+    </model>
+
+
+    <!-- Orange shelf zones (parking-style) -->
+    <model name="shelf_position_markings">
+      <static>true</static>
+      <pose>0 0 0 0 0 0</pose>
+
+      <link name="n1_top">
+        <pose>-7.0 13.1 0.012 0 0 0.0</pose>
+        <visual name="v">
+          <geometry><box><size>4.8 0.1 0.01</size></box></geometry>
+          <material>
+            <ambient>1.0 0.60 0.0 1</ambient>
+            <diffuse>1.0 0.60 0.0 1</diffuse>
+          </material>
+        </visual>
+      </link>
+
+      <link name="n1_bot">
+        <pose>-7.0 10.9 0.012 0 0 0.0</pose>
+        <visual name="v">
+          <geometry><box><size>4.8 0.1 0.01</size></box></geometry>
+          <material>
+            <ambient>1.0 0.60 0.0 1</ambient>
+            <diffuse>1.0 0.60 0.0 1</diffuse>
+          </material>
+        </visual>
+      </link>
+
+      <link name="n1_left">
+        <pose>-9.4 12.0 0.012 0 0 1.5707963267948966</pose>
+        <visual name="v">
+          <geometry><box><size>2.2 0.1 0.01</size></box></geometry>
+          <material>
+            <ambient>1.0 0.60 0.0 1</ambient>
+            <diffuse>1.0 0.60 0.0 1</diffuse>
+          </material>
+        </visual>
+      </link>
+
+      <link name="n1_right">
+        <pose>-4.6 12.0 0.012 0 0 1.5707963267948966</pose>
+        <visual name="v">
+          <geometry><box><size>2.2 0.1 0.01</size></box></geometry>
+          <material>
+            <ambient>1.0 0.60 0.0 1</ambient>
+            <diffuse>1.0 0.60 0.0 1</diffuse>
+          </material>
+        </visual>
+      </link>
+
+      <link name="n1_diag0">
+        <pose>-7.0 11.45 0.012 0 0 0.7853981633974483</pose>
+        <visual name="v">
+          <geometry><box><size>4.488128786030988 0.08 0.01</size></box></geometry>
+          <material>
+            <ambient>1.0 0.60 0.0 1</ambient>
+            <diffuse>1.0 0.60 0.0 1</diffuse>
+          </material>
+        </visual>
+      </link>
+
+      <link name="n1_diag1">
+        <pose>-7.0 12.0 0.012 0 0 0.7853981633974483</pose>
+        <visual name="v">
+          <geometry><box><size>4.488128786030988 0.08 0.01</size></box></geometry>
+          <material>
+            <ambient>1.0 0.60 0.0 1</ambient>
+            <diffuse>1.0 0.60 0.0 1</diffuse>
+          </material>
+        </visual>
+      </link>
+
+      <link name="n1_diag2">
+        <pose>-7.0 12.55 0.012 0 0 0.7853981633974483</pose>
+        <visual name="v">
+          <geometry><box><size>4.488128786030988 0.08 0.01</size></box></geometry>
+          <material>
+            <ambient>1.0 0.60 0.0 1</ambient>
+            <diffuse>1.0 0.60 0.0 1</diffuse>
+          </material>
+        </visual>
+      </link>
+      <link name="n2_top">
+        <pose>0.0 13.1 0.012 0 0 0.0</pose>
+        <visual name="v">
+          <geometry><box><size>4.8 0.1 0.01</size></box></geometry>
+          <material>
+            <ambient>1.0 0.60 0.0 1</ambient>
+            <diffuse>1.0 0.60 0.0 1</diffuse>
+          </material>
+        </visual>
+      </link>
+
+      <link name="n2_bot">
+        <pose>0.0 10.9 0.012 0 0 0.0</pose>
+        <visual name="v">
+          <geometry><box><size>4.8 0.1 0.01</size></box></geometry>
+          <material>
+            <ambient>1.0 0.60 0.0 1</ambient>
+            <diffuse>1.0 0.60 0.0 1</diffuse>
+          </material>
+        </visual>
+      </link>
+
+      <link name="n2_left">
+        <pose>-2.4 12.0 0.012 0 0 1.5707963267948966</pose>
+        <visual name="v">
+          <geometry><box><size>2.2 0.1 0.01</size></box></geometry>
+          <material>
+            <ambient>1.0 0.60 0.0 1</ambient>
+            <diffuse>1.0 0.60 0.0 1</diffuse>
+          </material>
+        </visual>
+      </link>
+
+      <link name="n2_right">
+        <pose>2.4 12.0 0.012 0 0 1.5707963267948966</pose>
+        <visual name="v">
+          <geometry><box><size>2.2 0.1 0.01</size></box></geometry>
+          <material>
+            <ambient>1.0 0.60 0.0 1</ambient>
+            <diffuse>1.0 0.60 0.0 1</diffuse>
+          </material>
+        </visual>
+      </link>
+
+      <link name="n2_diag0">
+        <pose>0.0 11.45 0.012 0 0 0.7853981633974483</pose>
+        <visual name="v">
+          <geometry><box><size>4.488128786030988 0.08 0.01</size></box></geometry>
+          <material>
+            <ambient>1.0 0.60 0.0 1</ambient>
+            <diffuse>1.0 0.60 0.0 1</diffuse>
+          </material>
+        </visual>
+      </link>
+
+      <link name="n2_diag1">
+        <pose>0.0 12.0 0.012 0 0 0.7853981633974483</pose>
+        <visual name="v">
+          <geometry><box><size>4.488128786030988 0.08 0.01</size></box></geometry>
+          <material>
+            <ambient>1.0 0.60 0.0 1</ambient>
+            <diffuse>1.0 0.60 0.0 1</diffuse>
+          </material>
+        </visual>
+      </link>
+
+      <link name="n2_diag2">
+        <pose>0.0 12.55 0.012 0 0 0.7853981633974483</pose>
+        <visual name="v">
+          <geometry><box><size>4.488128786030988 0.08 0.01</size></box></geometry>
+          <material>
+            <ambient>1.0 0.60 0.0 1</ambient>
+            <diffuse>1.0 0.60 0.0 1</diffuse>
+          </material>
+        </visual>
+      </link>
+      <link name="n3_top">
+        <pose>7.0 13.1 0.012 0 0 0.0</pose>
+        <visual name="v">
+          <geometry><box><size>4.8 0.1 0.01</size></box></geometry>
+          <material>
+            <ambient>1.0 0.60 0.0 1</ambient>
+            <diffuse>1.0 0.60 0.0 1</diffuse>
+          </material>
+        </visual>
+      </link>
+
+      <link name="n3_bot">
+        <pose>7.0 10.9 0.012 0 0 0.0</pose>
+        <visual name="v">
+          <geometry><box><size>4.8 0.1 0.01</size></box></geometry>
+          <material>
+            <ambient>1.0 0.60 0.0 1</ambient>
+            <diffuse>1.0 0.60 0.0 1</diffuse>
+          </material>
+        </visual>
+      </link>
+
+      <link name="n3_left">
+        <pose>4.6 12.0 0.012 0 0 1.5707963267948966</pose>
+        <visual name="v">
+          <geometry><box><size>2.2 0.1 0.01</size></box></geometry>
+          <material>
+            <ambient>1.0 0.60 0.0 1</ambient>
+            <diffuse>1.0 0.60 0.0 1</diffuse>
+          </material>
+        </visual>
+      </link>
+
+      <link name="n3_right">
+        <pose>9.4 12.0 0.012 0 0 1.5707963267948966</pose>
+        <visual name="v">
+          <geometry><box><size>2.2 0.1 0.01</size></box></geometry>
+          <material>
+            <ambient>1.0 0.60 0.0 1</ambient>
+            <diffuse>1.0 0.60 0.0 1</diffuse>
+          </material>
+        </visual>
+      </link>
+
+      <link name="n3_diag0">
+        <pose>7.0 11.45 0.012 0 0 0.7853981633974483</pose>
+        <visual name="v">
+          <geometry><box><size>4.488128786030988 0.08 0.01</size></box></geometry>
+          <material>
+            <ambient>1.0 0.60 0.0 1</ambient>
+            <diffuse>1.0 0.60 0.0 1</diffuse>
+          </material>
+        </visual>
+      </link>
+
+      <link name="n3_diag1">
+        <pose>7.0 12.0 0.012 0 0 0.7853981633974483</pose>
+        <visual name="v">
+          <geometry><box><size>4.488128786030988 0.08 0.01</size></box></geometry>
+          <material>
+            <ambient>1.0 0.60 0.0 1</ambient>
+            <diffuse>1.0 0.60 0.0 1</diffuse>
+          </material>
+        </visual>
+      </link>
+
+      <link name="n3_diag2">
+        <pose>7.0 12.55 0.012 0 0 0.7853981633974483</pose>
+        <visual name="v">
+          <geometry><box><size>4.488128786030988 0.08 0.01</size></box></geometry>
+          <material>
+            <ambient>1.0 0.60 0.0 1</ambient>
+            <diffuse>1.0 0.60 0.0 1</diffuse>
+          </material>
+        </visual>
+      </link>
+      <link name="s1_top">
+        <pose>-7.0 -10.9 0.012 0 0 0.0</pose>
+        <visual name="v">
+          <geometry><box><size>4.8 0.1 0.01</size></box></geometry>
+          <material>
+            <ambient>1.0 0.60 0.0 1</ambient>
+            <diffuse>1.0 0.60 0.0 1</diffuse>
+          </material>
+        </visual>
+      </link>
+
+      <link name="s1_bot">
+        <pose>-7.0 -13.1 0.012 0 0 0.0</pose>
+        <visual name="v">
+          <geometry><box><size>4.8 0.1 0.01</size></box></geometry>
+          <material>
+            <ambient>1.0 0.60 0.0 1</ambient>
+            <diffuse>1.0 0.60 0.0 1</diffuse>
+          </material>
+        </visual>
+      </link>
+
+      <link name="s1_left">
+        <pose>-9.4 -12.0 0.012 0 0 1.5707963267948966</pose>
+        <visual name="v">
+          <geometry><box><size>2.2 0.1 0.01</size></box></geometry>
+          <material>
+            <ambient>1.0 0.60 0.0 1</ambient>
+            <diffuse>1.0 0.60 0.0 1</diffuse>
+          </material>
+        </visual>
+      </link>
+
+      <link name="s1_right">
+        <pose>-4.6 -12.0 0.012 0 0 1.5707963267948966</pose>
+        <visual name="v">
+          <geometry><box><size>2.2 0.1 0.01</size></box></geometry>
+          <material>
+            <ambient>1.0 0.60 0.0 1</ambient>
+            <diffuse>1.0 0.60 0.0 1</diffuse>
+          </material>
+        </visual>
+      </link>
+
+      <link name="s1_diag0">
+        <pose>-7.0 -12.55 0.012 0 0 0.7853981633974483</pose>
+        <visual name="v">
+          <geometry><box><size>4.488128786030988 0.08 0.01</size></box></geometry>
+          <material>
+            <ambient>1.0 0.60 0.0 1</ambient>
+            <diffuse>1.0 0.60 0.0 1</diffuse>
+          </material>
+        </visual>
+      </link>
+
+      <link name="s1_diag1">
+        <pose>-7.0 -12.0 0.012 0 0 0.7853981633974483</pose>
+        <visual name="v">
+          <geometry><box><size>4.488128786030988 0.08 0.01</size></box></geometry>
+          <material>
+            <ambient>1.0 0.60 0.0 1</ambient>
+            <diffuse>1.0 0.60 0.0 1</diffuse>
+          </material>
+        </visual>
+      </link>
+
+      <link name="s1_diag2">
+        <pose>-7.0 -11.45 0.012 0 0 0.7853981633974483</pose>
+        <visual name="v">
+          <geometry><box><size>4.488128786030988 0.08 0.01</size></box></geometry>
+          <material>
+            <ambient>1.0 0.60 0.0 1</ambient>
+            <diffuse>1.0 0.60 0.0 1</diffuse>
+          </material>
+        </visual>
+      </link>
+      <link name="s2_top">
+        <pose>0.0 -10.9 0.012 0 0 0.0</pose>
+        <visual name="v">
+          <geometry><box><size>4.8 0.1 0.01</size></box></geometry>
+          <material>
+            <ambient>1.0 0.60 0.0 1</ambient>
+            <diffuse>1.0 0.60 0.0 1</diffuse>
+          </material>
+        </visual>
+      </link>
+
+      <link name="s2_bot">
+        <pose>0.0 -13.1 0.012 0 0 0.0</pose>
+        <visual name="v">
+          <geometry><box><size>4.8 0.1 0.01</size></box></geometry>
+          <material>
+            <ambient>1.0 0.60 0.0 1</ambient>
+            <diffuse>1.0 0.60 0.0 1</diffuse>
+          </material>
+        </visual>
+      </link>
+
+      <link name="s2_left">
+        <pose>-2.4 -12.0 0.012 0 0 1.5707963267948966</pose>
+        <visual name="v">
+          <geometry><box><size>2.2 0.1 0.01</size></box></geometry>
+          <material>
+            <ambient>1.0 0.60 0.0 1</ambient>
+            <diffuse>1.0 0.60 0.0 1</diffuse>
+          </material>
+        </visual>
+      </link>
+
+      <link name="s2_right">
+        <pose>2.4 -12.0 0.012 0 0 1.5707963267948966</pose>
+        <visual name="v">
+          <geometry><box><size>2.2 0.1 0.01</size></box></geometry>
+          <material>
+            <ambient>1.0 0.60 0.0 1</ambient>
+            <diffuse>1.0 0.60 0.0 1</diffuse>
+          </material>
+        </visual>
+      </link>
+
+      <link name="s2_diag0">
+        <pose>0.0 -12.55 0.012 0 0 0.7853981633974483</pose>
+        <visual name="v">
+          <geometry><box><size>4.488128786030988 0.08 0.01</size></box></geometry>
+          <material>
+            <ambient>1.0 0.60 0.0 1</ambient>
+            <diffuse>1.0 0.60 0.0 1</diffuse>
+          </material>
+        </visual>
+      </link>
+
+      <link name="s2_diag1">
+        <pose>0.0 -12.0 0.012 0 0 0.7853981633974483</pose>
+        <visual name="v">
+          <geometry><box><size>4.488128786030988 0.08 0.01</size></box></geometry>
+          <material>
+            <ambient>1.0 0.60 0.0 1</ambient>
+            <diffuse>1.0 0.60 0.0 1</diffuse>
+          </material>
+        </visual>
+      </link>
+
+      <link name="s2_diag2">
+        <pose>0.0 -11.45 0.012 0 0 0.7853981633974483</pose>
+        <visual name="v">
+          <geometry><box><size>4.488128786030988 0.08 0.01</size></box></geometry>
+          <material>
+            <ambient>1.0 0.60 0.0 1</ambient>
+            <diffuse>1.0 0.60 0.0 1</diffuse>
+          </material>
+        </visual>
+      </link>
+      <link name="s3_top">
+        <pose>7.0 -10.9 0.012 0 0 0.0</pose>
+        <visual name="v">
+          <geometry><box><size>4.8 0.1 0.01</size></box></geometry>
+          <material>
+            <ambient>1.0 0.60 0.0 1</ambient>
+            <diffuse>1.0 0.60 0.0 1</diffuse>
+          </material>
+        </visual>
+      </link>
+
+      <link name="s3_bot">
+        <pose>7.0 -13.1 0.012 0 0 0.0</pose>
+        <visual name="v">
+          <geometry><box><size>4.8 0.1 0.01</size></box></geometry>
+          <material>
+            <ambient>1.0 0.60 0.0 1</ambient>
+            <diffuse>1.0 0.60 0.0 1</diffuse>
+          </material>
+        </visual>
+      </link>
+
+      <link name="s3_left">
+        <pose>4.6 -12.0 0.012 0 0 1.5707963267948966</pose>
+        <visual name="v">
+          <geometry><box><size>2.2 0.1 0.01</size></box></geometry>
+          <material>
+            <ambient>1.0 0.60 0.0 1</ambient>
+            <diffuse>1.0 0.60 0.0 1</diffuse>
+          </material>
+        </visual>
+      </link>
+
+      <link name="s3_right">
+        <pose>9.4 -12.0 0.012 0 0 1.5707963267948966</pose>
+        <visual name="v">
+          <geometry><box><size>2.2 0.1 0.01</size></box></geometry>
+          <material>
+            <ambient>1.0 0.60 0.0 1</ambient>
+            <diffuse>1.0 0.60 0.0 1</diffuse>
+          </material>
+        </visual>
+      </link>
+
+      <link name="s3_diag0">
+        <pose>7.0 -12.55 0.012 0 0 0.7853981633974483</pose>
+        <visual name="v">
+          <geometry><box><size>4.488128786030988 0.08 0.01</size></box></geometry>
+          <material>
+            <ambient>1.0 0.60 0.0 1</ambient>
+            <diffuse>1.0 0.60 0.0 1</diffuse>
+          </material>
+        </visual>
+      </link>
+
+      <link name="s3_diag1">
+        <pose>7.0 -12.0 0.012 0 0 0.7853981633974483</pose>
+        <visual name="v">
+          <geometry><box><size>4.488128786030988 0.08 0.01</size></box></geometry>
+          <material>
+            <ambient>1.0 0.60 0.0 1</ambient>
+            <diffuse>1.0 0.60 0.0 1</diffuse>
+          </material>
+        </visual>
+      </link>
+
+      <link name="s3_diag2">
+        <pose>7.0 -11.45 0.012 0 0 0.7853981633974483</pose>
+        <visual name="v">
+          <geometry><box><size>4.488128786030988 0.08 0.01</size></box></geometry>
+          <material>
+            <ambient>1.0 0.60 0.0 1</ambient>
+            <diffuse>1.0 0.60 0.0 1</diffuse>
+          </material>
+        </visual>
+      </link>
+      <link name="e1_top">
+        <pose>10.9 -7.0 0.012 0 0 1.5707963267948966</pose>
+        <visual name="v">
+          <geometry><box><size>4.8 0.1 0.01</size></box></geometry>
+          <material>
+            <ambient>1.0 0.60 0.0 1</ambient>
+            <diffuse>1.0 0.60 0.0 1</diffuse>
+          </material>
+        </visual>
+      </link>
+
+      <link name="e1_bot">
+        <pose>13.1 -7.0 0.012 0 0 1.5707963267948966</pose>
+        <visual name="v">
+          <geometry><box><size>4.8 0.1 0.01</size></box></geometry>
+          <material>
+            <ambient>1.0 0.60 0.0 1</ambient>
+            <diffuse>1.0 0.60 0.0 1</diffuse>
+          </material>
+        </visual>
+      </link>
+
+      <link name="e1_left">
+        <pose>12.0 -9.4 0.012 0 0 3.141592653589793</pose>
+        <visual name="v">
+          <geometry><box><size>2.2 0.1 0.01</size></box></geometry>
+          <material>
+            <ambient>1.0 0.60 0.0 1</ambient>
+            <diffuse>1.0 0.60 0.0 1</diffuse>
+          </material>
+        </visual>
+      </link>
+
+      <link name="e1_right">
+        <pose>12.0 -4.6 0.012 0 0 3.141592653589793</pose>
+        <visual name="v">
+          <geometry><box><size>2.2 0.1 0.01</size></box></geometry>
+          <material>
+            <ambient>1.0 0.60 0.0 1</ambient>
+            <diffuse>1.0 0.60 0.0 1</diffuse>
+          </material>
+        </visual>
+      </link>
+
+      <link name="e1_diag0">
+        <pose>12.55 -7.0 0.012 0 0 2.356194490192345</pose>
+        <visual name="v">
+          <geometry><box><size>4.488128786030988 0.08 0.01</size></box></geometry>
+          <material>
+            <ambient>1.0 0.60 0.0 1</ambient>
+            <diffuse>1.0 0.60 0.0 1</diffuse>
+          </material>
+        </visual>
+      </link>
+
+      <link name="e1_diag1">
+        <pose>12.0 -7.0 0.012 0 0 2.356194490192345</pose>
+        <visual name="v">
+          <geometry><box><size>4.488128786030988 0.08 0.01</size></box></geometry>
+          <material>
+            <ambient>1.0 0.60 0.0 1</ambient>
+            <diffuse>1.0 0.60 0.0 1</diffuse>
+          </material>
+        </visual>
+      </link>
+
+      <link name="e1_diag2">
+        <pose>11.45 -7.0 0.012 0 0 2.356194490192345</pose>
+        <visual name="v">
+          <geometry><box><size>4.488128786030988 0.08 0.01</size></box></geometry>
+          <material>
+            <ambient>1.0 0.60 0.0 1</ambient>
+            <diffuse>1.0 0.60 0.0 1</diffuse>
+          </material>
+        </visual>
+      </link>
+      <link name="e2_top">
+        <pose>10.9 6.735557395310444e-17 0.012 0 0 1.5707963267948966</pose>
+        <visual name="v">
+          <geometry><box><size>4.8 0.1 0.01</size></box></geometry>
+          <material>
+            <ambient>1.0 0.60 0.0 1</ambient>
+            <diffuse>1.0 0.60 0.0 1</diffuse>
+          </material>
+        </visual>
+      </link>
+
+      <link name="e2_bot">
+        <pose>13.1 -6.735557395310444e-17 0.012 0 0 1.5707963267948966</pose>
+        <visual name="v">
+          <geometry><box><size>4.8 0.1 0.01</size></box></geometry>
+          <material>
+            <ambient>1.0 0.60 0.0 1</ambient>
+            <diffuse>1.0 0.60 0.0 1</diffuse>
+          </material>
+        </visual>
+      </link>
+
+      <link name="e2_left">
+        <pose>12.0 -2.4 0.012 0 0 3.141592653589793</pose>
+        <visual name="v">
+          <geometry><box><size>2.2 0.1 0.01</size></box></geometry>
+          <material>
+            <ambient>1.0 0.60 0.0 1</ambient>
+            <diffuse>1.0 0.60 0.0 1</diffuse>
+          </material>
+        </visual>
+      </link>
+
+      <link name="e2_right">
+        <pose>12.0 2.4 0.012 0 0 3.141592653589793</pose>
+        <visual name="v">
+          <geometry><box><size>2.2 0.1 0.01</size></box></geometry>
+          <material>
+            <ambient>1.0 0.60 0.0 1</ambient>
+            <diffuse>1.0 0.60 0.0 1</diffuse>
+          </material>
+        </visual>
+      </link>
+
+      <link name="e2_diag0">
+        <pose>12.55 -3.367778697655222e-17 0.012 0 0 2.356194490192345</pose>
+        <visual name="v">
+          <geometry><box><size>4.488128786030988 0.08 0.01</size></box></geometry>
+          <material>
+            <ambient>1.0 0.60 0.0 1</ambient>
+            <diffuse>1.0 0.60 0.0 1</diffuse>
+          </material>
+        </visual>
+      </link>
+
+      <link name="e2_diag1">
+        <pose>12.0 0.0 0.012 0 0 2.356194490192345</pose>
+        <visual name="v">
+          <geometry><box><size>4.488128786030988 0.08 0.01</size></box></geometry>
+          <material>
+            <ambient>1.0 0.60 0.0 1</ambient>
+            <diffuse>1.0 0.60 0.0 1</diffuse>
+          </material>
+        </visual>
+      </link>
+
+      <link name="e2_diag2">
+        <pose>11.45 3.367778697655222e-17 0.012 0 0 2.356194490192345</pose>
+        <visual name="v">
+          <geometry><box><size>4.488128786030988 0.08 0.01</size></box></geometry>
+          <material>
+            <ambient>1.0 0.60 0.0 1</ambient>
+            <diffuse>1.0 0.60 0.0 1</diffuse>
+          </material>
+        </visual>
+      </link>
+      <link name="e3_top">
+        <pose>10.9 7.0 0.012 0 0 1.5707963267948966</pose>
+        <visual name="v">
+          <geometry><box><size>4.8 0.1 0.01</size></box></geometry>
+          <material>
+            <ambient>1.0 0.60 0.0 1</ambient>
+            <diffuse>1.0 0.60 0.0 1</diffuse>
+          </material>
+        </visual>
+      </link>
+
+      <link name="e3_bot">
+        <pose>13.1 7.0 0.012 0 0 1.5707963267948966</pose>
+        <visual name="v">
+          <geometry><box><size>4.8 0.1 0.01</size></box></geometry>
+          <material>
+            <ambient>1.0 0.60 0.0 1</ambient>
+            <diffuse>1.0 0.60 0.0 1</diffuse>
+          </material>
+        </visual>
+      </link>
+
+      <link name="e3_left">
+        <pose>12.0 4.6 0.012 0 0 3.141592653589793</pose>
+        <visual name="v">
+          <geometry><box><size>2.2 0.1 0.01</size></box></geometry>
+          <material>
+            <ambient>1.0 0.60 0.0 1</ambient>
+            <diffuse>1.0 0.60 0.0 1</diffuse>
+          </material>
+        </visual>
+      </link>
+
+      <link name="e3_right">
+        <pose>12.0 9.4 0.012 0 0 3.141592653589793</pose>
+        <visual name="v">
+          <geometry><box><size>2.2 0.1 0.01</size></box></geometry>
+          <material>
+            <ambient>1.0 0.60 0.0 1</ambient>
+            <diffuse>1.0 0.60 0.0 1</diffuse>
+          </material>
+        </visual>
+      </link>
+
+      <link name="e3_diag0">
+        <pose>12.55 7.0 0.012 0 0 2.356194490192345</pose>
+        <visual name="v">
+          <geometry><box><size>4.488128786030988 0.08 0.01</size></box></geometry>
+          <material>
+            <ambient>1.0 0.60 0.0 1</ambient>
+            <diffuse>1.0 0.60 0.0 1</diffuse>
+          </material>
+        </visual>
+      </link>
+
+      <link name="e3_diag1">
+        <pose>12.0 7.0 0.012 0 0 2.356194490192345</pose>
+        <visual name="v">
+          <geometry><box><size>4.488128786030988 0.08 0.01</size></box></geometry>
+          <material>
+            <ambient>1.0 0.60 0.0 1</ambient>
+            <diffuse>1.0 0.60 0.0 1</diffuse>
+          </material>
+        </visual>
+      </link>
+
+      <link name="e3_diag2">
+        <pose>11.45 7.0 0.012 0 0 2.356194490192345</pose>
+        <visual name="v">
+          <geometry><box><size>4.488128786030988 0.08 0.01</size></box></geometry>
+          <material>
+            <ambient>1.0 0.60 0.0 1</ambient>
+            <diffuse>1.0 0.60 0.0 1</diffuse>
+          </material>
+        </visual>
+      </link>
+      <link name="w1_top">
+        <pose>-13.1 -7.0 0.012 0 0 1.5707963267948966</pose>
+        <visual name="v">
+          <geometry><box><size>4.8 0.1 0.01</size></box></geometry>
+          <material>
+            <ambient>1.0 0.60 0.0 1</ambient>
+            <diffuse>1.0 0.60 0.0 1</diffuse>
+          </material>
+        </visual>
+      </link>
+
+      <link name="w1_bot">
+        <pose>-10.9 -7.0 0.012 0 0 1.5707963267948966</pose>
+        <visual name="v">
+          <geometry><box><size>4.8 0.1 0.01</size></box></geometry>
+          <material>
+            <ambient>1.0 0.60 0.0 1</ambient>
+            <diffuse>1.0 0.60 0.0 1</diffuse>
+          </material>
+        </visual>
+      </link>
+
+      <link name="w1_left">
+        <pose>-12.0 -9.4 0.012 0 0 3.141592653589793</pose>
+        <visual name="v">
+          <geometry><box><size>2.2 0.1 0.01</size></box></geometry>
+          <material>
+            <ambient>1.0 0.60 0.0 1</ambient>
+            <diffuse>1.0 0.60 0.0 1</diffuse>
+          </material>
+        </visual>
+      </link>
+
+      <link name="w1_right">
+        <pose>-12.0 -4.6 0.012 0 0 3.141592653589793</pose>
+        <visual name="v">
+          <geometry><box><size>2.2 0.1 0.01</size></box></geometry>
+          <material>
+            <ambient>1.0 0.60 0.0 1</ambient>
+            <diffuse>1.0 0.60 0.0 1</diffuse>
+          </material>
+        </visual>
+      </link>
+
+      <link name="w1_diag0">
+        <pose>-11.45 -7.0 0.012 0 0 2.356194490192345</pose>
+        <visual name="v">
+          <geometry><box><size>4.488128786030988 0.08 0.01</size></box></geometry>
+          <material>
+            <ambient>1.0 0.60 0.0 1</ambient>
+            <diffuse>1.0 0.60 0.0 1</diffuse>
+          </material>
+        </visual>
+      </link>
+
+      <link name="w1_diag1">
+        <pose>-12.0 -7.0 0.012 0 0 2.356194490192345</pose>
+        <visual name="v">
+          <geometry><box><size>4.488128786030988 0.08 0.01</size></box></geometry>
+          <material>
+            <ambient>1.0 0.60 0.0 1</ambient>
+            <diffuse>1.0 0.60 0.0 1</diffuse>
+          </material>
+        </visual>
+      </link>
+
+      <link name="w1_diag2">
+        <pose>-12.55 -7.0 0.012 0 0 2.356194490192345</pose>
+        <visual name="v">
+          <geometry><box><size>4.488128786030988 0.08 0.01</size></box></geometry>
+          <material>
+            <ambient>1.0 0.60 0.0 1</ambient>
+            <diffuse>1.0 0.60 0.0 1</diffuse>
+          </material>
+        </visual>
+      </link>
+      <link name="w2_top">
+        <pose>-13.1 6.735557395310444e-17 0.012 0 0 1.5707963267948966</pose>
+        <visual name="v">
+          <geometry><box><size>4.8 0.1 0.01</size></box></geometry>
+          <material>
+            <ambient>1.0 0.60 0.0 1</ambient>
+            <diffuse>1.0 0.60 0.0 1</diffuse>
+          </material>
+        </visual>
+      </link>
+
+      <link name="w2_bot">
+        <pose>-10.9 -6.735557395310444e-17 0.012 0 0 1.5707963267948966</pose>
+        <visual name="v">
+          <geometry><box><size>4.8 0.1 0.01</size></box></geometry>
+          <material>
+            <ambient>1.0 0.60 0.0 1</ambient>
+            <diffuse>1.0 0.60 0.0 1</diffuse>
+          </material>
+        </visual>
+      </link>
+
+      <link name="w2_left">
+        <pose>-12.0 -2.4 0.012 0 0 3.141592653589793</pose>
+        <visual name="v">
+          <geometry><box><size>2.2 0.1 0.01</size></box></geometry>
+          <material>
+            <ambient>1.0 0.60 0.0 1</ambient>
+            <diffuse>1.0 0.60 0.0 1</diffuse>
+          </material>
+        </visual>
+      </link>
+
+      <link name="w2_right">
+        <pose>-12.0 2.4 0.012 0 0 3.141592653589793</pose>
+        <visual name="v">
+          <geometry><box><size>2.2 0.1 0.01</size></box></geometry>
+          <material>
+            <ambient>1.0 0.60 0.0 1</ambient>
+            <diffuse>1.0 0.60 0.0 1</diffuse>
+          </material>
+        </visual>
+      </link>
+
+      <link name="w2_diag0">
+        <pose>-11.45 -3.367778697655222e-17 0.012 0 0 2.356194490192345</pose>
+        <visual name="v">
+          <geometry><box><size>4.488128786030988 0.08 0.01</size></box></geometry>
+          <material>
+            <ambient>1.0 0.60 0.0 1</ambient>
+            <diffuse>1.0 0.60 0.0 1</diffuse>
+          </material>
+        </visual>
+      </link>
+
+      <link name="w2_diag1">
+        <pose>-12.0 0.0 0.012 0 0 2.356194490192345</pose>
+        <visual name="v">
+          <geometry><box><size>4.488128786030988 0.08 0.01</size></box></geometry>
+          <material>
+            <ambient>1.0 0.60 0.0 1</ambient>
+            <diffuse>1.0 0.60 0.0 1</diffuse>
+          </material>
+        </visual>
+      </link>
+
+      <link name="w2_diag2">
+        <pose>-12.55 3.367778697655222e-17 0.012 0 0 2.356194490192345</pose>
+        <visual name="v">
+          <geometry><box><size>4.488128786030988 0.08 0.01</size></box></geometry>
+          <material>
+            <ambient>1.0 0.60 0.0 1</ambient>
+            <diffuse>1.0 0.60 0.0 1</diffuse>
+          </material>
+        </visual>
+      </link>
+      <link name="w3_top">
+        <pose>-13.1 7.0 0.012 0 0 1.5707963267948966</pose>
+        <visual name="v">
+          <geometry><box><size>4.8 0.1 0.01</size></box></geometry>
+          <material>
+            <ambient>1.0 0.60 0.0 1</ambient>
+            <diffuse>1.0 0.60 0.0 1</diffuse>
+          </material>
+        </visual>
+      </link>
+
+      <link name="w3_bot">
+        <pose>-10.9 7.0 0.012 0 0 1.5707963267948966</pose>
+        <visual name="v">
+          <geometry><box><size>4.8 0.1 0.01</size></box></geometry>
+          <material>
+            <ambient>1.0 0.60 0.0 1</ambient>
+            <diffuse>1.0 0.60 0.0 1</diffuse>
+          </material>
+        </visual>
+      </link>
+
+      <link name="w3_left">
+        <pose>-12.0 4.6 0.012 0 0 3.141592653589793</pose>
+        <visual name="v">
+          <geometry><box><size>2.2 0.1 0.01</size></box></geometry>
+          <material>
+            <ambient>1.0 0.60 0.0 1</ambient>
+            <diffuse>1.0 0.60 0.0 1</diffuse>
+          </material>
+        </visual>
+      </link>
+
+      <link name="w3_right">
+        <pose>-12.0 9.4 0.012 0 0 3.141592653589793</pose>
+        <visual name="v">
+          <geometry><box><size>2.2 0.1 0.01</size></box></geometry>
+          <material>
+            <ambient>1.0 0.60 0.0 1</ambient>
+            <diffuse>1.0 0.60 0.0 1</diffuse>
+          </material>
+        </visual>
+      </link>
+
+      <link name="w3_diag0">
+        <pose>-11.45 7.0 0.012 0 0 2.356194490192345</pose>
+        <visual name="v">
+          <geometry><box><size>4.488128786030988 0.08 0.01</size></box></geometry>
+          <material>
+            <ambient>1.0 0.60 0.0 1</ambient>
+            <diffuse>1.0 0.60 0.0 1</diffuse>
+          </material>
+        </visual>
+      </link>
+
+      <link name="w3_diag1">
+        <pose>-12.0 7.0 0.012 0 0 2.356194490192345</pose>
+        <visual name="v">
+          <geometry><box><size>4.488128786030988 0.08 0.01</size></box></geometry>
+          <material>
+            <ambient>1.0 0.60 0.0 1</ambient>
+            <diffuse>1.0 0.60 0.0 1</diffuse>
+          </material>
+        </visual>
+      </link>
+
+      <link name="w3_diag2">
+        <pose>-12.55 7.0 0.012 0 0 2.356194490192345</pose>
+        <visual name="v">
+          <geometry><box><size>4.488128786030988 0.08 0.01</size></box></geometry>
+          <material>
+            <ambient>1.0 0.60 0.0 1</ambient>
+            <diffuse>1.0 0.60 0.0 1</diffuse>
+          </material>
+        </visual>
+      </link>
+    </model>
+
+
+<!-- خطوط متقطعة (برتقالية) لتحديد أماكن الرفوف مثل مواقف السيارات -->
+<!-- مكتب + كرسي (بديل عن الجدار المائل) -->
+    <model name="office_desk">
+      <static>true</static>
+      <pose>3 0 0 0 0 0</pose>
+      <link name="desk">
+        <pose>0 0 0 0 0 0</pose>
+
+        <!-- collision (simple) -->
+        <collision name="c">
+          <pose>0 0 0.40 0 0 0</pose>
+          <geometry><box><size>1.2 0.6 0.80</size></box></geometry>
+        </collision>
+
+        <!-- top -->
+        <visual name="top">
+          <pose>0 0 0.76 0 0 0</pose>
+          <geometry><box><size>1.2 0.6 0.05</size></box></geometry>
+          <material><script><uri>file://media/materials/scripts/gazebo.material</uri><name>Gazebo/Wood</name></script></material>
+        </visual>
+
+        <!-- legs -->
+        <visual name="leg1"><pose> 0.55  0.25 0.38 0 0 0</pose><geometry><box><size>0.06 0.06 0.75</size></box></geometry><material><script><uri>file://media/materials/scripts/gazebo.material</uri><name>Gazebo/Wood</name></script></material></visual>
+        <visual name="leg2"><pose>-0.55  0.25 0.38 0 0 0</pose><geometry><box><size>0.06 0.06 0.75</size></box></geometry><material><script><uri>file://media/materials/scripts/gazebo.material</uri><name>Gazebo/Wood</name></script></material></visual>
+        <visual name="leg3"><pose> 0.55 -0.25 0.38 0 0 0</pose><geometry><box><size>0.06 0.06 0.75</size></box></geometry><material><script><uri>file://media/materials/scripts/gazebo.material</uri><name>Gazebo/Wood</name></script></material></visual>
+        <visual name="leg4"><pose>-0.55 -0.25 0.38 0 0 0</pose><geometry><box><size>0.06 0.06 0.75</size></box></geometry><material><script><uri>file://media/materials/scripts/gazebo.material</uri><name>Gazebo/Wood</name></script></material></visual>
+
+        <!-- small monitor -->
+        <visual name="monitor">
+          <pose>0.35 0 0.92 0 0 0</pose>
+          <geometry><box><size>0.05 0.30 0.22</size></box></geometry>
+          <material><ambient>0.08 0.08 0.08 1</ambient><diffuse>0.08 0.08 0.08 1</diffuse></material>
+        </visual>
+      </link>
+    </model>
+
+    <model name="office_chair">
+      <static>true</static>
+      <pose>2.1 0 0 0 0 0</pose>
+      <link name="chair">
+        <!-- seat collision -->
+        <collision name="seat_c">
+          <pose>0 0 0.28 0 0 0</pose>
+          <geometry><box><size>0.50 0.50 0.10</size></box></geometry>
+        </collision>
+        <!-- back collision -->
+        <collision name="back_c">
+          <pose>-0.22 0 0.55 0 0 0</pose>
+          <geometry><box><size>0.08 0.50 0.55</size></box></geometry>
+        </collision>
+
+        <visual name="seat">
+          <pose>0 0 0.28 0 0 0</pose>
+          <geometry><box><size>0.50 0.50 0.08</size></box></geometry>
+          <material><script><uri>file://media/materials/scripts/gazebo.material</uri><name>Gazebo/DarkGrey</name></script></material>
+        </visual>
+        <visual name="back">
+          <pose>-0.22 0 0.55 0 0 0</pose>
+          <geometry><box><size>0.08 0.50 0.55</size></box></geometry>
+          <material><script><uri>file://media/materials/scripts/gazebo.material</uri><name>Gazebo/DarkGrey</name></script></material>
+        </visual>
+        <visual name="leg">
+          <pose>0 0 0.12 0 0 0</pose>
+          <geometry><box><size>0.10 0.10 0.24</size></box></geometry>
+          <material><script><uri>file://media/materials/scripts/gazebo.material</uri><name>Gazebo/Black</name></script></material>
+        </visual>
+      </link>
+    </model>
+
+
+
+    <!-- ==========================================================
+         WARBOT floor text (middle of each outside wall)
+         Using self-contained box strokes (no external include)
+         ========================================================== -->
+
+    <!-- NOTE: These 4 models are identical, only pose + yaw changes -->
+    <!-- North -->
+<!-- South (rotated 180deg) -->
+<!-- East (rotated -90deg) -->
+<!-- West (rotated +90deg) -->
+<!-- ==========================================================
+         OBSTACLES (different style from your previous world)
+         ========================================================== -->
+
+    <!-- Corner box stacks -->
+    <model name="corner_stack_nw">
+      <static>true</static> <pose>-12 12 0.5 0 0 0</pose>
+      <link name="l">
+        <collision name="c"><geometry><box><size>2.2 2.2 1.0</size></box></geometry></collision>
+        <visual name="v"><geometry><box><size>2.2 2.2 1.0</size></box></geometry><material><ambient>0.60 0.45 0.28 1</ambient></material></visual>
+      </link>
+    </model>
+    <model name="corner_stack_ne">
+      <static>true</static> <pose>12 12 0.5 0 0 0</pose>
+      <link name="l">
+        <collision name="c"><geometry><box><size>2.2 2.2 1.0</size></box></geometry></collision>
+        <visual name="v"><geometry><box><size>2.2 2.2 1.0</size></box></geometry><material><ambient>0.60 0.45 0.28 1</ambient></material></visual>
+      </link>
+    </model>
+    <model name="corner_stack_sw">
+      <static>true</static> <pose>-12 -12 0.5 0 0 0</pose>
+      <link name="l">
+        <collision name="c"><geometry><box><size>2.2 2.2 1.0</size></box></geometry></collision>
+        <visual name="v"><geometry><box><size>2.2 2.2 1.0</size></box></geometry><material><ambient>0.60 0.45 0.28 1</ambient></material></visual>
+      </link>
+    </model>
+    <model name="corner_stack_se">
+      <static>true</static> <pose>12 -12 0.5 0 0 0</pose>
+      <link name="l">
+        <collision name="c"><geometry><box><size>2.2 2.2 1.0</size></box></geometry></collision>
+        <visual name="v"><geometry><box><size>2.2 2.2 1.0</size></box></geometry><material><ambient>0.60 0.45 0.28 1</ambient></material></visual>
+      </link>
+    </model>
+
+    <!-- Two long shelf rows -->
+    <model name="shelf_long_1">
+      <static>true</static> <pose>0 4 1 0 0 0</pose>
+      <link name="l">
+        <collision name="c"><geometry><box><size>14 0.6 2</size></box></geometry></collision>
+        <visual name="v"><geometry><box><size>14 0.6 2</size></box></geometry>
+          <material><script><uri>file://media/materials/scripts/gazebo.material</uri><name>Gazebo/DarkGrey</name></script></material>
+        </visual>
+      </link>
+    </model>
+    <model name="shelf_long_2">
+      <static>true</static> <pose>0 -4 1 0 0 0</pose>
+      <link name="l">
+        <collision name="c"><geometry><box><size>14 0.6 2</size></box></geometry></collision>
+        <visual name="v"><geometry><box><size>14 0.6 2</size></box></geometry>
+          <material><script><uri>file://media/materials/scripts/gazebo.material</uri><name>Gazebo/DarkGrey</name></script></material>
+        </visual>
+      </link>
+    </model>
+
+    <!-- A diagonal divider (thin, wood-ish) -->
+<!-- ==========================================================
+         CHARGING STATIONS (4) + label on the floor: "CHG"
+         ========================================================== -->
+
+    <!-- Pads (1.5 x 1.5) -->
+    <model name="charge_station_0">
+      <static>true</static> <pose>6 12.6 0.01 0 0 0</pose>
+      <link name="link">
+        <collision name="c"><geometry><box><size>1.5 1.5 0.01</size></box></geometry></collision>
+        <visual name="v"><geometry><box><size>1.5 1.5 0.01</size></box></geometry>
+          <material><script><uri>file://media/materials/scripts/gazebo.material</uri><name>Gazebo/Yellow</name></script></material>
+        </visual>
+      </link>
+    </model>
+    <model name="charge_station_1">
+      <static>true</static> <pose>-6 -12.6 0.01 0 0 0</pose>
+      <link name="link">
+        <collision name="c"><geometry><box><size>1.5 1.5 0.01</size></box></geometry></collision>
+        <visual name="v"><geometry><box><size>1.5 1.5 0.01</size></box></geometry>
+          <material><script><uri>file://media/materials/scripts/gazebo.material</uri><name>Gazebo/Yellow</name></script></material>
+        </visual>
+      </link>
+    </model>
+    <model name="charge_station_2">
+      <static>true</static> <pose>12.6 -6 0.01 0 0 0</pose>
+      <link name="link">
+        <collision name="c"><geometry><box><size>1.5 1.5 0.01</size></box></geometry></collision>
+        <visual name="v"><geometry><box><size>1.5 1.5 0.01</size></box></geometry>
+          <material><script><uri>file://media/materials/scripts/gazebo.material</uri><name>Gazebo/Yellow</name></script></material>
+        </visual>
+      </link>
+    </model>
+    <model name="charge_station_3">
+      <static>true</static> <pose>-12.6 6 0.01 0 0 0</pose>
+      <link name="link">
+        <collision name="c"><geometry><box><size>1.5 1.5 0.01</size></box></geometry></collision>
+        <visual name="v"><geometry><box><size>1.5 1.5 0.01</size></box></geometry>
+          <material><script><uri>file://media/materials/scripts/gazebo.material</uri><name>Gazebo/Yellow</name></script></material>
+        </visual>
+      </link>
+    </model>
+
+    <!-- CHG labels (blue) - placed on top of pads -->
+    <!-- Each label centered on its station: same offsets, different world pose -->
+    <model name="charge_label_0">
+      <static>true</static> <pose>6 12.6 0.02 0 0 0</pose>
+      <link name="C_v"><pose>-0.55 0 0 0 0 0</pose><visual name="v"><geometry><box><size>0.08 0.50 0.01</size></box></geometry><material><script><uri>file://media/materials/scripts/gazebo.material</uri><name>Gazebo/Blue</name></script></material></visual></link>
+      <link name="C_t"><pose>-0.42 0.18 0 0 0 0</pose><visual name="v"><geometry><box><size>0.34 0.08 0.01</size></box></geometry><material><script><uri>file://media/materials/scripts/gazebo.material</uri><name>Gazebo/Blue</name></script></material></visual></link>
+      <link name="C_b"><pose>-0.42 -0.18 0 0 0 0</pose><visual name="v"><geometry><box><size>0.34 0.08 0.01</size></box></geometry><material><script><uri>file://media/materials/scripts/gazebo.material</uri><name>Gazebo/Blue</name></script></material></visual></link>
+
+      <link name="H_l"><pose>0.00 0 0 0 0 0</pose><visual name="v"><geometry><box><size>0.08 0.50 0.01</size></box></geometry><material><script><uri>file://media/materials/scripts/gazebo.material</uri><name>Gazebo/Blue</name></script></material></visual></link>
+      <link name="H_r"><pose>0.26 0 0 0 0 0</pose><visual name="v"><geometry><box><size>0.08 0.50 0.01</size></box></geometry><material><script><uri>file://media/materials/scripts/gazebo.material</uri><name>Gazebo/Blue</name></script></material></visual></link>
+      <link name="H_m"><pose>0.13 0 0 0 0 0</pose><visual name="v"><geometry><box><size>0.34 0.08 0.01</size></box></geometry><material><script><uri>file://media/materials/scripts/gazebo.material</uri><name>Gazebo/Blue</name></script></material></visual></link>
+
+      <link name="G_v"><pose>0.70 0 0 0 0 0</pose><visual name="v"><geometry><box><size>0.08 0.50 0.01</size></box></geometry><material><script><uri>file://media/materials/scripts/gazebo.material</uri><name>Gazebo/Blue</name></script></material></visual></link>
+      <link name="G_t"><pose>0.83 0.18 0 0 0 0</pose><visual name="v"><geometry><box><size>0.34 0.08 0.01</size></box></geometry><material><script><uri>file://media/materials/scripts/gazebo.material</uri><name>Gazebo/Blue</name></script></material></visual></link>
+      <link name="G_b"><pose>0.83 -0.18 0 0 0 0</pose><visual name="v"><geometry><box><size>0.34 0.08 0.01</size></box></geometry><material><script><uri>file://media/materials/scripts/gazebo.material</uri><name>Gazebo/Blue</name></script></material></visual></link>
+      <link name="G_m"><pose>0.86 0.00 0 0 0 0</pose><visual name="v"><geometry><box><size>0.28 0.08 0.01</size></box></geometry><material><script><uri>file://media/materials/scripts/gazebo.material</uri><name>Gazebo/Blue</name></script></material></visual></link>
+      <link name="G_r"><pose>1.00 -0.06 0 0 0 0</pose><visual name="v"><geometry><box><size>0.08 0.28 0.01</size></box></geometry><material><script><uri>file://media/materials/scripts/gazebo.material</uri><name>Gazebo/Blue</name></script></material></visual></link>
+    </model>
+
+    <model name="charge_label_1">
+      <static>true</static> <pose>-6 -12.6 0.02 0 0 0</pose>
+      <link name="C_v"><pose>-0.55 0 0 0 0 0</pose><visual name="v"><geometry><box><size>0.08 0.50 0.01</size></box></geometry><material><script><uri>file://media/materials/scripts/gazebo.material</uri><name>Gazebo/Blue</name></script></material></visual></link>
+      <link name="C_t"><pose>-0.42 0.18 0 0 0 0</pose><visual name="v"><geometry><box><size>0.34 0.08 0.01</size></box></geometry><material><script><uri>file://media/materials/scripts/gazebo.material</uri><name>Gazebo/Blue</name></script></material></visual></link>
+      <link name="C_b"><pose>-0.42 -0.18 0 0 0 0</pose><visual name="v"><geometry><box><size>0.34 0.08 0.01</size></box></geometry><material><script><uri>file://media/materials/scripts/gazebo.material</uri><name>Gazebo/Blue</name></script></material></visual></link>
+
+      <link name="H_l"><pose>0.00 0 0 0 0 0</pose><visual name="v"><geometry><box><size>0.08 0.50 0.01</size></box></geometry><material><script><uri>file://media/materials/scripts/gazebo.material</uri><name>Gazebo/Blue</name></script></material></visual></link>
+      <link name="H_r"><pose>0.26 0 0 0 0 0</pose><visual name="v"><geometry><box><size>0.08 0.50 0.01</size></box></geometry><material><script><uri>file://media/materials/scripts/gazebo.material</uri><name>Gazebo/Blue</name></script></material></visual></link>
+      <link name="H_m"><pose>0.13 0 0 0 0 0</pose><visual name="v"><geometry><box><size>0.34 0.08 0.01</size></box></geometry><material><script><uri>file://media/materials/scripts/gazebo.material</uri><name>Gazebo/Blue</name></script></material></visual></link>
+
+      <link name="G_v"><pose>0.70 0 0 0 0 0</pose><visual name="v"><geometry><box><size>0.08 0.50 0.01</size></box></geometry><material><script><uri>file://media/materials/scripts/gazebo.material</uri><name>Gazebo/Blue</name></script></material></visual></link>
+      <link name="G_t"><pose>0.83 0.18 0 0 0 0</pose><visual name="v"><geometry><box><size>0.34 0.08 0.01</size></box></geometry><material><script><uri>file://media/materials/scripts/gazebo.material</uri><name>Gazebo/Blue</name></script></material></visual></link>
+      <link name="G_b"><pose>0.83 -0.18 0 0 0 0</pose><visual name="v"><geometry><box><size>0.34 0.08 0.01</size></box></geometry><material><script><uri>file://media/materials/scripts/gazebo.material</uri><name>Gazebo/Blue</name></script></material></visual></link>
+      <link name="G_m"><pose>0.86 0.00 0 0 0 0</pose><visual name="v"><geometry><box><size>0.28 0.08 0.01</size></box></geometry><material><script><uri>file://media/materials/scripts/gazebo.material</uri><name>Gazebo/Blue</name></script></material></visual></link>
+      <link name="G_r"><pose>1.00 -0.06 0 0 0 0</pose><visual name="v"><geometry><box><size>0.08 0.28 0.01</size></box></geometry><material><script><uri>file://media/materials/scripts/gazebo.material</uri><name>Gazebo/Blue</name></script></material></visual></link>
+    </model>
+    <model name="charge_label_2">
+      <static>true</static> <pose>12.6 -6 0.02 0 0 0</pose>
+      <link name="C_v"><pose>-0.55 0 0 0 0 0</pose><visual name="v"><geometry><box><size>0.08 0.50 0.01</size></box></geometry><material><script><uri>file://media/materials/scripts/gazebo.material</uri><name>Gazebo/Blue</name></script></material></visual></link>
+      <link name="C_t"><pose>-0.42 0.18 0 0 0 0</pose><visual name="v"><geometry><box><size>0.34 0.08 0.01</size></box></geometry><material><script><uri>file://media/materials/scripts/gazebo.material</uri><name>Gazebo/Blue</name></script></material></visual></link>
+      <link name="C_b"><pose>-0.42 -0.18 0 0 0 0</pose><visual name="v"><geometry><box><size>0.34 0.08 0.01</size></box></geometry><material><script><uri>file://media/materials/scripts/gazebo.material</uri><name>Gazebo/Blue</name></script></material></visual></link>
+
+      <link name="H_l"><pose>0.00 0 0 0 0 0</pose><visual name="v"><geometry><box><size>0.08 0.50 0.01</size></box></geometry><material><script><uri>file://media/materials/scripts/gazebo.material</uri><name>Gazebo/Blue</name></script></material></visual></link>
+      <link name="H_r"><pose>0.26 0 0 0 0 0</pose><visual name="v"><geometry><box><size>0.08 0.50 0.01</size></box></geometry><material><script><uri>file://media/materials/scripts/gazebo.material</uri><name>Gazebo/Blue</name></script></material></visual></link>
+      <link name="H_m"><pose>0.13 0 0 0 0 0</pose><visual name="v"><geometry><box><size>0.34 0.08 0.01</size></box></geometry><material><script><uri>file://media/materials/scripts/gazebo.material</uri><name>Gazebo/Blue</name></script></material></visual></link>
+
+      <link name="G_v"><pose>0.70 0 0 0 0 0</pose><visual name="v"><geometry><box><size>0.08 0.50 0.01</size></box></geometry><material><script><uri>file://media/materials/scripts/gazebo.material</uri><name>Gazebo/Blue</name></script></material></visual></link>
+      <link name="G_t"><pose>0.83 0.18 0 0 0 0</pose><visual name="v"><geometry><box><size>0.34 0.08 0.01</size></box></geometry><material><script><uri>file://media/materials/scripts/gazebo.material</uri><name>Gazebo/Blue</name></script></material></visual></link>
+      <link name="G_b"><pose>0.83 -0.18 0 0 0 0</pose><visual name="v"><geometry><box><size>0.34 0.08 0.01</size></box></geometry><material><script><uri>file://media/materials/scripts/gazebo.material</uri><name>Gazebo/Blue</name></script></material></visual></link>
+      <link name="G_m"><pose>0.86 0.00 0 0 0 0</pose><visual name="v"><geometry><box><size>0.28 0.08 0.01</size></box></geometry><material><script><uri>file://media/materials/scripts/gazebo.material</uri><name>Gazebo/Blue</name></script></material></visual></link>
+      <link name="G_r"><pose>1.00 -0.06 0 0 0 0</pose><visual name="v"><geometry><box><size>0.08 0.28 0.01</size></box></geometry><material><script><uri>file://media/materials/scripts/gazebo.material</uri><name>Gazebo/Blue</name></script></material></visual></link>
+    </model>
+    <model name="charge_label_3">
+      <static>true</static> <pose>-12.6 6 0.02 0 0 0</pose>
+      <link name="C_v"><pose>-0.55 0 0 0 0 0</pose><visual name="v"><geometry><box><size>0.08 0.50 0.01</size></box></geometry><material><script><uri>file://media/materials/scripts/gazebo.material</uri><name>Gazebo/Blue</name></script></material></visual></link>
+      <link name="C_t"><pose>-0.42 0.18 0 0 0 0</pose><visual name="v"><geometry><box><size>0.34 0.08 0.01</size></box></geometry><material><script><uri>file://media/materials/scripts/gazebo.material</uri><name>Gazebo/Blue</name></script></material></visual></link>
+      <link name="C_b"><pose>-0.42 -0.18 0 0 0 0</pose><visual name="v"><geometry><box><size>0.34 0.08 0.01</size></box></geometry><material><script><uri>file://media/materials/scripts/gazebo.material</uri><name>Gazebo/Blue</name></script></material></visual></link>
+
+      <link name="H_l"><pose>0.00 0 0 0 0 0</pose><visual name="v"><geometry><box><size>0.08 0.50 0.01</size></box></geometry><material><script><uri>file://media/materials/scripts/gazebo.material</uri><name>Gazebo/Blue</name></script></material></visual></link>
+      <link name="H_r"><pose>0.26 0 0 0 0 0</pose><visual name="v"><geometry><box><size>0.08 0.50 0.01</size></box></geometry><material><script><uri>file://media/materials/scripts/gazebo.material</uri><name>Gazebo/Blue</name></script></material></visual></link>
+      <link name="H_m"><pose>0.13 0 0 0 0 0</pose><visual name="v"><geometry><box><size>0.34 0.08 0.01</size></box></geometry><material><script><uri>file://media/materials/scripts/gazebo.material</uri><name>Gazebo/Blue</name></script></material></visual></link>
+
+      <link name="G_v"><pose>0.70 0 0 0 0 0</pose><visual name="v"><geometry><box><size>0.08 0.50 0.01</size></box></geometry><material><script><uri>file://media/materials/scripts/gazebo.material</uri><name>Gazebo/Blue</name></script></material></visual></link>
+      <link name="G_t"><pose>0.83 0.18 0 0 0 0</pose><visual name="v"><geometry><box><size>0.34 0.08 0.01</size></box></geometry><material><script><uri>file://media/materials/scripts/gazebo.material</uri><name>Gazebo/Blue</name></script></material></visual></link>
+      <link name="G_b"><pose>0.83 -0.18 0 0 0 0</pose><visual name="v"><geometry><box><size>0.34 0.08 0.01</size></box></geometry><material><script><uri>file://media/materials/scripts/gazebo.material</uri><name>Gazebo/Blue</name></script></material></visual></link>
+      <link name="G_m"><pose>0.86 0.00 0 0 0 0</pose><visual name="v"><geometry><box><size>0.28 0.08 0.01</size></box></geometry><material><script><uri>file://media/materials/scripts/gazebo.material</uri><name>Gazebo/Blue</name></script></material></visual></link>
+      <link name="G_r"><pose>1.00 -0.06 0 0 0 0</pose><visual name="v"><geometry><box><size>0.08 0.28 0.01</size></box></geometry><material><script><uri>file://media/materials/scripts/gazebo.material</uri><name>Gazebo/Blue</name></script></material></visual></link>
+    </model>
+
+  </world>
+</sdf>

@@ -1,0 +1,137 @@
+####################################################################################################################################################################################################
+############################################################ Terminal ##############################################################################################################################
+cd ~/neo_multi_ws
+source /opt/ros/humble/setup.bash
+source ~/neobotix_workspace/install/setup.bash
+source ~/neo_multi_ws/install/setup.bash
+source /usr/share/gazebo/setup.bash
+
+export ROS_DOMAIN_ID=0
+export ROS2CLI_DISABLE_DAEMON=1
+export FASTDDS_SHM_TRANSPORT=0
+export GAZEBO_MODEL_DATABASE_URI=""
+
+ros2 launch neo_simulation2 multi_robot_simulation.launch.py \
+  world:=/home/super/neo_multi_ws/src/neo_simulation2/worlds/neo_workshop.world\
+  headless:=false \
+  number_of_robots:=4 \
+  spawn_x:="[0, 2, -2.5,-2.5]" \
+  spawn_y:="[0, 2, 2.5, -2.5]" 
+
+
+
+####################################################################################################################################################################################################
+############################################################ Terminal ##############################################################################################################################
+
+cd ~/neo_multi_ws
+source /opt/ros/humble/setup.bash
+source ~/neobotix_workspace/install/setup.bash
+source ~/neo_multi_ws/install/setup.bash
+source /usr/share/gazebo/setup.bash
+
+export ROS_DOMAIN_ID=0
+export ROS2CLI_DISABLE_DAEMON=1
+export FASTDDS_SHM_TRANSPORT=0
+export GAZEBO_MODEL_DATABASE_URI=""
+
+
+ros2 launch neo_simulation2 multi_robot_simulation.launch.py \
+    world:=/home/super/neo_multi_ws/src/neo_simulation2/worlds/warbot_enviroment_1.world \
+    headless:=false \
+    number_of_robots:=4 \
+  spawn_x:="[6.0, -6.0, 12.6, -12.6]" \
+  spawn_y:="[12.6, -12.6, -6.0, 6.0]"
+    
+####################################################################################################################################################################################################
+############################################################ Terminal ##############################################################################################################################
+
+cd ~/neo_multi_ws
+source /opt/ros/humble/setup.bash
+source ~/neobotix_workspace/install/setup.bash
+source ~/neo_multi_ws/install/setup.bash
+source /usr/share/gazebo/setup.bash
+
+export ROS_DOMAIN_ID=0
+export ROS2CLI_DISABLE_DAEMON=1
+export FASTDDS_SHM_TRANSPORT=0
+export GAZEBO_MODEL_DATABASE_URI=""
+
+
+ros2 launch neo_simulation2 multi_robot_simulation.launch.py \
+    world:=/home/super/neo_multi_ws/src/neo_simulation2/worlds/warbot_enviroment_2.world \
+    headless:=false \
+    number_of_robots:=4 \
+  spawn_x:="[0.1, 0.1, 6.0879, -6.0879]" \
+  spawn_y:="[9.4638, -9.4638, 0.0, 0.0]" 
+
+
+####################################################################################################################################################################################################
+############################################################ Terminal ##############################################################################################################################
+
+cd ~/neo_multi_ws
+source /opt/ros/humble/setup.bash
+source ~/neobotix_workspace/install/setup.bash
+source ~/neo_multi_ws/install/setup.bash
+source /usr/share/gazebo/setup.bash
+
+export ROS_DOMAIN_ID=0
+export ROS2CLI_DISABLE_DAEMON=1
+export FASTDDS_SHM_TRANSPORT=0
+export GAZEBO_MODEL_DATABASE_URI=""
+
+
+ros2 launch neo_simulation2 multi_robot_simulation.launch.py  \
+    world:=/home/super/neo_multi_ws/src/neo_simulation2/worlds/warbot_enviroment_3.world \
+    headless:=false \
+    number_of_robots:=4 \
+   spawn_x:="[5.2, -5.5, 3.7, -4]" \
+   spawn_y:="[2.8, -2.8, -8.6, 8.7]"
+
+
+
+####################################################################################################################################################################################################
+############################################################ Terminal ##############################################################################################################################
+
+cd ~/neo_multi_ws
+source /opt/ros/humble/setup.bash
+source ~/neobotix_workspace/install/setup.bash
+source ~/neo_multi_ws/install/setup.bash
+source /usr/share/gazebo/setup.bash
+
+export ROS_DOMAIN_ID=0
+export ROS2CLI_DISABLE_DAEMON=1
+export FASTDDS_SHM_TRANSPORT=0
+export GAZEBO_MODEL_DATABASE_URI=""
+
+
+ros2 launch neo_simulation2 multi_robot_simulation.launch.py  \
+    world:=/home/super/neo_multi_ws/src/neo_simulation2/worlds/warbot_enviroment_4.world \
+    headless:=false \
+    number_of_robots:=4 \
+  spawn_x:="[4.0, -4.0, 7.4, -7.4]" \
+  spawn_y:="[7.4, -7.4, -4.0, 4.0]"
+
+####################################################################################################################################################################################################
+############################################################ Terminal ##############################################################################################################################
+
+cd ~/neo_multi_ws
+source /opt/ros/humble/setup.bash
+source ~/neobotix_workspace/install/setup.bash
+source ~/neo_multi_ws/install/setup.bash
+source /usr/share/gazebo/setup.bash
+
+export ROS_DOMAIN_ID=0
+export ROS2CLI_DISABLE_DAEMON=1
+export FASTDDS_SHM_TRANSPORT=0
+export GAZEBO_MODEL_DATABASE_URI=""
+
+
+ros2 launch neo_simulation2 multi_robot_simulation.launch.py  \
+    world:=/home/super/neo_multi_ws/src/neo_simulation2/worlds/warebot.world \
+    headless:=false \
+    number_of_robots:=4 \
+  spawn_x:="[-19.0, 0.0, 0.0, 19.0]" \
+  spawn_y:="[0.0, -19.0, 19.0, 0.0]"
+    
+####################################################################################################################################################################################################
+####################################################################################################################################################################################################

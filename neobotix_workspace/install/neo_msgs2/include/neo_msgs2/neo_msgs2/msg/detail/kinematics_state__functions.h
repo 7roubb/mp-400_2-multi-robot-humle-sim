@@ -1,0 +1,1 @@
+/home/super/neobotix_workspace/build/neo_msgs2/rosidl_generator_c/neo_msgs2/msg/detail/kinematics_state__functions.h

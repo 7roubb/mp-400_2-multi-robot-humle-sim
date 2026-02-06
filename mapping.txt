@@ -1,0 +1,55 @@
+###################################################################################################################################################################################################
+############################################################ Terminal 1 — Gazebo ##################################################################################################################
+cd ~/Warbot_ws
+source /opt/ros/humble/setup.bash
+source ~/Warbot_ws/install/setup.bash
+source /usr/share/gazebo/setup.bash
+
+export ROS_DOMAIN_ID=0
+export ROS2CLI_DISABLE_DAEMON=1
+export FASTDDS_SHM_TRANSPORT=0
+export GAZEBO_MODEL_DATABASE_URI=""
+
+
+ros2 launch neo_simulation2 simulation.launch.py my_robot:=mpo_700 world:=/home/super/neo_multi_ws/src/neo_simulation2/worlds/neo_workshop.world 
+ros2 launch neo_simulation2 simulation.launch.py my_robot:=mpo_700 world:=/home/super/neo_multi_ws/src/neo_simulation2/worlds/warbot_enviroment_1.world 
+ros2 launch neo_simulation2 simulation.launch.py my_robot:=mpo_700 world:=/home/super/neo_multi_ws/src/neo_simulation2/worlds/warbot_enviroment_2.world
+ros2 launch neo_simulation2 simulation.launch.py my_robot:=mpo_700 world:=/home/super/neo_multi_ws/src/neo_simulation2/worlds/warbot_enviroment_3.world
+ros2 launch neo_simulation2 simulation.launch.py my_robot:=mpo_700 world:=/home/super/neo_multi_ws/src/neo_simulation2/worlds/warbot_enviroment_4.world
+ros2 launch neo_simulation2 simulation.launch.py my_robot:=mpo_700 world:=/home/super/neo_multi_ws/src/neo_simulation2/worlds/warebot.world
+ros2 launch neo_simulation2 simulation.launch.py my_robot:=mpo_700 world:=/home/super/neo_multi_ws/src/neo_simulation2/worlds/aws.world 
+
+
+###################################################################################################################################################################################################
+############################################################Terminal 2 — slam  ##############################################################################################################
+
+cd ~/Warbot_ws
+source /opt/ros/humble/setup.bash
+source ~/Warbot_ws/install/setup.bash
+
+ros2 launch slam_toolbox online_async_launch.py \
+  use_sim_time:=true 
+
+###################################################################################################################################################################################################
+############################################################  Terminal 3 — RViz  ##################################################################################################################
+
+cd ~/Warbot_ws
+
+source /opt/ros/humble/setup.bash
+source ~/Warbot_ws/install/setup.bash
+
+ros2 launch neo_nav2_bringup rviz_launch.py
+
+
+####################################################################################################################################################################################################
+############################################################  Terminal 4 — save map  #############################################################################################################
+
+cd ~/neo_multi_ws
+source /opt/ros/humble/setup.bash
+
+ros2 run nav2_map_server map_saver_cli -f ~/neo_multi_ws/src/neo_simulation2/maps/warbot_enviroment_1
+####################################################################################################################################################################################################
+
+
+
+

@@ -1,0 +1,14 @@
+{
+	"backtraceGraph" : 
+	{
+		"commands" : [],
+		"files" : [],
+		"nodes" : []
+	},
+	"installers" : [],
+	"paths" : 
+	{
+		"build" : "neo_msgs2__py",
+		"source" : "/home/super/neobotix_workspace/build/neo_msgs2/neo_msgs2__py"
+	}
+}

@@ -1,0 +1,23 @@
+running develop
+running egg_info
+creating neo_fleet_safety.egg-info
+writing neo_fleet_safety.egg-info/PKG-INFO
+writing dependency_links to neo_fleet_safety.egg-info/dependency_links.txt
+writing entry points to neo_fleet_safety.egg-info/entry_points.txt
+writing requirements to neo_fleet_safety.egg-info/requires.txt
+writing top-level names to neo_fleet_safety.egg-info/top_level.txt
+writing manifest file 'neo_fleet_safety.egg-info/SOURCES.txt'
+reading manifest file 'neo_fleet_safety.egg-info/SOURCES.txt'
+writing manifest file 'neo_fleet_safety.egg-info/SOURCES.txt'
+running build_ext
+Creating /home/super/neo_multi_ws/install/neo_fleet_safety/lib/python3.10/site-packages/neo-fleet-safety.egg-link (link to .)
+Installing deadlock_breaker script to /home/super/neo_multi_ws/install/neo_fleet_safety/lib/neo_fleet_safety
+Installing yield_manager script to /home/super/neo_multi_ws/install/neo_fleet_safety/lib/neo_fleet_safety
+
+Installed /home/super/neo_multi_ws/build/neo_fleet_safety
+running symlink_data
+creating /home/super/neo_multi_ws/install/neo_fleet_safety/share/ament_index
+creating /home/super/neo_multi_ws/install/neo_fleet_safety/share/ament_index/resource_index
+creating /home/super/neo_multi_ws/install/neo_fleet_safety/share/ament_index/resource_index/packages
+symbolically linking /home/super/neo_multi_ws/build/neo_fleet_safety/resource/neo_fleet_safety -> /home/super/neo_multi_ws/install/neo_fleet_safety/share/ament_index/resource_index/packages
+symbolically linking /home/super/neo_multi_ws/build/neo_fleet_safety/package.xml -> /home/super/neo_multi_ws/install/neo_fleet_safety/share/neo_fleet_safety

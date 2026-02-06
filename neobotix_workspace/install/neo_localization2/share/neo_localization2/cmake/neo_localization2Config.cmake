@@ -1,0 +1,1 @@
+/home/super/neobotix_workspace/build/neo_localization2/ament_cmake_core/neo_localization2Config.cmake

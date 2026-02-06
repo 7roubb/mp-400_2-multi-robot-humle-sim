@@ -1,0 +1,20 @@
+[1.189s] Invoking command in '/home/super/neo_multi_ws/build/neo_fleet_safety': PYTHONPATH=/home/super/neo_multi_ws/build/neo_fleet_safety/prefix_override:/usr/lib/python3/dist-packages/colcon_core/task/python/colcon_distutils_commands:/home/super/neo_multi_ws/install/neo_fleet_safety/lib/python3.10/site-packages:${PYTHONPATH} /usr/bin/python3 -W ignore:setup.py install is deprecated -W ignore:easy_install command is deprecated setup.py develop --editable --build-directory /home/super/neo_multi_ws/build/neo_fleet_safety/build --no-deps symlink_data
+[1.512s] running develop
+[1.726s] running egg_info
+[1.727s] writing neo_fleet_safety.egg-info/PKG-INFO
+[1.727s] writing dependency_links to neo_fleet_safety.egg-info/dependency_links.txt
+[1.727s] writing entry points to neo_fleet_safety.egg-info/entry_points.txt
+[1.728s] writing requirements to neo_fleet_safety.egg-info/requires.txt
+[1.728s] writing top-level names to neo_fleet_safety.egg-info/top_level.txt
+[1.729s] reading manifest file 'neo_fleet_safety.egg-info/SOURCES.txt'
+[1.731s] writing manifest file 'neo_fleet_safety.egg-info/SOURCES.txt'
+[1.733s] running build_ext
+[1.733s] Creating /home/super/neo_multi_ws/install/neo_fleet_safety/lib/python3.10/site-packages/neo-fleet-safety.egg-link (link to .)
+[1.734s] Installing deadlock_breaker script to /home/super/neo_multi_ws/install/neo_fleet_safety/lib/neo_fleet_safety
+[1.734s] Installing fleet_speed_limit script to /home/super/neo_multi_ws/install/neo_fleet_safety/lib/neo_fleet_safety
+[1.734s] Installing multi_robot_awareness script to /home/super/neo_multi_ws/install/neo_fleet_safety/lib/neo_fleet_safety
+[1.735s] Installing yield_manager script to /home/super/neo_multi_ws/install/neo_fleet_safety/lib/neo_fleet_safety
+[1.735s] 
+[1.735s] Installed /home/super/neo_multi_ws/build/neo_fleet_safety
+[1.735s] running symlink_data
+[1.773s] Invoked command in '/home/super/neo_multi_ws/build/neo_fleet_safety' returned '0': PYTHONPATH=/home/super/neo_multi_ws/build/neo_fleet_safety/prefix_override:/usr/lib/python3/dist-packages/colcon_core/task/python/colcon_distutils_commands:/home/super/neo_multi_ws/install/neo_fleet_safety/lib/python3.10/site-packages:${PYTHONPATH} /usr/bin/python3 -W ignore:setup.py install is deprecated -W ignore:easy_install command is deprecated setup.py develop --editable --build-directory /home/super/neo_multi_ws/build/neo_fleet_safety/build --no-deps symlink_data

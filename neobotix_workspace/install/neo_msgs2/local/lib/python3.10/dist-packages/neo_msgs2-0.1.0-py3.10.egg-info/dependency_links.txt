@@ -1,0 +1,1 @@
+/home/super/neobotix_workspace/build/neo_msgs2/ament_cmake_python/neo_msgs2/neo_msgs2.egg-info/dependency_links.txt

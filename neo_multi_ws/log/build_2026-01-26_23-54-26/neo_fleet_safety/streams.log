@@ -1,0 +1,41 @@
+[1.180s] Invoking command in '/home/super/neo_multi_ws/build/neo_fleet_safety': PYTHONPATH=/home/super/neo_multi_ws/build/neo_fleet_safety/prefix_override:/usr/lib/python3/dist-packages/colcon_core/task/python/colcon_distutils_commands:/home/super/neo_multi_ws/install/neo_fleet_safety/lib/python3.10/site-packages:${PYTHONPATH} /usr/bin/python3 -W ignore:setup.py install is deprecated -W ignore:easy_install command is deprecated setup.py develop --uninstall --editable --build-directory /home/super/neo_multi_ws/build/neo_fleet_safety/build
+[1.601s] running develop
+[1.920s] Removing /home/super/neo_multi_ws/install/neo_fleet_safety/lib/python3.10/site-packages/neo-fleet-safety.egg-link (link to .)
+[1.978s] Invoked command in '/home/super/neo_multi_ws/build/neo_fleet_safety' returned '0': PYTHONPATH=/home/super/neo_multi_ws/build/neo_fleet_safety/prefix_override:/usr/lib/python3/dist-packages/colcon_core/task/python/colcon_distutils_commands:/home/super/neo_multi_ws/install/neo_fleet_safety/lib/python3.10/site-packages:${PYTHONPATH} /usr/bin/python3 -W ignore:setup.py install is deprecated -W ignore:easy_install command is deprecated setup.py develop --uninstall --editable --build-directory /home/super/neo_multi_ws/build/neo_fleet_safety/build
+[1.980s] Invoking command in '/home/super/neo_multi_ws/src/neo_fleet_safety': PYTHONPATH=/home/super/neo_multi_ws/build/neo_fleet_safety/prefix_override:/usr/lib/python3/dist-packages/colcon_core/task/python/colcon_distutils_commands:/home/super/neo_multi_ws/install/neo_fleet_safety/lib/python3.10/site-packages:${PYTHONPATH} /usr/bin/python3 -W ignore:setup.py install is deprecated -W ignore:easy_install command is deprecated setup.py egg_info --egg-base ../../build/neo_fleet_safety build --build-base /home/super/neo_multi_ws/build/neo_fleet_safety/build install --record /home/super/neo_multi_ws/build/neo_fleet_safety/install.log --single-version-externally-managed install_data --force
+[2.371s] running egg_info
+[2.372s] writing ../../build/neo_fleet_safety/neo_fleet_safety.egg-info/PKG-INFO
+[2.373s] writing dependency_links to ../../build/neo_fleet_safety/neo_fleet_safety.egg-info/dependency_links.txt
+[2.373s] writing entry points to ../../build/neo_fleet_safety/neo_fleet_safety.egg-info/entry_points.txt
+[2.373s] writing requirements to ../../build/neo_fleet_safety/neo_fleet_safety.egg-info/requires.txt
+[2.373s] writing top-level names to ../../build/neo_fleet_safety/neo_fleet_safety.egg-info/top_level.txt
+[2.377s] reading manifest file '../../build/neo_fleet_safety/neo_fleet_safety.egg-info/SOURCES.txt'
+[2.379s] writing manifest file '../../build/neo_fleet_safety/neo_fleet_safety.egg-info/SOURCES.txt'
+[2.379s] running build
+[2.379s] running build_py
+[2.380s] running install
+[2.380s] running install_lib
+[2.381s] creating /home/super/neo_multi_ws/install/neo_fleet_safety/lib/python3.10/site-packages/neo_fleet_safety
+[2.381s] copying /home/super/neo_multi_ws/build/neo_fleet_safety/build/lib/neo_fleet_safety/yield_manager.py -> /home/super/neo_multi_ws/install/neo_fleet_safety/lib/python3.10/site-packages/neo_fleet_safety
+[2.382s] copying /home/super/neo_multi_ws/build/neo_fleet_safety/build/lib/neo_fleet_safety/__init__.py -> /home/super/neo_multi_ws/install/neo_fleet_safety/lib/python3.10/site-packages/neo_fleet_safety
+[2.382s] copying /home/super/neo_multi_ws/build/neo_fleet_safety/build/lib/neo_fleet_safety/deadlock_breaker.py -> /home/super/neo_multi_ws/install/neo_fleet_safety/lib/python3.10/site-packages/neo_fleet_safety
+[2.382s] copying /home/super/neo_multi_ws/build/neo_fleet_safety/build/lib/neo_fleet_safety/multi_robot_awareness.py -> /home/super/neo_multi_ws/install/neo_fleet_safety/lib/python3.10/site-packages/neo_fleet_safety
+[2.382s] copying /home/super/neo_multi_ws/build/neo_fleet_safety/build/lib/neo_fleet_safety/fleet_speed_limit.py -> /home/super/neo_multi_ws/install/neo_fleet_safety/lib/python3.10/site-packages/neo_fleet_safety
+[2.383s] byte-compiling /home/super/neo_multi_ws/install/neo_fleet_safety/lib/python3.10/site-packages/neo_fleet_safety/yield_manager.py to yield_manager.cpython-310.pyc
+[2.385s] byte-compiling /home/super/neo_multi_ws/install/neo_fleet_safety/lib/python3.10/site-packages/neo_fleet_safety/__init__.py to __init__.cpython-310.pyc
+[2.385s] byte-compiling /home/super/neo_multi_ws/install/neo_fleet_safety/lib/python3.10/site-packages/neo_fleet_safety/deadlock_breaker.py to deadlock_breaker.cpython-310.pyc
+[2.387s] byte-compiling /home/super/neo_multi_ws/install/neo_fleet_safety/lib/python3.10/site-packages/neo_fleet_safety/multi_robot_awareness.py to multi_robot_awareness.cpython-310.pyc
+[2.388s] byte-compiling /home/super/neo_multi_ws/install/neo_fleet_safety/lib/python3.10/site-packages/neo_fleet_safety/fleet_speed_limit.py to fleet_speed_limit.cpython-310.pyc
+[2.389s] running install_data
+[2.389s] copying resource/neo_fleet_safety -> /home/super/neo_multi_ws/install/neo_fleet_safety/share/ament_index/resource_index/packages
+[2.390s] copying package.xml -> /home/super/neo_multi_ws/install/neo_fleet_safety/share/neo_fleet_safety
+[2.390s] copying launch/fleet_safety.launch.py -> /home/super/neo_multi_ws/install/neo_fleet_safety/share/neo_fleet_safety/launch
+[2.390s] running install_egg_info
+[2.392s] Copying ../../build/neo_fleet_safety/neo_fleet_safety.egg-info to /home/super/neo_multi_ws/install/neo_fleet_safety/lib/python3.10/site-packages/neo_fleet_safety-0.0.0-py3.10.egg-info
+[2.393s] running install_scripts
+[2.426s] Installing deadlock_breaker script to /home/super/neo_multi_ws/install/neo_fleet_safety/lib/neo_fleet_safety
+[2.426s] Installing fleet_speed_limit script to /home/super/neo_multi_ws/install/neo_fleet_safety/lib/neo_fleet_safety
+[2.429s] Installing multi_robot_awareness script to /home/super/neo_multi_ws/install/neo_fleet_safety/lib/neo_fleet_safety
+[2.429s] Installing yield_manager script to /home/super/neo_multi_ws/install/neo_fleet_safety/lib/neo_fleet_safety
+[2.430s] writing list of installed files to '/home/super/neo_multi_ws/build/neo_fleet_safety/install.log'
+[2.486s] Invoked command in '/home/super/neo_multi_ws/src/neo_fleet_safety' returned '0': PYTHONPATH=/home/super/neo_multi_ws/build/neo_fleet_safety/prefix_override:/usr/lib/python3/dist-packages/colcon_core/task/python/colcon_distutils_commands:/home/super/neo_multi_ws/install/neo_fleet_safety/lib/python3.10/site-packages:${PYTHONPATH} /usr/bin/python3 -W ignore:setup.py install is deprecated -W ignore:easy_install command is deprecated setup.py egg_info --egg-base ../../build/neo_fleet_safety build --build-base /home/super/neo_multi_ws/build/neo_fleet_safety/build install --record /home/super/neo_multi_ws/build/neo_fleet_safety/install.log --single-version-externally-managed install_data --force

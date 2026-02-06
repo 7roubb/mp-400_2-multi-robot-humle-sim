@@ -1,0 +1,32 @@
+###################################################################################################################################################################################################
+############################################################  Terminal  — RViz  ##################################################################################################################
+
+cd ~/neo_multi_ws
+source /opt/ros/humble/setup.bash
+source install/setup.bash
+ros2 launch neo_nav2_bringup rviz_launch.py use_namespace:=True namespace:="robot0"
+
+
+
+cd ~/neo_multi_ws
+source /opt/ros/humble/setup.bash
+source install/setup.bash
+ros2 launch neo_nav2_bringup rviz_launch.py use_namespace:=True namespace:="robot1"
+
+
+
+
+cd ~/neo_multi_ws
+source /opt/ros/humble/setup.bash
+source install/setup.bash
+ros2 launch neo_nav2_bringup rviz_launch.py use_namespace:=True namespace:="robot2"
+
+
+
+
+cd ~/neo_multi_ws
+source /opt/ros/humble/setup.bash
+source install/setup.bash
+ros2 launch neo_nav2_bringup rviz_launch.py use_namespace:=True namespace:="robot3"
+
+####################################################################################################################################################################################################

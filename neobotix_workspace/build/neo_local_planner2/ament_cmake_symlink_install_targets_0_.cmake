@@ -1,0 +1,1 @@
+ament_cmake_symlink_install_targets("TARGET_FILES" "/home/super/neobotix_workspace/build/neo_local_planner2/libneo_local_planner2.so" "TARGETS" "neo_local_planner2" "ARCHIVE_DESTINATION" "lib" "LIBRARY_DESTINATION" "lib" "RUNTIME_DESTINATION" "bin")

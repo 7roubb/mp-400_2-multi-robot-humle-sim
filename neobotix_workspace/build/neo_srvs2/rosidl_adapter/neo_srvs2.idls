@@ -1,0 +1,14 @@
+/home/super/neobotix_workspace/build/neo_srvs2/rosidl_adapter/neo_srvs2:srv/RelayBoardSetRelay.idl
+/home/super/neobotix_workspace/build/neo_srvs2/rosidl_adapter/neo_srvs2:srv/IOBoardSetDigOut.idl
+/home/super/neobotix_workspace/build/neo_srvs2/rosidl_adapter/neo_srvs2:srv/RelayBoardSetLCDMsg.idl
+/home/super/neobotix_workspace/build/neo_srvs2/rosidl_adapter/neo_srvs2:srv/LockPlatform.idl
+/home/super/neobotix_workspace/build/neo_srvs2/rosidl_adapter/neo_srvs2:srv/UnlockPlatform.idl
+/home/super/neobotix_workspace/build/neo_srvs2/rosidl_adapter/neo_srvs2:srv/ResetOmniWheels.idl
+/home/super/neobotix_workspace/build/neo_srvs2/rosidl_adapter/neo_srvs2:srv/RelayBoardSetEMStop.idl
+/home/super/neobotix_workspace/build/neo_srvs2/rosidl_adapter/neo_srvs2:srv/RelayBoardSetSafetyMode.idl
+/home/super/neobotix_workspace/build/neo_srvs2/rosidl_adapter/neo_srvs2:srv/RelayBoardUnSetEMStop.idl
+/home/super/neobotix_workspace/build/neo_srvs2/rosidl_adapter/neo_srvs2:srv/RelayBoardSetLED.idl
+/home/super/neobotix_workspace/build/neo_srvs2/rosidl_adapter/neo_srvs2:srv/USBoardToggleSensor.idl
+/home/super/neobotix_workspace/build/neo_srvs2/rosidl_adapter/neo_srvs2:srv/Optimizer.idl
+/home/super/neobotix_workspace/build/neo_srvs2/rosidl_adapter/neo_srvs2:srv/InitializeContourMatching.idl
+/home/super/neobotix_workspace/build/neo_srvs2/rosidl_adapter/neo_srvs2:srv/SetSafetyField.idl

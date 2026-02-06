@@ -1,0 +1,6 @@
+[console_scripts]
+deadlock_breaker = neo_fleet_safety.deadlock_breaker:main
+fleet_speed_limit = neo_fleet_safety.fleet_speed_limit:main
+multi_robot_awareness = neo_fleet_safety.multi_robot_awareness:main
+yield_manager = neo_fleet_safety.yield_manager:main
+

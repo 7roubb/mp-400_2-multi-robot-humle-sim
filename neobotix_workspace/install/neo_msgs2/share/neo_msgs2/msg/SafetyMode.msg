@@ -1,0 +1,1 @@
+/home/super/neobotix_workspace/src/neo_msgs2/msg/SafetyMode.msg

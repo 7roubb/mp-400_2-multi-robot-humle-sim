@@ -1,0 +1,1 @@
+/home/super/neobotix_workspace/build/neo_common2/ament_cmake_core/neo_common2Config-version.cmake

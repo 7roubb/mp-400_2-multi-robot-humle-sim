@@ -1,0 +1,265 @@
+[0.030s] Invoking command in '/home/super/neobotix_workspace/build/neo_simulation2': CMAKE_PREFIX_PATH=/home/super/neobotix_workspace/install/neo_nav2_bringup:/home/super/neobotix_workspace/install/neo_srvs2:/home/super/neobotix_workspace/install/neo_simulation2:/home/super/neobotix_workspace/install/neo_msgs2:/home/super/neobotix_workspace/install/neo_localization2:/home/super/neobotix_workspace/install/neo_local_planner2:/home/super/neobotix_workspace/install/neo_common2:/opt/ros/humble /usr/bin/cmake /home/super/neobotix_workspace/src/neo_simulation2 -DAMENT_CMAKE_SYMLINK_INSTALL=1 -DCMAKE_INSTALL_PREFIX=/home/super/neobotix_workspace/install/neo_simulation2
+[0.174s] -- The C compiler identification is GNU 11.4.0
+[0.325s] -- The CXX compiler identification is GNU 11.4.0
+[0.342s] -- Detecting C compiler ABI info
+[0.513s] -- Detecting C compiler ABI info - done
+[0.536s] -- Check for working C compiler: /usr/bin/cc - skipped
+[0.536s] -- Detecting C compile features
+[0.536s] -- Detecting C compile features - done
+[0.545s] -- Detecting CXX compiler ABI info
+[0.735s] -- Detecting CXX compiler ABI info - done
+[0.756s] -- Check for working CXX compiler: /usr/bin/c++ - skipped
+[0.758s] -- Detecting CXX compile features
+[0.758s] -- Detecting CXX compile features - done
+[0.765s] -- Found ament_cmake: 1.3.12 (/opt/ros/humble/share/ament_cmake/cmake)
+[1.078s] -- Found Python3: /usr/bin/python3 (found version "3.10.12") found components: Interpreter 
+[1.242s] -- Override CMake install command with custom implementation using symlinks instead of copying resources
+[1.488s] -- Configuring done
+[1.497s] -- Generating done
+[1.500s] -- Build files have been written to: /home/super/neobotix_workspace/build/neo_simulation2
+[1.512s] Invoked command in '/home/super/neobotix_workspace/build/neo_simulation2' returned '0': CMAKE_PREFIX_PATH=/home/super/neobotix_workspace/install/neo_nav2_bringup:/home/super/neobotix_workspace/install/neo_srvs2:/home/super/neobotix_workspace/install/neo_simulation2:/home/super/neobotix_workspace/install/neo_msgs2:/home/super/neobotix_workspace/install/neo_localization2:/home/super/neobotix_workspace/install/neo_local_planner2:/home/super/neobotix_workspace/install/neo_common2:/opt/ros/humble /usr/bin/cmake /home/super/neobotix_workspace/src/neo_simulation2 -DAMENT_CMAKE_SYMLINK_INSTALL=1 -DCMAKE_INSTALL_PREFIX=/home/super/neobotix_workspace/install/neo_simulation2
+[1.513s] Invoking command in '/home/super/neobotix_workspace/build/neo_simulation2': CMAKE_PREFIX_PATH=/home/super/neobotix_workspace/install/neo_nav2_bringup:/home/super/neobotix_workspace/install/neo_srvs2:/home/super/neobotix_workspace/install/neo_simulation2:/home/super/neobotix_workspace/install/neo_msgs2:/home/super/neobotix_workspace/install/neo_localization2:/home/super/neobotix_workspace/install/neo_local_planner2:/home/super/neobotix_workspace/install/neo_common2:/opt/ros/humble /usr/bin/cmake --build /home/super/neobotix_workspace/build/neo_simulation2 -- -j8 -l8
+[1.607s] Invoked command in '/home/super/neobotix_workspace/build/neo_simulation2' returned '0': CMAKE_PREFIX_PATH=/home/super/neobotix_workspace/install/neo_nav2_bringup:/home/super/neobotix_workspace/install/neo_srvs2:/home/super/neobotix_workspace/install/neo_simulation2:/home/super/neobotix_workspace/install/neo_msgs2:/home/super/neobotix_workspace/install/neo_localization2:/home/super/neobotix_workspace/install/neo_local_planner2:/home/super/neobotix_workspace/install/neo_common2:/opt/ros/humble /usr/bin/cmake --build /home/super/neobotix_workspace/build/neo_simulation2 -- -j8 -l8
+[1.613s] Invoking command in '/home/super/neobotix_workspace/build/neo_simulation2': CMAKE_PREFIX_PATH=/home/super/neobotix_workspace/install/neo_nav2_bringup:/home/super/neobotix_workspace/install/neo_srvs2:/home/super/neobotix_workspace/install/neo_simulation2:/home/super/neobotix_workspace/install/neo_msgs2:/home/super/neobotix_workspace/install/neo_localization2:/home/super/neobotix_workspace/install/neo_local_planner2:/home/super/neobotix_workspace/install/neo_common2:/opt/ros/humble /usr/bin/cmake --install /home/super/neobotix_workspace/build/neo_simulation2
+[1.629s] -- Install configuration: ""
+[1.629s] -- Execute custom install script
+[1.632s] -- Symlinking: /home/super/neobotix_workspace/install/neo_simulation2/share/neo_simulation2/launch/mapping.launch.py
+[1.658s] -- Symlinking: /home/super/neobotix_workspace/install/neo_simulation2/share/neo_simulation2/launch/navigation.launch.py
+[1.675s] -- Symlinking: /home/super/neobotix_workspace/install/neo_simulation2/share/neo_simulation2/launch/robot_description.launch.py
+[1.695s] -- Symlinking: /home/super/neobotix_workspace/install/neo_simulation2/share/neo_simulation2/launch/simulation.launch.py
+[1.716s] -- Symlinking: /home/super/neobotix_workspace/install/neo_simulation2/share/neo_simulation2/configs/mp_400/mapping.yaml
+[1.737s] -- Symlinking: /home/super/neobotix_workspace/install/neo_simulation2/share/neo_simulation2/configs/mp_400/navigation.yaml
+[1.757s] -- Symlinking: /home/super/neobotix_workspace/install/neo_simulation2/share/neo_simulation2/configs/mp_500/mapping.yaml
+[1.782s] -- Symlinking: /home/super/neobotix_workspace/install/neo_simulation2/share/neo_simulation2/configs/mp_500/navigation.yaml
+[1.805s] -- Symlinking: /home/super/neobotix_workspace/install/neo_simulation2/share/neo_simulation2/configs/mpo_500/mapping.yaml
+[1.825s] -- Symlinking: /home/super/neobotix_workspace/install/neo_simulation2/share/neo_simulation2/configs/mpo_500/navigation.yaml
+[1.846s] -- Symlinking: /home/super/neobotix_workspace/install/neo_simulation2/share/neo_simulation2/configs/mpo_700/mapping.yaml
+[1.866s] -- Symlinking: /home/super/neobotix_workspace/install/neo_simulation2/share/neo_simulation2/configs/mpo_700/navigation.yaml
+[1.886s] -- Symlinking: /home/super/neobotix_workspace/install/neo_simulation2/share/neo_simulation2/configs/ur_config/initial_joint_positions.yaml
+[1.906s] -- Symlinking: /home/super/neobotix_workspace/install/neo_simulation2/share/neo_simulation2/configs/ur_config/ur10/ur_controllers.yaml
+[1.928s] -- Symlinking: /home/super/neobotix_workspace/install/neo_simulation2/share/neo_simulation2/configs/ur_config/ur10e/ur_controllers.yaml
+[1.950s] -- Symlinking: /home/super/neobotix_workspace/install/neo_simulation2/share/neo_simulation2/configs/ur_config/ur5/ur_controllers.yaml
+[1.972s] -- Symlinking: /home/super/neobotix_workspace/install/neo_simulation2/share/neo_simulation2/configs/ur_config/ur5e/ur_controllers.yaml
+[1.992s] -- Symlinking: /home/super/neobotix_workspace/install/neo_simulation2/share/neo_simulation2/maps/neo_track1.pgm
+[2.013s] -- Symlinking: /home/super/neobotix_workspace/install/neo_simulation2/share/neo_simulation2/maps/neo_track1.yaml
+[2.033s] -- Symlinking: /home/super/neobotix_workspace/install/neo_simulation2/share/neo_simulation2/maps/neo_workshop.pgm
+[2.053s] -- Symlinking: /home/super/neobotix_workspace/install/neo_simulation2/share/neo_simulation2/maps/neo_workshop.yaml
+[2.072s] -- Symlinking: /home/super/neobotix_workspace/install/neo_simulation2/share/neo_simulation2/worlds/neo_track1.world
+[2.094s] -- Symlinking: /home/super/neobotix_workspace/install/neo_simulation2/share/neo_simulation2/worlds/neo_track2.world
+[2.108s] -- Symlinking: /home/super/neobotix_workspace/install/neo_simulation2/share/neo_simulation2/worlds/neo_workshop.world
+[2.128s] -- Symlinking: /home/super/neobotix_workspace/install/neo_simulation2/share/neo_simulation2/robots/mp_400/meshes/MP-400-BODY.dae
+[2.146s] -- Symlinking: /home/super/neobotix_workspace/install/neo_simulation2/share/neo_simulation2/robots/mp_400/meshes/MP-400-CASTER-WHEEL.dae
+[2.166s] -- Symlinking: /home/super/neobotix_workspace/install/neo_simulation2/share/neo_simulation2/robots/mp_400/meshes/MP-400-FIXED-WHEEL-LEFT.dae
+[2.184s] -- Symlinking: /home/super/neobotix_workspace/install/neo_simulation2/share/neo_simulation2/robots/mp_400/meshes/MP-400-FIXED-WHEEL-RIGHT.dae
+[2.205s] -- Symlinking: /home/super/neobotix_workspace/install/neo_simulation2/share/neo_simulation2/robots/mp_400/mp_400.urdf.xacro
+[2.227s] -- Symlinking: /home/super/neobotix_workspace/install/neo_simulation2/share/neo_simulation2/robots/mp_400/urdf/macro/gazebo_mp_400_caster_wheel_macro.xacro
+[2.250s] -- Symlinking: /home/super/neobotix_workspace/install/neo_simulation2/share/neo_simulation2/robots/mp_400/urdf/macro/gazebo_mp_400_wheel_macro.xacro
+[2.275s] -- Symlinking: /home/super/neobotix_workspace/install/neo_simulation2/share/neo_simulation2/robots/mp_400/urdf/macro/mp_400_caster_wheel_macro.xacro
+[2.297s] -- Symlinking: /home/super/neobotix_workspace/install/neo_simulation2/share/neo_simulation2/robots/mp_400/urdf/macro/mp_400_wheel_macro.xacro
+[2.316s] -- Symlinking: /home/super/neobotix_workspace/install/neo_simulation2/share/neo_simulation2/robots/mp_400/urdf/mp_400_body.urdf.xacro
+[2.338s] -- Symlinking: /home/super/neobotix_workspace/install/neo_simulation2/share/neo_simulation2/robots/mp_400/urdf/mp_400_gazebo.urdf.xacro
+[2.363s] -- Symlinking: /home/super/neobotix_workspace/install/neo_simulation2/share/neo_simulation2/robots/mp_500/meshes/MP-500-BODY.dae
+[2.380s] -- Symlinking: /home/super/neobotix_workspace/install/neo_simulation2/share/neo_simulation2/robots/mp_500/meshes/MP-500-WHEEL-LEFT.dae
+[2.397s] -- Symlinking: /home/super/neobotix_workspace/install/neo_simulation2/share/neo_simulation2/robots/mp_500/meshes/MP-500-WHEEL-RIGHT.dae
+[2.413s] -- Symlinking: /home/super/neobotix_workspace/install/neo_simulation2/share/neo_simulation2/robots/mp_500/meshes/MP-500-WHEEL.dae
+[2.432s] -- Symlinking: /home/super/neobotix_workspace/install/neo_simulation2/share/neo_simulation2/robots/mp_500/meshes/d435.dae
+[2.455s] -- Symlinking: /home/super/neobotix_workspace/install/neo_simulation2/share/neo_simulation2/robots/mp_500/mp_500.urdf.xacro
+[2.477s] -- Symlinking: /home/super/neobotix_workspace/install/neo_simulation2/share/neo_simulation2/robots/mp_500/urdf/macro/gazebo_mp_500_caster_wheel_macro.xacro
+[2.517s] -- Symlinking: /home/super/neobotix_workspace/install/neo_simulation2/share/neo_simulation2/robots/mp_500/urdf/macro/mp_500_wheel_macro.xacro
+[2.546s] -- Symlinking: /home/super/neobotix_workspace/install/neo_simulation2/share/neo_simulation2/robots/mp_500/urdf/mp_500_body.urdf.xacro
+[2.571s] -- Symlinking: /home/super/neobotix_workspace/install/neo_simulation2/share/neo_simulation2/robots/mp_500/urdf/mp_500_gazebo.urdf.xacro
+[2.594s] -- Symlinking: /home/super/neobotix_workspace/install/neo_simulation2/share/neo_simulation2/robots/mpo_500/meshes/MPO-500-BODY.dae
+[2.617s] -- Symlinking: /home/super/neobotix_workspace/install/neo_simulation2/share/neo_simulation2/robots/mpo_500/meshes/MPO-500-WHEEL.dae
+[2.639s] -- Symlinking: /home/super/neobotix_workspace/install/neo_simulation2/share/neo_simulation2/robots/mpo_500/meshes/cabin.dae
+[2.658s] -- Symlinking: /home/super/neobotix_workspace/install/neo_simulation2/share/neo_simulation2/robots/mpo_500/mpo_500.urdf.xacro
+[2.678s] -- Symlinking: /home/super/neobotix_workspace/install/neo_simulation2/share/neo_simulation2/robots/mpo_500/urdf/macro/gazebo_mpo_500_wheel_macro.xacro
+[2.699s] -- Symlinking: /home/super/neobotix_workspace/install/neo_simulation2/share/neo_simulation2/robots/mpo_500/urdf/macro/mpo_500_wheel_macro.xacro
+[2.720s] -- Symlinking: /home/super/neobotix_workspace/install/neo_simulation2/share/neo_simulation2/robots/mpo_500/urdf/mpo_500_body.urdf.xacro
+[2.738s] -- Symlinking: /home/super/neobotix_workspace/install/neo_simulation2/share/neo_simulation2/robots/mpo_500/urdf/mpo_500_gazebo.urdf.xacro
+[2.758s] -- Symlinking: /home/super/neobotix_workspace/install/neo_simulation2/share/neo_simulation2/robots/mpo_700/meshes/MPO-700-BODY.dae
+[2.777s] -- Symlinking: /home/super/neobotix_workspace/install/neo_simulation2/share/neo_simulation2/robots/mpo_700/meshes/MPO-700-HEAD.dae
+[2.796s] -- Symlinking: /home/super/neobotix_workspace/install/neo_simulation2/share/neo_simulation2/robots/mpo_700/meshes/MPO-700-WHEEL.dae
+[2.816s] -- Symlinking: /home/super/neobotix_workspace/install/neo_simulation2/share/neo_simulation2/robots/mpo_700/meshes/MPO-700-caster.dae
+[2.835s] -- Symlinking: /home/super/neobotix_workspace/install/neo_simulation2/share/neo_simulation2/robots/mpo_700/meshes/MPO-700-charge-port.dae
+[2.853s] -- Symlinking: /home/super/neobotix_workspace/install/neo_simulation2/share/neo_simulation2/robots/mpo_700/meshes/cabin.dae
+[2.873s] -- Symlinking: /home/super/neobotix_workspace/install/neo_simulation2/share/neo_simulation2/robots/mpo_700/mpo_700.urdf.xacro
+[2.892s] -- Symlinking: /home/super/neobotix_workspace/install/neo_simulation2/share/neo_simulation2/robots/mpo_700/urdf/macro/docking_adapter.xacro
+[2.911s] -- Symlinking: /home/super/neobotix_workspace/install/neo_simulation2/share/neo_simulation2/robots/mpo_700/urdf/macro/gazebo_mpo_700_wheel_macro.xacro
+[2.930s] -- Symlinking: /home/super/neobotix_workspace/install/neo_simulation2/share/neo_simulation2/robots/mpo_700/urdf/macro/mpo_700_caster_wheel_macro.xacro
+[2.964s] -- Symlinking: /home/super/neobotix_workspace/install/neo_simulation2/share/neo_simulation2/robots/mpo_700/urdf/macro/mpo_700_wheel_macro.xacro
+[2.979s] -- Symlinking: /home/super/neobotix_workspace/install/neo_simulation2/share/neo_simulation2/robots/mpo_700/urdf/mpo_700_body.urdf.xacro
+[2.997s] -- Symlinking: /home/super/neobotix_workspace/install/neo_simulation2/share/neo_simulation2/robots/mpo_700/urdf/mpo_700_gazebo.urdf.xacro
+[3.018s] -- Symlinking: /home/super/neobotix_workspace/install/neo_simulation2/share/neo_simulation2/rviz/robot_description_rviz.rviz
+[3.035s] -- Symlinking: /home/super/neobotix_workspace/install/neo_simulation2/share/neo_simulation2/components/arm/elite_arm.urdf.xacro
+[3.056s] -- Symlinking: /home/super/neobotix_workspace/install/neo_simulation2/share/neo_simulation2/components/arm/robotiq_gripper.urdf.xacro
+[3.073s] -- Symlinking: /home/super/neobotix_workspace/install/neo_simulation2/share/neo_simulation2/components/arm/ur_arm.urdf.xacro
+[3.097s] -- Symlinking: /home/super/neobotix_workspace/install/neo_simulation2/share/neo_simulation2/components/common_macro/gazebo_diff_drive_plugin_macro.xacro
+[3.129s] -- Symlinking: /home/super/neobotix_workspace/install/neo_simulation2/share/neo_simulation2/components/common_macro/gazebo_lidar_macro.xacro
+[3.153s] -- Symlinking: /home/super/neobotix_workspace/install/neo_simulation2/share/neo_simulation2/components/common_macro/gazebo_object_controller_macro.xacro
+[3.176s] -- Symlinking: /home/super/neobotix_workspace/install/neo_simulation2/share/neo_simulation2/components/common_macro/mpo_cabinet_macro.xacro
+[3.199s] -- Symlinking: /home/super/neobotix_workspace/install/neo_simulation2/share/neo_simulation2/components/meshes/SICK-MICROSCAN3.dae
+[3.220s] -- Symlinking: /home/super/neobotix_workspace/install/neo_simulation2/share/neo_simulation2/components/meshes/SICK-S300.dae
+[3.240s] -- Symlinking: /home/super/neobotix_workspace/install/neo_simulation2/share/neo_simulation2/components/meshes/d435.dae
+[3.261s] -- Symlinking: /home/super/neobotix_workspace/install/neo_simulation2/share/neo_simulation2/models/Ar_tag.dae
+[3.283s] -- Symlinking: /home/super/neobotix_workspace/install/neo_simulation2/share/neo_simulation2/models/Ar_tags/materials/scripts/ar_tag.material
+[3.305s] -- Symlinking: /home/super/neobotix_workspace/install/neo_simulation2/share/neo_simulation2/models/Ar_tags/materials/textures/MarkerData_2.png
+[3.330s] -- Symlinking: /home/super/neobotix_workspace/install/neo_simulation2/share/neo_simulation2/models/Ar_tags/meshes/Ar_tag.dae
+[3.362s] -- Symlinking: /home/super/neobotix_workspace/install/neo_simulation2/share/neo_simulation2/models/Ar_tags/model.config
+[3.387s] -- Symlinking: /home/super/neobotix_workspace/install/neo_simulation2/share/neo_simulation2/models/Ar_tags/model.sdf
+[3.414s] -- Symlinking: /home/super/neobotix_workspace/install/neo_simulation2/share/neo_simulation2/models/Ar_tags_nr11/materials/scripts/ar_tag.material
+[3.447s] -- Symlinking: /home/super/neobotix_workspace/install/neo_simulation2/share/neo_simulation2/models/Ar_tags_nr11/materials/textures/MarkerData_11.png
+[3.489s] -- Symlinking: /home/super/neobotix_workspace/install/neo_simulation2/share/neo_simulation2/models/Ar_tags_nr11/meshes/Ar_tag_nr11.dae
+[3.522s] -- Symlinking: /home/super/neobotix_workspace/install/neo_simulation2/share/neo_simulation2/models/Ar_tags_nr11/meshes/plate.blend
+[3.556s] -- Symlinking: /home/super/neobotix_workspace/install/neo_simulation2/share/neo_simulation2/models/Ar_tags_nr11/model.config
+[3.598s] -- Symlinking: /home/super/neobotix_workspace/install/neo_simulation2/share/neo_simulation2/models/Ar_tags_nr11/model.sdf
+[3.643s] -- Symlinking: /home/super/neobotix_workspace/install/neo_simulation2/share/neo_simulation2/models/Ar_tags_nr12/materials/scripts/ar_tag.material
+[3.687s] -- Symlinking: /home/super/neobotix_workspace/install/neo_simulation2/share/neo_simulation2/models/Ar_tags_nr12/materials/textures/MarkerData_12.png
+[3.741s] -- Symlinking: /home/super/neobotix_workspace/install/neo_simulation2/share/neo_simulation2/models/Ar_tags_nr12/meshes/Ar_tag_nr12.dae
+[3.773s] -- Symlinking: /home/super/neobotix_workspace/install/neo_simulation2/share/neo_simulation2/models/Ar_tags_nr12/meshes/plate.blend
+[3.812s] -- Symlinking: /home/super/neobotix_workspace/install/neo_simulation2/share/neo_simulation2/models/Ar_tags_nr12/model.config
+[3.846s] -- Symlinking: /home/super/neobotix_workspace/install/neo_simulation2/share/neo_simulation2/models/Ar_tags_nr12/model.sdf
+[3.877s] -- Symlinking: /home/super/neobotix_workspace/install/neo_simulation2/share/neo_simulation2/models/Ar_tags_nr13/materials/scripts/ar_tag.material
+[3.918s] -- Symlinking: /home/super/neobotix_workspace/install/neo_simulation2/share/neo_simulation2/models/Ar_tags_nr13/materials/textures/MarkerData_13.png
+[3.938s] -- Symlinking: /home/super/neobotix_workspace/install/neo_simulation2/share/neo_simulation2/models/Ar_tags_nr13/meshes/Ar_tag_nr13.dae
+[3.967s] -- Symlinking: /home/super/neobotix_workspace/install/neo_simulation2/share/neo_simulation2/models/Ar_tags_nr13/meshes/plate.blend
+[4.006s] -- Symlinking: /home/super/neobotix_workspace/install/neo_simulation2/share/neo_simulation2/models/Ar_tags_nr13/model.config
+[4.036s] -- Symlinking: /home/super/neobotix_workspace/install/neo_simulation2/share/neo_simulation2/models/Ar_tags_nr13/model.sdf
+[4.073s] -- Symlinking: /home/super/neobotix_workspace/install/neo_simulation2/share/neo_simulation2/models/Ar_tags_nr2/materials/scripts/ar_tag.material
+[4.097s] -- Symlinking: /home/super/neobotix_workspace/install/neo_simulation2/share/neo_simulation2/models/Ar_tags_nr2/materials/textures/MarkerData_10.png
+[4.123s] -- Symlinking: /home/super/neobotix_workspace/install/neo_simulation2/share/neo_simulation2/models/Ar_tags_nr2/materials/textures/MarkerData_2.png
+[4.166s] -- Symlinking: /home/super/neobotix_workspace/install/neo_simulation2/share/neo_simulation2/models/Ar_tags_nr2/materials/textures/qrcode.png
+[4.216s] -- Symlinking: /home/super/neobotix_workspace/install/neo_simulation2/share/neo_simulation2/models/Ar_tags_nr2/materials/textures/qrcode1.png
+[4.248s] -- Symlinking: /home/super/neobotix_workspace/install/neo_simulation2/share/neo_simulation2/models/Ar_tags_nr2/meshes/Ar_tag.dae
+[4.285s] -- Symlinking: /home/super/neobotix_workspace/install/neo_simulation2/share/neo_simulation2/models/Ar_tags_nr2/meshes/Ar_tag_nr2.dae
+[4.340s] -- Symlinking: /home/super/neobotix_workspace/install/neo_simulation2/share/neo_simulation2/models/Ar_tags_nr2/meshes/plate.blend
+[4.365s] -- Symlinking: /home/super/neobotix_workspace/install/neo_simulation2/share/neo_simulation2/models/Ar_tags_nr2/model.config
+[4.402s] -- Symlinking: /home/super/neobotix_workspace/install/neo_simulation2/share/neo_simulation2/models/Ar_tags_nr2/model.sdf
+[4.425s] -- Symlinking: /home/super/neobotix_workspace/install/neo_simulation2/share/neo_simulation2/models/Ar_tags_nr8/materials/scripts/ar_tag.material
+[4.459s] -- Symlinking: /home/super/neobotix_workspace/install/neo_simulation2/share/neo_simulation2/models/Ar_tags_nr8/materials/textures/MarkerData_8.png
+[4.494s] -- Symlinking: /home/super/neobotix_workspace/install/neo_simulation2/share/neo_simulation2/models/Ar_tags_nr8/meshes/Ar_tag_nr8.dae
+[4.519s] -- Symlinking: /home/super/neobotix_workspace/install/neo_simulation2/share/neo_simulation2/models/Ar_tags_nr8/meshes/plate.blend
+[4.560s] -- Symlinking: /home/super/neobotix_workspace/install/neo_simulation2/share/neo_simulation2/models/Ar_tags_nr8/model.config
+[4.584s] -- Symlinking: /home/super/neobotix_workspace/install/neo_simulation2/share/neo_simulation2/models/Ar_tags_nr8/model.sdf
+[4.607s] -- Symlinking: /home/super/neobotix_workspace/install/neo_simulation2/share/neo_simulation2/models/Ar_tags_nr9/materials/scripts/ar_tag.material
+[4.647s] -- Symlinking: /home/super/neobotix_workspace/install/neo_simulation2/share/neo_simulation2/models/Ar_tags_nr9/materials/textures/MarkerData_10.png
+[4.678s] -- Symlinking: /home/super/neobotix_workspace/install/neo_simulation2/share/neo_simulation2/models/Ar_tags_nr9/materials/textures/MarkerData_2.png
+[4.721s] -- Symlinking: /home/super/neobotix_workspace/install/neo_simulation2/share/neo_simulation2/models/Ar_tags_nr9/materials/textures/MarkerData_9.png
+[4.761s] -- Symlinking: /home/super/neobotix_workspace/install/neo_simulation2/share/neo_simulation2/models/Ar_tags_nr9/materials/textures/qrcode.png
+[4.801s] -- Symlinking: /home/super/neobotix_workspace/install/neo_simulation2/share/neo_simulation2/models/Ar_tags_nr9/materials/textures/qrcode1.png
+[4.833s] -- Symlinking: /home/super/neobotix_workspace/install/neo_simulation2/share/neo_simulation2/models/Ar_tags_nr9/meshes/Ar_tag_nr2.dae
+[4.872s] -- Symlinking: /home/super/neobotix_workspace/install/neo_simulation2/share/neo_simulation2/models/Ar_tags_nr9/meshes/Ar_tag_nr9.dae
+[4.903s] -- Symlinking: /home/super/neobotix_workspace/install/neo_simulation2/share/neo_simulation2/models/Ar_tags_nr9/meshes/plate.blend
+[4.962s] -- Symlinking: /home/super/neobotix_workspace/install/neo_simulation2/share/neo_simulation2/models/Ar_tags_nr9/model.config
+[4.998s] -- Symlinking: /home/super/neobotix_workspace/install/neo_simulation2/share/neo_simulation2/models/Ar_tags_nr9/model.sdf
+[5.037s] -- Symlinking: /home/super/neobotix_workspace/install/neo_simulation2/share/neo_simulation2/models/construction_cone/materials/textures/Construction_Cone_Diffuse.png
+[5.085s] -- Symlinking: /home/super/neobotix_workspace/install/neo_simulation2/share/neo_simulation2/models/construction_cone/meshes/construction_cone.dae
+[5.122s] -- Symlinking: /home/super/neobotix_workspace/install/neo_simulation2/share/neo_simulation2/models/construction_cone/model-1_3.sdf
+[5.159s] -- Symlinking: /home/super/neobotix_workspace/install/neo_simulation2/share/neo_simulation2/models/construction_cone/model-1_4.sdf
+[5.197s] -- Symlinking: /home/super/neobotix_workspace/install/neo_simulation2/share/neo_simulation2/models/construction_cone/model.config
+[5.234s] -- Symlinking: /home/super/neobotix_workspace/install/neo_simulation2/share/neo_simulation2/models/construction_cone/model.sdf
+[5.281s] -- Symlinking: /home/super/neobotix_workspace/install/neo_simulation2/share/neo_simulation2/models/docking_station/materials/scripts/door_3d.material
+[5.318s] -- Symlinking: /home/super/neobotix_workspace/install/neo_simulation2/share/neo_simulation2/models/docking_station/materials/scripts/door_handle.material
+[5.339s] -- Symlinking: /home/super/neobotix_workspace/install/neo_simulation2/share/neo_simulation2/models/docking_station/materials/textures/door_3d.jpg
+[5.388s] -- Symlinking: /home/super/neobotix_workspace/install/neo_simulation2/share/neo_simulation2/models/docking_station/materials/textures/silver_door.jpg
+[5.422s] -- Symlinking: /home/super/neobotix_workspace/install/neo_simulation2/share/neo_simulation2/models/docking_station/meshes/d1.dae
+[5.450s] -- Symlinking: /home/super/neobotix_workspace/install/neo_simulation2/share/neo_simulation2/models/docking_station/meshes/d1.stl
+[5.484s] -- Symlinking: /home/super/neobotix_workspace/install/neo_simulation2/share/neo_simulation2/models/docking_station/meshes/d1_back1.dae
+[5.507s] -- Symlinking: /home/super/neobotix_workspace/install/neo_simulation2/share/neo_simulation2/models/docking_station/model.config
+[5.530s] -- Symlinking: /home/super/neobotix_workspace/install/neo_simulation2/share/neo_simulation2/models/docking_station/model.sdf
+[5.578s] -- Symlinking: /home/super/neobotix_workspace/install/neo_simulation2/share/neo_simulation2/models/door/materials/scripts/door.material
+[5.622s] -- Symlinking: /home/super/neobotix_workspace/install/neo_simulation2/share/neo_simulation2/models/door/materials/textures/door.jpg
+[5.670s] -- Symlinking: /home/super/neobotix_workspace/install/neo_simulation2/share/neo_simulation2/models/door/model.config
+[5.719s] -- Symlinking: /home/super/neobotix_workspace/install/neo_simulation2/share/neo_simulation2/models/door/model.sdf
+[5.750s] -- Symlinking: /home/super/neobotix_workspace/install/neo_simulation2/share/neo_simulation2/models/door_3d/materials/scripts/door_3d.material
+[5.785s] -- Symlinking: /home/super/neobotix_workspace/install/neo_simulation2/share/neo_simulation2/models/door_3d/materials/scripts/door_handle.material
+[5.819s] -- Symlinking: /home/super/neobotix_workspace/install/neo_simulation2/share/neo_simulation2/models/door_3d/materials/textures/door_3d.jpg
+[5.853s] -- Symlinking: /home/super/neobotix_workspace/install/neo_simulation2/share/neo_simulation2/models/door_3d/materials/textures/silver_door.jpg
+[5.882s] -- Symlinking: /home/super/neobotix_workspace/install/neo_simulation2/share/neo_simulation2/models/door_3d/meshes/door.dae
+[5.915s] -- Symlinking: /home/super/neobotix_workspace/install/neo_simulation2/share/neo_simulation2/models/door_3d/meshes/door_v2.dae
+[5.940s] -- Symlinking: /home/super/neobotix_workspace/install/neo_simulation2/share/neo_simulation2/models/door_3d/meshes/door_v2_door.dae
+[5.959s] -- Symlinking: /home/super/neobotix_workspace/install/neo_simulation2/share/neo_simulation2/models/door_3d/meshes/door_v2_handle.dae
+[5.988s] -- Symlinking: /home/super/neobotix_workspace/install/neo_simulation2/share/neo_simulation2/models/door_3d/meshes/model.dae
+[6.016s] -- Symlinking: /home/super/neobotix_workspace/install/neo_simulation2/share/neo_simulation2/models/door_3d/model.config
+[6.052s] -- Symlinking: /home/super/neobotix_workspace/install/neo_simulation2/share/neo_simulation2/models/door_3d/model.sdf
+[6.092s] -- Symlinking: /home/super/neobotix_workspace/install/neo_simulation2/share/neo_simulation2/models/drc_practice_straight/model.config
+[6.121s] -- Symlinking: /home/super/neobotix_workspace/install/neo_simulation2/share/neo_simulation2/models/drc_practice_straight/model.sdf
+[6.165s] -- Symlinking: /home/super/neobotix_workspace/install/neo_simulation2/share/neo_simulation2/models/neobotix_ground_plane/materials/scripts/neobotix_ground_plane.material
+[6.203s] -- Symlinking: /home/super/neobotix_workspace/install/neo_simulation2/share/neo_simulation2/models/neobotix_ground_plane/materials/textures/GroundPlane.png
+[6.240s] -- Symlinking: /home/super/neobotix_workspace/install/neo_simulation2/share/neo_simulation2/models/neobotix_ground_plane/model.config
+[6.277s] -- Symlinking: /home/super/neobotix_workspace/install/neo_simulation2/share/neo_simulation2/models/neobotix_ground_plane/model.sdf
+[6.312s] -- Symlinking: /home/super/neobotix_workspace/install/neo_simulation2/share/neo_simulation2/models/neobotix_wall_stickers/materials/scripts/neobotix_wall_stickers.material
+[6.332s] -- Symlinking: /home/super/neobotix_workspace/install/neo_simulation2/share/neo_simulation2/models/neobotix_wall_stickers/materials/textures/WallSticker.png
+[6.350s] -- Symlinking: /home/super/neobotix_workspace/install/neo_simulation2/share/neo_simulation2/models/neobotix_wall_stickers/model.config
+[6.370s] -- Symlinking: /home/super/neobotix_workspace/install/neo_simulation2/share/neo_simulation2/models/neobotix_wall_stickers/model.sdf
+[6.388s] -- Symlinking: /home/super/neobotix_workspace/install/neo_simulation2/share/neo_simulation2/models/office_env/materials/scripts/wall.material
+[6.408s] -- Symlinking: /home/super/neobotix_workspace/install/neo_simulation2/share/neo_simulation2/models/office_env/materials/textures/wall_color.jpg
+[6.427s] -- Symlinking: /home/super/neobotix_workspace/install/neo_simulation2/share/neo_simulation2/models/office_env/model.config
+[6.444s] -- Symlinking: /home/super/neobotix_workspace/install/neo_simulation2/share/neo_simulation2/models/office_env/model.sdf
+[6.462s] -- Symlinking: /home/super/neobotix_workspace/install/neo_simulation2/share/neo_simulation2/models/office_env_w 1/materials/scripts/wall_white.material
+[6.480s] -- Symlinking: /home/super/neobotix_workspace/install/neo_simulation2/share/neo_simulation2/models/office_env_w 1/materials/textures/wall_color_white.jpg
+[6.500s] -- Symlinking: /home/super/neobotix_workspace/install/neo_simulation2/share/neo_simulation2/models/office_env_w 1/model.config
+[6.518s] -- Symlinking: /home/super/neobotix_workspace/install/neo_simulation2/share/neo_simulation2/models/office_env_w 1/model.sdf
+[6.536s] -- Symlinking: /home/super/neobotix_workspace/install/neo_simulation2/share/neo_simulation2/models/office_env_w 2/materials/scripts/wall_white.material
+[6.554s] -- Symlinking: /home/super/neobotix_workspace/install/neo_simulation2/share/neo_simulation2/models/office_env_w 2/materials/textures/wall_color_white.jpg
+[6.580s] -- Symlinking: /home/super/neobotix_workspace/install/neo_simulation2/share/neo_simulation2/models/office_env_w 2/model.config
+[6.600s] -- Symlinking: /home/super/neobotix_workspace/install/neo_simulation2/share/neo_simulation2/models/office_env_w 2/model.sdf
+[6.621s] -- Symlinking: /home/super/neobotix_workspace/install/neo_simulation2/share/neo_simulation2/models/office_env_w/materials/scripts/wall_white.material
+[6.640s] -- Symlinking: /home/super/neobotix_workspace/install/neo_simulation2/share/neo_simulation2/models/office_env_w/materials/textures/wall_color_white.jpg
+[6.658s] -- Symlinking: /home/super/neobotix_workspace/install/neo_simulation2/share/neo_simulation2/models/office_env_w/model.config
+[6.677s] -- Symlinking: /home/super/neobotix_workspace/install/neo_simulation2/share/neo_simulation2/models/office_env_w/model.sdf
+[6.697s] -- Symlinking: /home/super/neobotix_workspace/install/neo_simulation2/share/neo_simulation2/models/office_env_w_complete/materials/scripts/wall_white.material
+[6.715s] -- Symlinking: /home/super/neobotix_workspace/install/neo_simulation2/share/neo_simulation2/models/office_env_w_complete/materials/textures/wall_color_white.jpg
+[6.732s] -- Symlinking: /home/super/neobotix_workspace/install/neo_simulation2/share/neo_simulation2/models/office_env_w_complete/model.config
+[6.752s] -- Symlinking: /home/super/neobotix_workspace/install/neo_simulation2/share/neo_simulation2/models/office_env_w_complete/model.sdf
+[6.776s] -- Symlinking: /home/super/neobotix_workspace/install/neo_simulation2/share/neo_simulation2/models/office_small/materials/scripts/Floor.material
+[6.797s] -- Symlinking: /home/super/neobotix_workspace/install/neo_simulation2/share/neo_simulation2/models/office_small/materials/scripts/wall_white.material
+[6.815s] -- Symlinking: /home/super/neobotix_workspace/install/neo_simulation2/share/neo_simulation2/models/office_small/materials/textures/cl1.jpg
+[6.836s] -- Symlinking: /home/super/neobotix_workspace/install/neo_simulation2/share/neo_simulation2/models/office_small/materials/textures/cl2.jpg
+[6.853s] -- Symlinking: /home/super/neobotix_workspace/install/neo_simulation2/share/neo_simulation2/models/office_small/materials/textures/cl3.jpg
+[6.873s] -- Symlinking: /home/super/neobotix_workspace/install/neo_simulation2/share/neo_simulation2/models/office_small/materials/textures/cl4.jpg
+[6.892s] -- Symlinking: /home/super/neobotix_workspace/install/neo_simulation2/share/neo_simulation2/models/office_small/materials/textures/cl5.jpg
+[6.912s] -- Symlinking: /home/super/neobotix_workspace/install/neo_simulation2/share/neo_simulation2/models/office_small/materials/textures/cl6.jpg
+[6.931s] -- Symlinking: /home/super/neobotix_workspace/install/neo_simulation2/share/neo_simulation2/models/office_small/materials/textures/cp1.jpg
+[6.950s] -- Symlinking: /home/super/neobotix_workspace/install/neo_simulation2/share/neo_simulation2/models/office_small/materials/textures/cp10.jpg
+[6.969s] -- Symlinking: /home/super/neobotix_workspace/install/neo_simulation2/share/neo_simulation2/models/office_small/materials/textures/cp11.jpg
+[6.988s] -- Symlinking: /home/super/neobotix_workspace/install/neo_simulation2/share/neo_simulation2/models/office_small/materials/textures/cp12.jpg
+[7.006s] -- Symlinking: /home/super/neobotix_workspace/install/neo_simulation2/share/neo_simulation2/models/office_small/materials/textures/cp2.jpg
+[7.025s] -- Symlinking: /home/super/neobotix_workspace/install/neo_simulation2/share/neo_simulation2/models/office_small/materials/textures/cp3.jpg
+[7.043s] -- Symlinking: /home/super/neobotix_workspace/install/neo_simulation2/share/neo_simulation2/models/office_small/materials/textures/cp4.jpg
+[7.067s] -- Symlinking: /home/super/neobotix_workspace/install/neo_simulation2/share/neo_simulation2/models/office_small/materials/textures/cp5.png
+[7.087s] -- Symlinking: /home/super/neobotix_workspace/install/neo_simulation2/share/neo_simulation2/models/office_small/materials/textures/cp6.jpg
+[7.111s] -- Symlinking: /home/super/neobotix_workspace/install/neo_simulation2/share/neo_simulation2/models/office_small/materials/textures/cp7.jpg
+[7.126s] -- Symlinking: /home/super/neobotix_workspace/install/neo_simulation2/share/neo_simulation2/models/office_small/materials/textures/cp8.jpg
+[7.145s] -- Symlinking: /home/super/neobotix_workspace/install/neo_simulation2/share/neo_simulation2/models/office_small/materials/textures/cp9.jpg
+[7.165s] -- Symlinking: /home/super/neobotix_workspace/install/neo_simulation2/share/neo_simulation2/models/office_small/materials/textures/hd1.jpg
+[7.184s] -- Symlinking: /home/super/neobotix_workspace/install/neo_simulation2/share/neo_simulation2/models/office_small/materials/textures/hd2.gif
+[7.205s] -- Symlinking: /home/super/neobotix_workspace/install/neo_simulation2/share/neo_simulation2/models/office_small/materials/textures/hd3.jpg
+[7.224s] -- Symlinking: /home/super/neobotix_workspace/install/neo_simulation2/share/neo_simulation2/models/office_small/materials/textures/hd4.jpg
+[7.242s] -- Symlinking: /home/super/neobotix_workspace/install/neo_simulation2/share/neo_simulation2/models/office_small/materials/textures/hd5.jpg
+[7.261s] -- Symlinking: /home/super/neobotix_workspace/install/neo_simulation2/share/neo_simulation2/models/office_small/materials/textures/hd6.png
+[7.281s] -- Symlinking: /home/super/neobotix_workspace/install/neo_simulation2/share/neo_simulation2/models/office_small/materials/textures/hd7.jpg
+[7.300s] -- Symlinking: /home/super/neobotix_workspace/install/neo_simulation2/share/neo_simulation2/models/office_small/materials/textures/hd8.jpg
+[7.320s] -- Symlinking: /home/super/neobotix_workspace/install/neo_simulation2/share/neo_simulation2/models/office_small/materials/textures/wall_color_white.jpg
+[7.339s] -- Symlinking: /home/super/neobotix_workspace/install/neo_simulation2/share/neo_simulation2/models/office_small/model.config
+[7.358s] -- Symlinking: /home/super/neobotix_workspace/install/neo_simulation2/share/neo_simulation2/models/office_small/model.sdf
+[7.379s] -- Symlinking: /home/super/neobotix_workspace/install/neo_simulation2/share/neo_simulation2/models/window/model.config
+[7.399s] -- Symlinking: /home/super/neobotix_workspace/install/neo_simulation2/share/neo_simulation2/models/window/model.sdf
+[7.421s] -- Symlinking: /home/super/neobotix_workspace/install/neo_simulation2/share/neo_simulation2/models/yellow_bin/meshes/green_cylinder.stl
+[7.440s] -- Symlinking: /home/super/neobotix_workspace/install/neo_simulation2/share/neo_simulation2/models/yellow_bin/model.config
+[7.460s] -- Symlinking: /home/super/neobotix_workspace/install/neo_simulation2/share/neo_simulation2/models/yellow_bin/model.sdf
+[7.482s] -- Symlinking: /home/super/neobotix_workspace/install/neo_simulation2/share/ament_index/resource_index/package_run_dependencies/neo_simulation2
+[7.500s] -- Symlinking: /home/super/neobotix_workspace/install/neo_simulation2/share/ament_index/resource_index/parent_prefix_path/neo_simulation2
+[7.521s] -- Symlinking: /home/super/neobotix_workspace/install/neo_simulation2/share/neo_simulation2/environment/ament_prefix_path.sh
+[7.540s] -- Symlinking: /home/super/neobotix_workspace/install/neo_simulation2/share/neo_simulation2/environment/ament_prefix_path.dsv
+[7.558s] -- Symlinking: /home/super/neobotix_workspace/install/neo_simulation2/share/neo_simulation2/environment/path.sh
+[7.585s] -- Symlinking: /home/super/neobotix_workspace/install/neo_simulation2/share/neo_simulation2/environment/path.dsv
+[7.605s] -- Symlinking: /home/super/neobotix_workspace/install/neo_simulation2/share/neo_simulation2/local_setup.bash
+[7.625s] -- Symlinking: /home/super/neobotix_workspace/install/neo_simulation2/share/neo_simulation2/local_setup.sh
+[7.645s] -- Symlinking: /home/super/neobotix_workspace/install/neo_simulation2/share/neo_simulation2/local_setup.zsh
+[7.667s] -- Symlinking: /home/super/neobotix_workspace/install/neo_simulation2/share/neo_simulation2/local_setup.dsv
+[7.685s] -- Symlinking: /home/super/neobotix_workspace/install/neo_simulation2/share/neo_simulation2/package.dsv
+[7.706s] -- Symlinking: /home/super/neobotix_workspace/install/neo_simulation2/share/ament_index/resource_index/packages/neo_simulation2
+[7.725s] -- Symlinking: /home/super/neobotix_workspace/install/neo_simulation2/share/neo_simulation2/cmake/neo_simulation2Config.cmake
+[7.748s] -- Symlinking: /home/super/neobotix_workspace/install/neo_simulation2/share/neo_simulation2/cmake/neo_simulation2Config-version.cmake
+[7.766s] -- Symlinking: /home/super/neobotix_workspace/install/neo_simulation2/share/neo_simulation2/package.xml
+[7.790s] Invoked command in '/home/super/neobotix_workspace/build/neo_simulation2' returned '0': CMAKE_PREFIX_PATH=/home/super/neobotix_workspace/install/neo_nav2_bringup:/home/super/neobotix_workspace/install/neo_srvs2:/home/super/neobotix_workspace/install/neo_simulation2:/home/super/neobotix_workspace/install/neo_msgs2:/home/super/neobotix_workspace/install/neo_localization2:/home/super/neobotix_workspace/install/neo_local_planner2:/home/super/neobotix_workspace/install/neo_common2:/opt/ros/humble /usr/bin/cmake --install /home/super/neobotix_workspace/build/neo_simulation2

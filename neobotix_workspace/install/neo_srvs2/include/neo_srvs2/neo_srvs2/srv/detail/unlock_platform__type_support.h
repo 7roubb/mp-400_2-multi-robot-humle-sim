@@ -1,0 +1,1 @@
+/home/super/neobotix_workspace/build/neo_srvs2/rosidl_generator_c/neo_srvs2/srv/detail/unlock_platform__type_support.h

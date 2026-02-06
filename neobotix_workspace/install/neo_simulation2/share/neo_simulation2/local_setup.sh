@@ -1,0 +1,1 @@
+/home/super/neobotix_workspace/build/neo_simulation2/ament_cmake_environment_hooks/local_setup.sh

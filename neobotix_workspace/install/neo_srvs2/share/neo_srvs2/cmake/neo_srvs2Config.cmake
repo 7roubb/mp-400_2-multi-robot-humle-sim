@@ -1,0 +1,1 @@
+/home/super/neobotix_workspace/build/neo_srvs2/ament_cmake_core/neo_srvs2Config.cmake

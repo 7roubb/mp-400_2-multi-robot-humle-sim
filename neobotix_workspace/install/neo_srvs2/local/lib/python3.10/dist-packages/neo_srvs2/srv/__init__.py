@@ -1,0 +1,1 @@
+/home/super/neobotix_workspace/build/neo_srvs2/rosidl_generator_py/neo_srvs2/srv/__init__.py

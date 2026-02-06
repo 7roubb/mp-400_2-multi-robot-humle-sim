@@ -1,0 +1,1 @@
+/home/super/neobotix_workspace/build/neo_srvs2/rosidl_generator_py/neo_srvs2/srv/_relay_board_set_lcd_msg_s.c

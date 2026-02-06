@@ -1,0 +1,19 @@
+{
+  "package_name": "neo_srvs2",
+  "non_idl_tuples": [
+    "/home/super/neobotix_workspace/src/neo_srvs2:srv/RelayBoardSetRelay.srv",
+    "/home/super/neobotix_workspace/src/neo_srvs2:srv/IOBoardSetDigOut.srv",
+    "/home/super/neobotix_workspace/src/neo_srvs2:srv/RelayBoardSetLCDMsg.srv",
+    "/home/super/neobotix_workspace/src/neo_srvs2:srv/LockPlatform.srv",
+    "/home/super/neobotix_workspace/src/neo_srvs2:srv/UnlockPlatform.srv",
+    "/home/super/neobotix_workspace/src/neo_srvs2:srv/ResetOmniWheels.srv",
+    "/home/super/neobotix_workspace/src/neo_srvs2:srv/RelayBoardSetEMStop.srv",
+    "/home/super/neobotix_workspace/src/neo_srvs2:srv/RelayBoardSetSafetyMode.srv",
+    "/home/super/neobotix_workspace/src/neo_srvs2:srv/RelayBoardUnSetEMStop.srv",
+    "/home/super/neobotix_workspace/src/neo_srvs2:srv/RelayBoardSetLED.srv",
+    "/home/super/neobotix_workspace/src/neo_srvs2:srv/USBoardToggleSensor.srv",
+    "/home/super/neobotix_workspace/src/neo_srvs2:srv/Optimizer.srv",
+    "/home/super/neobotix_workspace/src/neo_srvs2:srv/InitializeContourMatching.srv",
+    "/home/super/neobotix_workspace/src/neo_srvs2:srv/SetSafetyField.srv"
+  ]
+}
